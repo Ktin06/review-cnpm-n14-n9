@@ -1,0 +1,10 @@
+thanh vien | test V1 | test V2 | page V1 | page V2 | md V1 | md V2 | endpoint | bang DB | test theo nguoi add gan nhat
+Do Le Hoang | 36 | 8 | 1 | 0 | 19 | 2 | 0 | 0 | 44
+Ha Duc Duy | 81 | 0 | 12 | 0 | 7 | 0 | 0 | 0 | 1
+Lai Quoc Minh | 15 | 3 | 1 | 0 | 16 | 0 | 22 | 0 | 26
+Le Quang Loc | 12 | 4 | 0 | 0 | 6 | 0 | 9 | 7 | 46
+Manh Ha Huy | 7 | 10 | 0 | 0 | 17 | 0 | 6 | 15 | 26
+Nguyen Thai Binh | 100 | 0 | 9 | 0 | 6 | 0 | 0 | 0 | 1
+Pham Quoc Anh | 4 | 12 | 0 | 0 | 0 | 0 | 23 | 0 | 44
+Vu Hoang Duong | 4 | 5 | 0 | 0 | 11 | 0 | 12 | 0 | 113
+tong | 259 | 42 | 23 | 0 | 82 | 2 | 72 | 22 | 301

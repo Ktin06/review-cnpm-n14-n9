@@ -1,16 +1,16 @@
 # DR09 – Phân tích repo và đóng góp thành viên, Nhóm 9
 
 - **Hướng dẫn áp dụng:** IT3180 C5.5, "Thực hành dùng AI phân tích repository", các bước A1–A3, B1–B4 và Phần C.
-- **Phiên bản:** backend `b9b793c`, admin `868c0a2`, driver `b1c692a`, user `f556f7e` (21/12/2026).
+- **Phiên bản** (đã `git fetch` và đếm lại ngày 23/12/2026, chưa có commit mới)**:** backend `b9b793c`, admin `868c0a2`, driver `b1c692a`, user `f556f7e` (21/12/2026).
 - **Bảng tự khai:** checklist của nhóm, sheet "Thành viên & Đóng góp V2", chốt 21/12/2026.
 
 > Số liệu chỉ để chuẩn bị câu hỏi cho nhóm, **không xếp hạng ai**. Git không ghi nhận viết báo cáo, làm slide, họp, làm việc cặp hay review code.
 
 ## Kết quả chính
 
-1. Số commit khớp bảng tự khai: 479, so với 478 nhóm khai (thêm 1 commit sau khi chốt).
-2. Ngày 20–21/12 có 52 commit "bàn giao": **302 lượt chuyển file, 34.176 dòng, được xóa ở tên người này rồi thêm lại y nguyên ở tên người khác**. Số dòng theo người vì vậy thay đổi mạnh, dù mã nguồn không đổi.
-3. Checklist của nhóm không nhắc tới việc bàn giao này. Đây là **điểm cần nhóm giải thích**, chưa đủ căn cứ để kết luận lý do.
+1. **Phần tự khai đáng tin về số lượng.** Số commit, file test, API và bảng DB của từng người khớp với Git. Hai chỗ lệch (1 màn hình, 11 tài liệu) đều do đổi tên file.
+2. **Số dòng theo người trong Git không còn đáng tin.** Ngày 20–21/12 có 52 commit "bàn giao": 302 lượt chuyển file, 34.176 dòng, được xóa ở tên người này rồi thêm lại y nguyên ở tên người khác.
+3. **Nhóm không dùng việc bàn giao để khai tăng số file test:** checklist ghi rõ là đếm theo tác giả khởi tạo. Nhưng checklist cũng không nói đã có bàn giao, và 23 commit của hai người ở V2 thực chất chỉ là gỡ file. Cần nhóm giải thích.
 
 ## Phần A – Tổ chức repo
 
@@ -72,6 +72,37 @@ Phân loại này khớp vai trò nhóm khai: Dương, Quốc Anh, Huy, Lộc th
 
 Khá đều tới 13/12. Riêng ngày 21/12 có 78 commit. Sau mốc 15/12 có 121 commit, trong đó 52 là bàn giao.
 
+### Đối chiếu với nội dung từng người tự khai
+
+Mỗi ô ghi **tự khai / Git**. File test, màn hình và tài liệu tính theo người tạo đầu tiên, có theo dõi đổi tên; API và bảng DB tính theo `git blame`. [Kết quả](log/DR09-tu-khai.txt) · [script](../kich-ban/doi-chieu-tu-khai.py)
+
+| Thành viên | File test V1 | File test mới V2 | API | Màn hình | Bảng DB | Tài liệu |
+|---|---:|---:|---:|---:|---:|---:|
+| Đỗ Lê Hoàng | 36 / 36 | 5 / 5 | 0 / 0 | 1 / 1 | 0 / 0 | 21 / 21 |
+| Vũ Hoàng Dương | 4 / 4 | 5 / 5 | 12 / 12 | 0 / 0 | 0 / 0 | **22 / 11** |
+| Lại Quốc Minh | 15 / 15 | 3 / 3 | 22 / 22 | 1 / 1 | 0 / 0 | 16 / 16 |
+| Phạm Quốc Anh | 4 / 4 | 12 / 12 | 23 / 23 | 0 / 0 | 0 / 0 | 0 / 0 |
+| Mạnh Hà Huy | 7 / 7 | 10 / 10 | 6 / 6 | 0 / 0 | 15 / 15 | **8 / 17** |
+| Lê Quang Lộc | 12 / 12 | 4 / 4 | 9 / 9 | 0 / 0 | 7 / 7 | **4 / 6** |
+| Hà Đức Duy | 81 / 81 | 0 / 0 | 0 / 0 | **11 / 12** | 0 / 0 | 7 / 7 |
+| Nguyễn Thái Bình | 100 / 100 | 0 / 0 | 0 / 0 | **10 / 9** | 0 / 0 | 6 / 6 |
+| **Tổng** | 259 / 259 | 39 / 39 | 72 / 72 | 23 / 23 | 22 / 22 | 84 / 84 |
+
+3 file E2E Playwright của Hoàng được nhóm khai riêng nên không tính vào 39.
+
+**Giải thích chỗ lệch**
+- **Tài liệu:** 11 file do Huy (9) và Lộc (2) tạo, Dương đổi tên và chuyển thư mục ngày 14/12 ([`18dd941`](https://github.com/ViVuViet/ViVuViet-backend/commit/18dd941), [`5099372`](https://github.com/ViVuViet/ViVuViet-backend/commit/5099372)), nội dung giống từ 94% trở lên. Checklist ghi đếm "theo người khởi tạo chính" nhưng 11 file này lại tính cho Dương.
+- **Màn hình:** trang đăng nhập của Driver do Duy tạo (`0f43a05`), sau đó Bình chuyển thư mục và sửa (`f98c950`). Tính cho ai cũng có lý.
+
+**Mô tả công việc V2 cần làm rõ**
+
+| Thành viên | Checklist mô tả | 12 commit V2 trong Git |
+|---|---|---|
+| Hà Đức Duy | Sửa nút hủy vé, rà soát giao diện, nghiệm thu | 1 commit sửa nút hủy vé (`7f3b8b3`), 11 commit gỡ file để bàn giao |
+| Nguyễn Thái Bình | Rà soát giao diện, đối chiếu kiểm thử, nghiệm thu | 12/12 commit gỡ file để bàn giao |
+
+Rà soát và nghiệm thu là việc Git không ghi nhận, nên bảng này không có nghĩa là hai người không làm.
+
 ### Cảnh báo cần người kiểm chứng
 
 **1. Bàn giao file, 20–21/12.** Cả 302 lượt chuyển (291 file, có file chuyển hai lần) có mã nội dung (blob hash) trước và sau giống hệt nhau. [Danh sách đầy đủ](log/DR09-ban-giao.txt) · [script](../kich-ban/dem-ban-giao.py)
@@ -107,7 +138,9 @@ Hệ quả: `git blame` ở các file này chỉ ra người nhận, không ph�
 |---|---|---|
 | Bàn giao không đổi nội dung | So blob hash của 302 cặp file | Đúng 302/302 |
 | `Vhd` là Vũ Hoàng Dương | So email hai tên | Cùng email. Bản review đầu chỉ đoán theo chữ viết tắt |
-| "Số commit khớp nên đóng góp khớp" | Tách phần bàn giao | **Sai.** Số commit khớp nhưng 52 commit chỉ chuyển file |
+| "Số commit khớp nên đóng góp khớp" | Tách phần bàn giao | **Chưa đủ.** 52 commit chỉ chuyển file; phải đối chiếu thêm theo người tạo ban đầu |
+| Bàn giao dùng để khai tăng thành tích | So số file test tự khai với người tạo ban đầu | **Không đúng.** Khớp 8/8 người, không ai khai file nhận bàn giao |
+| Có commit bị đếm trùng giữa các nhánh | `git patch-id` trên 4 repo | Không có; mọi commit đều nằm trên `main` |
 
 **Git không đủ để khẳng định**
 
@@ -126,6 +159,7 @@ Hệ quả: `git blame` ở các file này chỉ ra người nhận, không ph�
 3. "Repo gốc" trong `eb79666` là repo nào, ai viết phần được đồng bộ?
 4. Vì sao 47 Pull Request ở frontend không có review nào, còn backend không dùng Pull Request?
 5. Story Point chia đều 14,75 dựa trên căn cứ nào?
+6. Vì sao 11 tài liệu do Huy và Lộc tạo lại tính cho Dương?
 
 ## Tự kiểm lại nhanh
 
