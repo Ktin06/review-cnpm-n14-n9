@@ -1,0 +1,12 @@
+===== BẢN GỐC b9b793c
+  giữ 2/9 ghế (200), cho quá hạn, gọi đầu tiên GET /trips (tìm chuyến): còn trống = 7 (đúng phải là 9)
+  giữ 2/9 ghế (200), cho quá hạn, gọi đầu tiên GET /trips/{id}: còn trống = 9 (đúng phải là 9)
+  giữ 2/9 ghế (200), cho quá hạn, gọi đầu tiên Admin GET danh sách chuyến: còn trống = 7 (đúng phải là 9)
+  giữ 2/9 ghế (200), cho quá hạn, gọi đầu tiên Admin GET chi tiết chuyến: còn trống = 7 (đúng phải là 9)
+  giữ 2/9 ghế (200), cho quá hạn, gọi đầu tiên GET /trips/{id}/seats: còn trống = 9 (đúng phải là 9)
+===== BẢN SỬA d983806
+  giữ 2/9 ghế (200), cho quá hạn, gọi đầu tiên GET /trips (tìm chuyến): còn trống = 9 (đúng phải là 9)
+  giữ 2/9 ghế (200), cho quá hạn, gọi đầu tiên GET /trips/{id}: còn trống = 9 (đúng phải là 9)
+  giữ 2/9 ghế (200), cho quá hạn, gọi đầu tiên Admin GET danh sách chuyến: còn trống = 9 (đúng phải là 9)
+  giữ 2/9 ghế (200), cho quá hạn, gọi đầu tiên Admin GET chi tiết chuyến: còn trống = 9 (đúng phải là 9)
+  giữ 2/9 ghế (200), cho quá hạn, gọi đầu tiên GET /trips/{id}/seats: còn trống = 9 (đúng phải là 9)

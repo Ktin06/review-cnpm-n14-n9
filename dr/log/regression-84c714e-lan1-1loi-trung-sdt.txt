@@ -1,0 +1,780 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 25018 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -----------------------< com.example:Vi-vu-Viet >-----------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 25018 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to flyway-community-db-support (https://maven.pkg.github.com/flyway/flyway-community-db-support): HTTP Status: 401
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to MavenFeed (https://red-gate.pkgs.visualstudio.com/MavenFeed/_packaging/MavenFeed/maven/v1/): HTTP Status: 401
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ Vi-vu-Viet ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 9 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ Vi-vu-Viet ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 180 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ Vi-vu-Viet ---
+[INFO] Copying 2 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ Vi-vu-Viet ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 56 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] <may>/src/test/java/com/example/vivuviet/AuthAndTripIntegrationTests.java: Some input files use or override a deprecated API.
+[INFO] <may>/src/test/java/com/example/vivuviet/AuthAndTripIntegrationTests.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ Vi-vu-Viet ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.vivuviet.AuthAndTripIntegrationTests
+00:29:54.876 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.vivuviet.AuthAndTripIntegrationTests]: AuthAndTripIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:29:55.180 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.AuthAndTripIntegrationTests
+00:29:55.367 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.vivuviet.AuthAndTripIntegrationTests]: AuthAndTripIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:29:55.372 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.AuthAndTripIntegrationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-12-23T00:29:56.093+07:00  INFO 16840 --- [vivuviet-backend] [           main] c.e.v.AuthAndTripIntegrationTests        : Starting AuthAndTripIntegrationTests using Java 21.0.13 with PID 16840 (started by may-review in <may>)
+2026-12-23T00:29:56.107+07:00  INFO 16840 --- [vivuviet-backend] [           main] c.e.v.AuthAndTripIntegrationTests        : The following 1 profile is active: "test"
+2026-12-23T00:29:59.440+07:00  INFO 16840 --- [vivuviet-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T00:29:59.981+07:00  INFO 16840 --- [vivuviet-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 505 ms. Found 22 JPA repository interfaces.
+2026-12-23T00:30:01.889+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T00:30:02.020+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-23T00:30:02.790+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T00:30:02.843+07:00  INFO 16840 --- [vivuviet-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-23T00:30:03.138+07:00  INFO 16840 --- [vivuviet-backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:vivuviet-test user=SA
+2026-12-23T00:30:03.141+07:00  INFO 16840 --- [vivuviet-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-23T00:30:03.227+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:vivuviet-test]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: vivuviet-test/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-23T00:30:05.888+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T00:30:06.104+07:00  INFO 16840 --- [vivuviet-backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T00:30:06.643+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-23T00:30:11.520+07:00  WARN 16840 --- [vivuviet-backend] [           main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 1b79ebd7-54f5-414d-a2ad-604b23cbe01b
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-23T00:30:11.541+07:00  INFO 16840 --- [vivuviet-backend] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-23T00:30:13.181+07:00  INFO 16840 --- [vivuviet-backend] [           main] c.e.v.AuthAndTripIntegrationTests        : Started AuthAndTripIntegrationTests in 17.681 seconds (process running for 21.876)
+2026-12-23T00:30:13.189+07:00  WARN 16840 --- [vivuviet-backend] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-23T00:30:13.190+07:00  WARN 16840 --- [vivuviet-backend] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (<may>\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.15\byte-buddy-agent-1.18.15.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-23T00:30:13.904+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:13.905+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:13.906+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:30:14.184+07:00  WARN 16840 --- [vivuviet-backend] [           main] o.h.v.i.m.a.CascadingMetaDataBuilder     : HV000272: Using `@Valid` on a container is deprecated. You should apply the annotation on the type argument(s). (java.lang.Object) can potentially be a container at runtime. Affected element: wsRequest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.67 s -- in com.example.vivuviet.AuthAndTripIntegrationTests
+[INFO] Running com.example.vivuviet.AuthRbacNegativeIntegrationTests
+2026-12-23T00:30:16.100+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.AuthRbacNegativeIntegrationTests]: AuthRbacNegativeIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:16.115+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.AuthRbacNegativeIntegrationTests
+2026-12-23T00:30:16.116+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.AuthRbacNegativeIntegrationTests]: AuthRbacNegativeIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:16.119+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.AuthRbacNegativeIntegrationTests
+2026-12-23T00:30:16.138+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:16.138+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:16.142+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 4 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.976 s -- in com.example.vivuviet.AuthRbacNegativeIntegrationTests
+[INFO] Running com.example.vivuviet.config.AuthDemoSeedTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.877 s -- in com.example.vivuviet.config.AuthDemoSeedTest
+[INFO] Running com.example.vivuviet.config.SecurityProfileConfigTest
+2026-12-23T00:30:23.147+07:00  WARN 16840 --- [vivuviet-backend] [           main] s.c.a.AnnotationConfigApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jwtService': Failed to instantiate [com.example.vivuviet.security.JwtService]: Constructor threw exception
+2026-12-23T00:30:23.252+07:00  WARN 16840 --- [vivuviet-backend] [           main] s.c.a.AnnotationConfigApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jwtService': Failed to instantiate [com.example.vivuviet.security.JwtService]: Constructor threw exception
+2026-12-23T00:30:23.594+07:00  WARN 16840 --- [vivuviet-backend] [           main] c.example.vivuviet.security.JwtService   : AUTH_JWT_SECRET is unset or uses a public placeholder; generated an ephemeral 256-bit signing key in memory
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.981 s -- in com.example.vivuviet.config.SecurityProfileConfigTest
+[INFO] Running com.example.vivuviet.DriverIncidentLifecycleIntegrationTests
+2026-12-23T00:30:23.957+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.DriverIncidentLifecycleIntegrationTests]: DriverIncidentLifecycleIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:23.973+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.DriverIncidentLifecycleIntegrationTests
+2026-12-23T00:30:23.976+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.DriverIncidentLifecycleIntegrationTests]: DriverIncidentLifecycleIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:23.985+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.DriverIncidentLifecycleIntegrationTests
+2026-12-23T00:30:24.015+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:24.015+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:24.030+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 15 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.430 s -- in com.example.vivuviet.DriverIncidentLifecycleIntegrationTests
+[INFO] Running com.example.vivuviet.integration.AuthLoginThrottleIntegrationTests
+2026-12-23T00:30:26.401+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AuthLoginThrottleIntegrationTests]: AuthLoginThrottleIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:26.594+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.AuthLoginThrottleIntegrationTests
+2026-12-23T00:30:26.598+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AuthLoginThrottleIntegrationTests]: AuthLoginThrottleIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:26.599+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractAnhApiIntegrationTest]: AbstractAnhApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:26.603+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.AuthLoginThrottleIntegrationTests
+2026-12-23T00:30:26.617+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:26.617+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:26.628+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 10 ms
+2026-12-23T00:30:27.483+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:27.483+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:27.486+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:30:28.451+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:28.452+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:28.454+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:29.278+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:29.278+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:29.281+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:30:30.548+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:30.548+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:30.550+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:31.535+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:31.535+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:31.537+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:32.317+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:32.317+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:32.321+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:30:33.172+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:33.172+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:33.173+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:30:33.882+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:33.882+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:33.884+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.099 s -- in com.example.vivuviet.integration.AuthLoginThrottleIntegrationTests
+[INFO] Running com.example.vivuviet.integration.BookingCancelEdgeIntegrationTests
+2026-12-23T00:30:34.499+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingCancelEdgeIntegrationTests]: BookingCancelEdgeIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:34.503+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingCancelEdgeIntegrationTests
+2026-12-23T00:30:34.506+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingCancelEdgeIntegrationTests]: BookingCancelEdgeIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:34.508+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractBookingCancelIntegrationTest]: AbstractBookingCancelIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:34.513+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingCancelEdgeIntegrationTests
+2026-12-23T00:30:34.528+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:34.528+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:34.531+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:30:35.254+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:35.255+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:35.258+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:30:35.746+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:35.747+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:35.761+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 13 ms
+2026-12-23T00:30:36.366+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:36.366+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:36.367+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:30:36.778+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:36.778+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:36.782+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:30:37.116+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:37.116+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:37.118+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:37.523+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:37.524+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:37.526+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:37.868+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:37.868+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:37.871+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:30:38.201+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:38.202+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:38.205+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:30:38.673+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:38.674+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:38.674+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-23T00:30:39.011+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:39.011+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:39.017+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 5 ms
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.835 s -- in com.example.vivuviet.integration.BookingCancelEdgeIntegrationTests
+[INFO] Running com.example.vivuviet.integration.BookingCancelRulesIntegrationTests
+2026-12-23T00:30:39.338+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingCancelRulesIntegrationTests]: BookingCancelRulesIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:39.341+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingCancelRulesIntegrationTests
+2026-12-23T00:30:39.343+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingCancelRulesIntegrationTests]: BookingCancelRulesIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:39.344+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractBookingCancelIntegrationTest]: AbstractBookingCancelIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:39.348+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingCancelRulesIntegrationTests
+2026-12-23T00:30:39.360+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:39.360+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:39.366+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 6 ms
+2026-12-23T00:30:39.808+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:39.808+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:39.810+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:30:40.168+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:40.168+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:40.170+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:40.571+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:40.571+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:40.578+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 7 ms
+2026-12-23T00:30:41.016+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:41.017+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:41.020+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:30:41.459+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:41.460+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:41.464+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 4 ms
+2026-12-23T00:30:41.908+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:41.908+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:41.910+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:42.215+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:42.215+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:42.217+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:42.505+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:42.505+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:42.507+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:42.813+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:42.813+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:42.815+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:43.210+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:43.210+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:43.211+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:30:43.575+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:43.575+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:43.577+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:30:43.918+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:43.918+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:43.921+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.909 s -- in com.example.vivuviet.integration.BookingCancelRulesIntegrationTests
+[INFO] Running com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests
+2026-12-23T00:30:44.285+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests]: BookingExpiryPolicyIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:44.289+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests
+2026-12-23T00:30:44.291+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests]: BookingExpiryPolicyIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:44.293+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.735 s -- in com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests
+[INFO] Running com.example.vivuviet.integration.BookingHoldConfirmIntegrationTests
+2026-12-23T00:30:45.015+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingHoldConfirmIntegrationTests]: BookingHoldConfirmIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:45.018+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingHoldConfirmIntegrationTests
+2026-12-23T00:30:45.020+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingHoldConfirmIntegrationTests]: BookingHoldConfirmIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:45.021+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingHoldConfirmIntegrationTests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.749 s -- in com.example.vivuviet.integration.BookingHoldConfirmIntegrationTests
+[INFO] Running com.example.vivuviet.integration.BookingPhoneValidationIntegrationTests
+2026-12-23T00:30:47.765+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingPhoneValidationIntegrationTests]: BookingPhoneValidationIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:47.768+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingPhoneValidationIntegrationTests
+2026-12-23T00:30:47.768+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingPhoneValidationIntegrationTests]: BookingPhoneValidationIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:47.770+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingPhoneValidationIntegrationTests
+2026-12-23T00:30:47.785+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:47.786+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:47.787+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:30:48.405+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:48.405+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:48.409+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:30:48.935+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:48.935+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:48.936+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:30:49.459+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:49.459+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:49.461+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:30:49.938+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:49.938+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:49.941+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:30:50.428+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:50.428+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:50.434+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 5 ms
+2026-12-23T00:30:50.941+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:30:50.942+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:30:50.947+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 5 ms
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.729 s -- in com.example.vivuviet.integration.BookingPhoneValidationIntegrationTests
+2026-12-23T00:30:51.523+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-12-23T00:30:52.177+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.t.d.DockerClientProviderStrategy       : Loaded org.testcontainers.dockerclient.NpipeSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+2026-12-23T00:30:53.275+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with local Npipe socket (npipe:////./pipe/docker_engine)
+2026-12-23T00:30:53.282+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-23T00:30:53.329+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.9.2
+  API Version: 1.56
+  Operating System: Docker Desktop
+  Total Memory: 15874 MB
+  Labels: 
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli
+2026-12-23T00:30:53.379+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-23T00:30:53.386+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-23T00:30:53.748+07:00  INFO 16840 --- [vivuviet-backend] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-12-23T00:30:53.988+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.t.utility.RegistryAuthLocator          : Credential helper/store (docker-credential-desktop) does not have credentials for https://index.docker.io/v1/
+2026-12-23T00:30:55.014+07:00  INFO 16840 --- [vivuviet-backend] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 8adb2ffa9abc5bd4126df48f4a7259a3b7fedabfdfdb6f8af4906b5508609116
+2026-12-23T00:30:56.113+07:00  INFO 16840 --- [vivuviet-backend] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT2.36496S
+2026-12-23T00:30:56.125+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-23T00:30:56.125+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-23T00:30:56.127+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
+[INFO] Running com.example.vivuviet.integration.PaymentCollectionConcurrencyTests
+2026-12-23T00:30:56.131+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PaymentCollectionConcurrencyTests]: PaymentCollectionConcurrencyTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:56.134+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PaymentCollectionConcurrencyTests
+2026-12-23T00:30:56.136+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PaymentCollectionConcurrencyTests]: PaymentCollectionConcurrencyTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:56.137+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractPostgresIntegrationTest]: AbstractPostgresIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:30:56.139+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PaymentCollectionConcurrencyTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-12-23T00:30:56.235+07:00  INFO 16840 --- [vivuviet-backend] [           main] .e.v.i.PaymentCollectionConcurrencyTests : Starting PaymentCollectionConcurrencyTests using Java 21.0.13 with PID 16840 (started by may-review in <may>)
+2026-12-23T00:30:56.236+07:00  INFO 16840 --- [vivuviet-backend] [           main] .e.v.i.PaymentCollectionConcurrencyTests : The following 1 profile is active: "testcontainers"
+2026-12-23T00:30:57.478+07:00  INFO 16840 --- [vivuviet-backend] [           main] tc.postgres:16-alpine                    : Creating container for image: postgres:16-alpine
+2026-12-23T00:30:57.682+07:00  INFO 16840 --- [vivuviet-backend] [           main] tc.postgres:16-alpine                    : Container postgres:16-alpine is starting: 96ce524a1ae967cd52a8e002a92a34a8299891e7f32f4927175aa338909858aa
+2026-12-23T00:31:00.235+07:00  INFO 16840 --- [vivuviet-backend] [           main] tc.postgres:16-alpine                    : Container postgres:16-alpine started in PT2.7574517S
+2026-12-23T00:31:00.236+07:00  INFO 16840 --- [vivuviet-backend] [           main] tc.postgres:16-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:64289/test?loggerLevel=OFF)
+2026-12-23T00:31:00.431+07:00  INFO 16840 --- [vivuviet-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T00:31:00.711+07:00  INFO 16840 --- [vivuviet-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 277 ms. Found 22 JPA repository interfaces.
+2026-12-23T00:31:01.432+07:00  INFO 16840 --- [vivuviet-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-23T00:31:01.892+07:00  INFO 16840 --- [vivuviet-backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@54fa8e25
+2026-12-23T00:31:01.893+07:00  INFO 16840 --- [vivuviet-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-23T00:31:01.918+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:64289/test?loggerLevel=OFF (PostgreSQL 16.15)
+2026-12-23T00:31:02.126+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-23T00:31:02.136+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 8 migrations (execution time 00:00.096s)
+2026-12-23T00:31:02.169+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-23T00:31:02.248+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-23T00:31:02.270+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - init auth module"
+2026-12-23T00:31:02.350+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - init company hr module"
+2026-12-23T00:31:02.421+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - init area route module"
+2026-12-23T00:31:02.503+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - init vehicle seat layout module"
+2026-12-23T00:31:02.590+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - init trip operation module"
+2026-12-23T00:31:02.695+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - init booking ticket module"
+2026-12-23T00:31:02.862+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - init integrity triggers"
+2026-12-23T00:31:02.905+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - extend trip incidents handling"
+2026-12-23T00:31:02.932+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 8 migrations to schema "public", now at version v8 (execution time 00:00.419s)
+2026-12-23T00:31:03.004+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T00:31:03.069+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T00:31:03.100+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:64289/test?loggerLevel=OFF]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.15
+	Default catalog/schema: test/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-23T00:31:03.772+07:00  INFO 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T00:31:03.929+07:00  INFO 16840 --- [vivuviet-backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T00:31:05.333+07:00  WARN 16840 --- [vivuviet-backend] [           main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: f554ea30-5abe-4aff-82fd-da8502445d20
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-23T00:31:05.335+07:00  INFO 16840 --- [vivuviet-backend] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-23T00:31:05.789+07:00  INFO 16840 --- [vivuviet-backend] [           main] .e.v.i.PaymentCollectionConcurrencyTests : Started PaymentCollectionConcurrencyTests in 9.635 seconds (process running for 74.485)
+2026-12-23T00:31:05.791+07:00  WARN 16840 --- [vivuviet-backend] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-23T00:31:05.791+07:00  WARN 16840 --- [vivuviet-backend] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.07 s -- in com.example.vivuviet.integration.PaymentCollectionConcurrencyTests
+[INFO] Running com.example.vivuviet.integration.PostgresConcurrencyIntegrationTest
+2026-12-23T00:31:07.215+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresConcurrencyIntegrationTest]: PostgresConcurrencyIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:07.223+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresConcurrencyIntegrationTest
+2026-12-23T00:31:07.225+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresConcurrencyIntegrationTest]: PostgresConcurrencyIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:07.228+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractPostgresIntegrationTest]: AbstractPostgresIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:07.230+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresConcurrencyIntegrationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.304 s -- in com.example.vivuviet.integration.PostgresConcurrencyIntegrationTest
+[INFO] Running com.example.vivuviet.integration.PostgresDriverPublishRaceTests
+2026-12-23T00:31:08.517+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresDriverPublishRaceTests]: PostgresDriverPublishRaceTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:08.519+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresDriverPublishRaceTests
+2026-12-23T00:31:08.520+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresDriverPublishRaceTests]: PostgresDriverPublishRaceTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:08.523+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractPostgresIntegrationTest]: AbstractPostgresIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:08.524+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresDriverPublishRaceTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.028 s -- in com.example.vivuviet.integration.PostgresDriverPublishRaceTests
+[INFO] Running com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests
+2026-12-23T00:31:13.546+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests]: PostgresExpiredHoldSeatCountTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:13.547+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests
+2026-12-23T00:31:13.548+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests]: PostgresExpiredHoldSeatCountTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:13.549+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractPostgresIntegrationTest]: AbstractPostgresIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:13.549+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.423 s -- in com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests
+[INFO] Running com.example.vivuviet.integration.PostgresSchemaIntegrationTest
+2026-12-23T00:31:13.969+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresSchemaIntegrationTest]: PostgresSchemaIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:13.970+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresSchemaIntegrationTest
+2026-12-23T00:31:13.971+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresSchemaIntegrationTest]: PostgresSchemaIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:13.971+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractPostgresIntegrationTest]: AbstractPostgresIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:13.972+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresSchemaIntegrationTest
+2026-12-23T00:31:14.566+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 23505
+2026-12-23T00:31:14.567+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : ERROR: duplicate key value violates unique constraint "uk_tickets_active_seat"
+  Detail: Key (trip_seat_id)=(3076b75e-9e4e-4a58-bc7d-ebbe2d87682f) already exists.
+2026-12-23T00:31:14.584+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 23505
+2026-12-23T00:31:14.584+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : ERROR: duplicate key value violates unique constraint "uk_tickets_active_seat"
+  Detail: Key (trip_seat_id)=(3076b75e-9e4e-4a58-bc7d-ebbe2d87682f) already exists.
+2026-12-23T00:31:14.889+07:00  WARN 16840 --- [vivuviet-backend] [pool-8-thread-1] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 23505
+2026-12-23T00:31:14.889+07:00  WARN 16840 --- [vivuviet-backend] [pool-8-thread-1] org.hibernate.orm.jdbc.error             : ERROR: duplicate key value violates unique constraint "uk_tickets_active_seat"
+  Detail: Key (trip_seat_id)=(4495fdf0-7694-4731-bfdf-75d579c9f57e) already exists.
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.925 s -- in com.example.vivuviet.integration.PostgresSchemaIntegrationTest
+[INFO] Running com.example.vivuviet.integration.PostgresTriggerIntegrationTest
+2026-12-23T00:31:14.897+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresTriggerIntegrationTest]: PostgresTriggerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:14.899+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresTriggerIntegrationTest
+2026-12-23T00:31:14.901+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresTriggerIntegrationTest]: PostgresTriggerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:14.901+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractPostgresIntegrationTest]: AbstractPostgresIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:14.904+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresTriggerIntegrationTest
+2026-12-23T00:31:15.490+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 23514
+2026-12-23T00:31:15.490+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : ERROR: Membership (3296d1cf-bb49-4b63-a466-18b3e9eb880a) must have DRIVER role before creating driver profile
+  Where: PL/pgSQL function fn_enforce_single_company_driver() line 11 at RAISE
+2026-12-23T00:31:15.940+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 23514
+2026-12-23T00:31:15.940+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : ERROR: Ticket seat (0e9237f4-16c4-4e24-9d57-04b8067b1884) does not belong to booking trip (34deb728-72ab-4e4f-ac73-8ea69008d884)
+  Where: PL/pgSQL function fn_enforce_ticket_same_trip() line 10 at RAISE
+2026-12-23T00:31:16.429+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 23514
+2026-12-23T00:31:16.429+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : ERROR: Driver profile (0b298508-b88b-4a77-bf23-88e00bc2ef3c) does not belong to trip company (1baea78b-c837-4996-b5e7-343dda07971d)
+  Where: PL/pgSQL function fn_enforce_driver_assignment_company() line 15 at RAISE
+2026-12-23T00:31:16.851+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 23505
+2026-12-23T00:31:16.852+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : ERROR: duplicate key value violates unique constraint "uk_users_phone"
+  Detail: Key (phone)=(097777727) already exists.
+2026-12-23T00:31:17.358+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 23505
+2026-12-23T00:31:17.358+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : ERROR: User (167aecd5-2bb6-485d-8bb0-fa1a7417cc50) already has a driver profile in another bus company
+  Where: PL/pgSQL function fn_enforce_single_company_driver() line 23 at RAISE
+2026-12-23T00:31:17.775+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 23514
+2026-12-23T00:31:17.775+07:00  WARN 16840 --- [vivuviet-backend] [           main] org.hibernate.orm.jdbc.error             : ERROR: Vehicle (4f1c6ed2-e628-47e9-aea2-3a28f1eb75dd) does not belong to trip company (c90d96f0-da99-4793-b5c6-ffacb78bd80b)
+  Where: PL/pgSQL function fn_enforce_vehicle_assignment_company() line 14 at RAISE
+[ERROR] Tests run: 7, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 2.883 s <<< FAILURE! -- in com.example.vivuviet.integration.PostgresTriggerIntegrationTest
+[ERROR] com.example.vivuviet.integration.PostgresTriggerIntegrationTest.trgTripsCompanyUniqueCode_rejectsDuplicateTripCodeIgnoringCase -- Time elapsed: 0.430 s <<< ERROR!
+org.springframework.dao.DataIntegrityViolationException: 
+could not execute statement [ERROR: duplicate key value violates unique constraint "uk_users_phone"
+  Detail: Key (phone)=(097777727) already exists.] [insert into users (account_status,created_at,email,full_name,password_hash,password_reset_at,password_reset_note,phone,phone_verified_at,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,?)]; SQL [insert into users (account_status,created_at,email,full_name,password_hash,password_reset_at,password_reset_note,phone,phone_verified_at,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,?)]; constraint [uk_users_phone]
+	at org.springframework.orm.jpa.hibernate.HibernateExceptionTranslator.convertHibernateAccessException(HibernateExceptionTranslator.java:167)
+	at org.springframework.orm.jpa.hibernate.HibernateExceptionTranslator.convertHibernateAccessException(HibernateExceptionTranslator.java:129)
+	at org.springframework.orm.jpa.hibernate.HibernateExceptionTranslator.translateExceptionIfPossible(HibernateExceptionTranslator.java:103)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:223)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:577)
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61)
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:346)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:157)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:166)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:219)
+	at jdk.proxy2/jdk.proxy2.$Proxy182.saveAndFlush(Unknown Source)
+	at com.example.vivuviet.integration.AbstractPostgresIntegrationTest.saveUser(AbstractPostgresIntegrationTest.java:119)
+	at com.example.vivuviet.integration.PostgresTriggerIntegrationTest.world(PostgresTriggerIntegrationTest.java:151)
+	at com.example.vivuviet.integration.PostgresTriggerIntegrationTest.trgTripsCompanyUniqueCode_rejectsDuplicateTripCodeIgnoringCase(PostgresTriggerIntegrationTest.java:58)
+Caused by: org.hibernate.exception.ConstraintViolationException: could not execute statement [ERROR: duplicate key value violates unique constraint "uk_users_phone"
+  Detail: Key (phone)=(097777727) already exists.] [insert into users (account_status,created_at,email,full_name,password_hash,password_reset_at,password_reset_note,phone,phone_verified_at,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,?)]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:73)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:34)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:115)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:189)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:147)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:53)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:67)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:56)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:183)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:123)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:96)
+	at org.hibernate.action.internal.EntityInsertAction.execute(EntityInsertAction.java:108)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:634)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:505)
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:386)
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:40)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:138)
+	at org.hibernate.internal.SessionImpl.fireFlush(SessionImpl.java:1472)
+	at org.hibernate.internal.SessionImpl.flush(SessionImpl.java:1460)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityHandlerInvocationHandler.invokeMethod(SharedEntityManagerCreator.java:239)
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler.invoke(SharedEntityManagerCreator.java:393)
+	at jdk.proxy2/jdk.proxy2.$Proxy170.flush(Unknown Source)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.flush(SimpleJpaRepository.java:709)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.saveAndFlush(SimpleJpaRepository.java:676)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:278)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:169)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:545)
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:290)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:690)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:171)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:146)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.projection.DefaultMethodInvokingMethodInterceptor.invoke(DefaultMethodInvokingMethodInterceptor.java:69)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:133)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:371)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:130)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:135)
+	... 8 more
+	Suppressed: org.hibernate.StaleStateException: Unexpected row count (expected row count 1 but was -3) [insert into users (account_status,created_at,email,full_name,password_hash,password_reset_at,password_reset_note,phone,phone_verified_at,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,?)]
+		at org.hibernate.jdbc.Expectations.checkNonBatched(Expectations.java:93)
+		at org.hibernate.jdbc.Expectation$RowCount.verifyOutcome(Expectation.java:170)
+		at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.verifyOutcome(InsertCoordinatorStandard.java:454)
+		at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:161)
+		... 49 more
+Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "uk_users_phone"
+  Detail: Key (phone)=(097777727) already exists.
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2993)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2656)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:446)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:158)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:185)
+	... 50 more
+
+[INFO] Running com.example.vivuviet.integration.PublicTripResponseSecurityTest
+2026-12-23T00:31:17.781+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PublicTripResponseSecurityTest]: PublicTripResponseSecurityTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:17.782+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PublicTripResponseSecurityTest
+2026-12-23T00:31:17.783+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PublicTripResponseSecurityTest]: PublicTripResponseSecurityTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:17.784+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractAnhApiIntegrationTest]: AbstractAnhApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:17.785+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PublicTripResponseSecurityTest
+2026-12-23T00:31:17.788+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:17.788+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:17.791+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:31:18.023+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:18.023+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:18.024+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:18.190+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:18.190+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:18.193+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:31:18.372+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:18.373+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:18.374+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:18.628+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:18.628+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:18.629+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:18.844+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:18.844+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:18.846+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:31:19.037+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:19.037+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:19.041+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 4 ms
+2026-12-23T00:31:19.295+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:19.296+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:19.298+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.685 s -- in com.example.vivuviet.integration.PublicTripResponseSecurityTest
+[INFO] Running com.example.vivuviet.integration.RevenueCancelledCollectedTest
+2026-12-23T00:31:19.468+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.RevenueCancelledCollectedTest]: RevenueCancelledCollectedTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:19.469+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.RevenueCancelledCollectedTest
+2026-12-23T00:31:19.470+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.RevenueCancelledCollectedTest]: RevenueCancelledCollectedTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:19.471+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractAnhApiIntegrationTest]: AbstractAnhApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:19.473+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.RevenueCancelledCollectedTest
+2026-12-23T00:31:19.477+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:19.477+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:19.478+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:19.862+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:19.862+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:19.863+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:20.228+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:20.228+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:20.230+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:20.713+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:20.713+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:20.714+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:20.941+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:20.941+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:20.942+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:21.489+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:21.489+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:21.491+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:31:21.770+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:21.770+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:21.773+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:31:22.032+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:22.032+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:22.034+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.805 s -- in com.example.vivuviet.integration.RevenueCancelledCollectedTest
+[INFO] Running com.example.vivuviet.integration.TripAssignmentOverlapIntegrationTests
+2026-12-23T00:31:22.276+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.TripAssignmentOverlapIntegrationTests]: TripAssignmentOverlapIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:22.279+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.TripAssignmentOverlapIntegrationTests
+2026-12-23T00:31:22.280+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.TripAssignmentOverlapIntegrationTests]: TripAssignmentOverlapIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:22.281+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractTripIntegrationTest]: AbstractTripIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:22.281+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.TripAssignmentOverlapIntegrationTests
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.200 s -- in com.example.vivuviet.integration.TripAssignmentOverlapIntegrationTests
+[INFO] Running com.example.vivuviet.integration.TripCancelValidationIntegrationTests
+2026-12-23T00:31:24.476+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.TripCancelValidationIntegrationTests]: TripCancelValidationIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:24.477+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.TripCancelValidationIntegrationTests
+2026-12-23T00:31:24.478+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.TripCancelValidationIntegrationTests]: TripCancelValidationIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:24.478+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractBookingCancelIntegrationTest]: AbstractBookingCancelIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:24.479+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.TripCancelValidationIntegrationTests
+2026-12-23T00:31:24.484+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:24.484+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:24.485+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:24.685+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:24.685+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:24.686+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:24.898+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:24.899+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:24.899+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-23T00:31:25.153+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:25.153+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:25.155+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-23T00:31:25.405+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:25.405+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:25.406+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:25.673+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:25.673+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:25.677+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 4 ms
+2026-12-23T00:31:25.941+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:25.942+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:25.943+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:26.166+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:26.166+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:26.169+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:31:26.401+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:26.401+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:26.402+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:26.615+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:26.615+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:26.615+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.468 s -- in com.example.vivuviet.integration.TripCancelValidationIntegrationTests
+[INFO] Running com.example.vivuviet.integration.TripDepartureRulesIntegrationTests
+2026-12-23T00:31:26.947+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.TripDepartureRulesIntegrationTests]: TripDepartureRulesIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:26.950+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.TripDepartureRulesIntegrationTests
+2026-12-23T00:31:26.954+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.TripDepartureRulesIntegrationTests]: TripDepartureRulesIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:26.957+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractTripIntegrationTest]: AbstractTripIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:26.963+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.TripDepartureRulesIntegrationTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.023 s -- in com.example.vivuviet.integration.TripDepartureRulesIntegrationTests
+[INFO] Running com.example.vivuviet.integration.TripPublishConflictIntegrationTests
+2026-12-23T00:31:27.971+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.TripPublishConflictIntegrationTests]: TripPublishConflictIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:27.972+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.TripPublishConflictIntegrationTests
+2026-12-23T00:31:27.974+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.TripPublishConflictIntegrationTests]: TripPublishConflictIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:27.974+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractTripIntegrationTest]: AbstractTripIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:27.976+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.TripPublishConflictIntegrationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.204 s -- in com.example.vivuviet.integration.TripPublishConflictIntegrationTests
+[INFO] Running com.example.vivuviet.integration.TripPublishIdempotencyTest
+2026-12-23T00:31:28.174+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.TripPublishIdempotencyTest]: TripPublishIdempotencyTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:28.176+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.TripPublishIdempotencyTest
+2026-12-23T00:31:28.178+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.TripPublishIdempotencyTest]: TripPublishIdempotencyTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:28.178+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractAnhApiIntegrationTest]: AbstractAnhApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:28.180+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.TripPublishIdempotencyTest
+2026-12-23T00:31:28.185+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:28.185+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:28.186+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:28.369+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:28.370+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:28.371+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:28.879+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:28.879+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:28.882+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-23T00:31:29.168+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:29.168+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:29.169+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:29.466+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:29.467+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:29.467+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-23T00:31:29.758+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:29.758+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:29.761+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.837 s -- in com.example.vivuviet.integration.TripPublishIdempotencyTest
+[INFO] Running com.example.vivuviet.Sprint2BookingDriverDashboardTests
+2026-12-23T00:31:30.013+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.Sprint2BookingDriverDashboardTests]: Sprint2BookingDriverDashboardTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:30.015+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.Sprint2BookingDriverDashboardTests
+2026-12-23T00:31:30.016+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.Sprint2BookingDriverDashboardTests]: Sprint2BookingDriverDashboardTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:30.017+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.Sprint2BookingDriverDashboardTests
+2026-12-23T00:31:30.026+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:30.026+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:30.028+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.222 s -- in com.example.vivuviet.Sprint2BookingDriverDashboardTests
+[INFO] Running com.example.vivuviet.Sprint3AdminAndIncidentIntegrationTests
+2026-12-23T00:31:31.236+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.Sprint3AdminAndIncidentIntegrationTests]: Sprint3AdminAndIncidentIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:31.236+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.Sprint3AdminAndIncidentIntegrationTests
+2026-12-23T00:31:31.238+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.Sprint3AdminAndIncidentIntegrationTests]: Sprint3AdminAndIncidentIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:31.240+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.Sprint3AdminAndIncidentIntegrationTests
+2026-12-23T00:31:31.243+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:31.243+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:31.245+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.541 s -- in com.example.vivuviet.Sprint3AdminAndIncidentIntegrationTests
+[INFO] Running com.example.vivuviet.TripBookingEdgeIntegrationTests
+2026-12-23T00:31:31.779+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.TripBookingEdgeIntegrationTests]: TripBookingEdgeIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:31.781+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.TripBookingEdgeIntegrationTests
+2026-12-23T00:31:31.783+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.TripBookingEdgeIntegrationTests]: TripBookingEdgeIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:31.783+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.TripBookingEdgeIntegrationTests
+2026-12-23T00:31:31.788+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:31.788+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:31.789+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-23T00:31:32.756+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-23T00:31:32.756+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-23T00:31:32.757+07:00  INFO 16840 --- [vivuviet-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.289 s -- in com.example.vivuviet.TripBookingEdgeIntegrationTests
+[INFO] Running com.example.vivuviet.unit.BookingViewFilterRegistryTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.example.vivuviet.unit.BookingViewFilterRegistryTest
+[INFO] Running com.example.vivuviet.unit.CreateBookingRequestValidatorTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.123 s -- in com.example.vivuviet.unit.CreateBookingRequestValidatorTest
+[INFO] Running com.example.vivuviet.unit.FarePricingStrategyTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.example.vivuviet.unit.FarePricingStrategyTest
+[INFO] Running com.example.vivuviet.unit.GlobalExceptionHandlerTest
+2026-12-23T00:31:33.219+07:00 ERROR 16840 --- [vivuviet-backend] [           main] c.e.v.exception.GlobalExceptionHandler   : Unhandled error requestId=null method=POST path=/api/v1/dat-cho type=java.lang.RuntimeException msg=boom
+2026-12-23T00:31:33.231+07:00 ERROR 16840 --- [vivuviet-backend] [           main] c.e.v.exception.GlobalExceptionHandler   : Unhandled error requestId=req-test-123 method=POST path=/api/v1/dat-cho type=java.lang.RuntimeException msg=password=*** Authorization=*** abc.def.ghi contactPhone=***
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in com.example.vivuviet.unit.GlobalExceptionHandlerTest
+[INFO] Running com.example.vivuviet.unit.JwtServiceTest
+2026-12-23T00:31:33.242+07:00  WARN 16840 --- [vivuviet-backend] [           main] c.example.vivuviet.security.JwtService   : AUTH_JWT_SECRET is unset or uses a public placeholder; generated an ephemeral 256-bit signing key in memory
+2026-12-23T00:31:33.242+07:00  WARN 16840 --- [vivuviet-backend] [           main] c.example.vivuviet.security.JwtService   : AUTH_JWT_SECRET is unset or uses a public placeholder; generated an ephemeral 256-bit signing key in memory
+2026-12-23T00:31:33.246+07:00  WARN 16840 --- [vivuviet-backend] [           main] c.example.vivuviet.security.JwtService   : AUTH_JWT_SECRET is unset or uses a public placeholder; generated an ephemeral 256-bit signing key in memory
+2026-12-23T00:31:33.246+07:00  WARN 16840 --- [vivuviet-backend] [           main] c.example.vivuviet.security.JwtService   : AUTH_JWT_SECRET is unset or uses a public placeholder; generated an ephemeral 256-bit signing key in memory
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 s -- in com.example.vivuviet.unit.JwtServiceTest
+[INFO] Running com.example.vivuviet.unit.LoginAttemptServiceTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in com.example.vivuviet.unit.LoginAttemptServiceTest
+[INFO] Running com.example.vivuviet.unit.NormalizationUtilsTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.example.vivuviet.unit.NormalizationUtilsTest
+[INFO] Running com.example.vivuviet.unit.PricingStrategySelectionIntegrationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.example.vivuviet.unit.PricingStrategySelectionIntegrationTest
+[INFO] Running com.example.vivuviet.unit.RequestCorrelationFilterTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.example.vivuviet.unit.RequestCorrelationFilterTest
+[INFO] Running com.example.vivuviet.unit.service.AreaServiceImplTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 s -- in com.example.vivuviet.unit.service.AreaServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.AuthServiceImplTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.803 s -- in com.example.vivuviet.unit.service.AuthServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.BookingServiceImplTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.324 s -- in com.example.vivuviet.unit.service.BookingServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.CompanyAdminServiceImplTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 s -- in com.example.vivuviet.unit.service.CompanyAdminServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.CompanyCustomerServiceImplTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.187 s -- in com.example.vivuviet.unit.service.CompanyCustomerServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.CompanyDriverServiceImplTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.040 s -- in com.example.vivuviet.unit.service.CompanyDriverServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.CompanyIncidentServiceImplTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.030 s -- in com.example.vivuviet.unit.service.CompanyIncidentServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.DashboardServiceImplTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.example.vivuviet.unit.service.DashboardServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.DriverServiceImplTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.496 s -- in com.example.vivuviet.unit.service.DriverServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.ProfileServiceImplTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in com.example.vivuviet.unit.service.ProfileServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.RevenueServiceImplTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.example.vivuviet.unit.service.RevenueServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.RouteServiceImplTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.120 s -- in com.example.vivuviet.unit.service.RouteServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.TripServiceImplTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 s -- in com.example.vivuviet.unit.service.TripServiceImplTest
+[INFO] Running com.example.vivuviet.unit.service.VehicleServiceImplTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.034 s -- in com.example.vivuviet.unit.service.VehicleServiceImplTest
+[INFO] Running com.example.vivuviet.unit.TripHistoryEventListenerTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.example.vivuviet.unit.TripHistoryEventListenerTest
+[INFO] Running com.example.vivuviet.ViVuVietApplicationTests
+2026-12-23T00:31:35.636+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.ViVuVietApplicationTests]: ViVuVietApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:35.641+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.ViVuVietApplicationTests
+2026-12-23T00:31:35.642+07:00  INFO 16840 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.ViVuVietApplicationTests]: ViVuVietApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:31:35.644+07:00  INFO 16840 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.ViVuVietApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in com.example.vivuviet.ViVuVietApplicationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   PostgresTriggerIntegrationTest.trgTripsCompanyUniqueCode_rejectsDuplicateTripCodeIgnoringCase:58->world:151->AbstractPostgresIntegrationTest.saveUser:119 � DataIntegrityViolation could not execute statement [ERROR: duplicate key value violates unique constraint "uk_users_phone"
+  Detail: Key (phone)=(097777727) already exists.] [insert into users (account_status,created_at,email,full_name,password_hash,password_reset_at,password_reset_note,phone,phone_verified_at,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,?)]; SQL [insert into users (account_status,created_at,email,full_name,password_hash,password_reset_at,password_reset_note,phone,phone_verified_at,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,?)]; constraint [uk_users_phone]
+[INFO] 
+[ERROR] Tests run: 353, Failures: 0, Errors: 1, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:24 min
+[INFO] Finished at: 2026-12-23T00:31:36+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.6:test (default-test) on project Vi-vu-Viet: 
+[ERROR] 
+[ERROR] See <may>\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

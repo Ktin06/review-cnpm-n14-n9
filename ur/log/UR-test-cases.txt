@@ -1,0 +1,50 @@
+== TC-UR-02 không kho đơn lẻ nào đủ
+   TỒN kho-hn-01 trước => sp-keyboard-k2 | 16 | 0
+   UI: ['Chưa có một kho đáp ứng toàn bộ đơn hàng.'] | nút xác nhận: 0
+   đơn: DRAFT
+   TỒN kho-hn-01 sau => sp-keyboard-k2 | 16 | 0
+== TC-UR-03 CSV có 1 dòng sai → không lưu đơn nào
+   UI: Chưa có đơn hàng nào được ghi nhận (CSV_VALIDATION_FAILED) /  / Không có đơn nào được nhập vì dữ liệu còn lỗi /  / DÒNG TRÊN TỆP	CỘT DỮ LIỆU	CHI TIẾT LỖI / 3	product_code	PRODUCT_NOT_FOUND / 4	quantity	INVALID_QUANTITY
+   số đơn rv2-csv-*: 0
+== TC-UR-04 kho báo sai lệch → BLOCKED và trang Thông báo
+[422, {'code': 'VALIDATION_FAILED', 'message': 'Yêu cầu phân bổ có trường không hợp lệ.', 'details': []}]
+   confirm 200 
+   assign 200
+   nhiệm vụ: BLOCKED
+   TỒN kho-hn-01 sau báo sai lệch => sp-keyboard-k2 | 16 | 2
+== TC-UR-05 giao bù: đặt 4, giao 2, hoàn 2, bù 3 (vượt) rồi bù 2
+   confirm 200
+   TỒN kho-hn-01 sau giao 2/4 => sp-keyboard-k2 | 12 | 2
+   nhận hoàn 201
+   TỒN kho-hn-01 sau hoàn 2 => sp-keyboard-k2 | 14 | 2
+   bù 3: 409 SUPPLEMENT_EXCEEDS_MISSING
+   UI bù 2: ['Đã giữ tồn và tạo nhiệm vụ cho lô giao bổ sung.']
+   TỒN kho-hn-01 sau giữ bù 2 => sp-keyboard-k2 | 14 | 4
+   kết quả cuối: DELIVERED 4 / 4
+   TỒN kho-hn-01 cuối => sp-keyboard-k2 | 12 | 2
+== LỖI CŨ-1 sửa đơn thiếu lý do (DELTA-MOD-01)
+   không lý do: 422 VALIDATION_FAILED [{'field': 'reason', 'reason': 'invalid_reason'}]
+   có lý do: 200 ORDER_UPDATED | Khách báo sai tên
+== LỖI CŨ-2 đơn quá hạn đã đóng thiếu vẫn báo quá hạn (ORDER_DELIVERY_OVERDUE)
+   dời hạn giao về quá khứ bằng SQL (dựng dữ liệu): UPDATE 1
+   trước đóng: ORDER_DELIVERY_OVERDUE | OPEN; DELIVERY_FAILED_OR_PARTIAL | OPEN
+   THÔNG BÁO UI: Nhiệm vụ kho bị chặn
+HIGH · OPEN · WAREHOUSE_TASK · ddf3d142-b7cb-4d4c-ab29-02c647f953d5
+Cập nhật: 00:39 23 thg 12, 2026
+{
+  "reason": "Kệ chỉ còn 1 bàn phím",
+  "task_id": "ddf3d142-b7cb-4d4c-ab29-02c647f953d5",
+  "version": 4,
+  "order_id": "3cd172a2-8912-410c-bf33-61e1f384ec0c",
+  "updated_at": "2026-12-22T17:39:02.555+00:00",
+  "warehouse_id": "c66820a6-f181-4da1-8047-f266fa1d2082",
+  "allocation_id": "c5f9e509-a28e-46a4-a11a-acf314fa0397"
+}
+   đóng thiếu 201
+   sau đóng: ORDER_DELIVERY_OVERDUE | RESOLVED | AUTO_RESOLVED_RULE_NOT_DETECTED; DELIVERY_FAILED_OR_PARTIAL | RESOLVED | AUTO_RESOLVED_RULE_NOT_DETECTED
+== Lý do kết quả giao trong AuditLog
+rv2-don-01 | t | Khách chỉ nhận 3
+rv2-don-05 | t | Khách hẹn giao phần còn lại sau
+rv2-don-05 | t | 
+rv2-don-07 | t | Khách chỉ lấy 1
+== Quyền: kho xem nhật ký đơn 403 ; kho xem cảnh báo 403

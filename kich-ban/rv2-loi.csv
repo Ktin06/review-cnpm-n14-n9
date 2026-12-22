@@ -1,0 +1,4 @@
+order_code,recipient_name,recipient_phone,delivery_address,product_code,quantity
+rv2-csv-01,Khách A,0900000011,1 Phố A,sp-keyboard-k2,1
+rv2-csv-02,Khách B,0900000012,2 Phố B,sp-khong-co,1
+rv2-csv-03,Khách C,0900000013,3 Phố C,sp-keyboard-k2,0

@@ -1,0 +1,38 @@
+TỒN đầu => kho-hn-01 | sp-keyboard-k2 | 20 | 0 || kho-hn-01 | sp-monitor-24 | 10 | 0
+TỒN sau tạo nháp => kho-hn-01 | sp-keyboard-k2 | 20 | 0 || kho-hn-01 | sp-monitor-24 | 10 | 0
+KHO ĐỦ: Chọn kho đủ hàng
+kho-hn-01 · Kho Trung tâm Hà Nội
+TỒN sau xác nhận => kho-hn-01 | sp-keyboard-k2 | 20 | 5 || kho-hn-01 | sp-monitor-24 | 10 | 2
+TỒN sau READY => kho-hn-01 | sp-keyboard-k2 | 20 | 5 || kho-hn-01 | sp-monitor-24 | 10 | 2
+TỒN sau bàn giao => kho-hn-01 | sp-keyboard-k2 | 15 | 0 || kho-hn-01 | sp-monitor-24 | 8 | 0
+TỒN sau ghi kết quả 3/5 => kho-hn-01 | sp-keyboard-k2 | 15 | 0 || kho-hn-01 | sp-monitor-24 | 8 | 0
+LỖI THIẾU LÝ DO: ['lines[0].damage_reason không hợp lệ.']
+TỒN sau lần nhận bị từ chối => kho-hn-01 | sp-keyboard-k2 | 15 | 0 || kho-hn-01 | sp-monitor-24 | 8 | 0
+NHẬN HOÀN: ['Đã xác nhận phiếu 38935520 · sp-keyboard-k2 thực nhận 2, 1 tốt nhập kho, 1 hỏng (Vỡ phím khi vận chuyển)']
+TỒN sau nhận hoàn 1 tốt 1 hỏng => kho-hn-01 | sp-keyboard-k2 | 16 | 0 || kho-hn-01 | sp-monitor-24 | 8 | 0
+#supplement-reason {'input': [855, 969.390625, 242.5], 'label': [598.5, 993.390625, 242.5]}
+#close-short-reason {'input': [598.5, 1101.828125, 242.5], 'label': [342, 1125.828125, 242.5]}
+SAU ĐÓNG /control: rv2-don-01
+
+Số đã giao, số còn thiếu và lô đang xử lý theo từng mặt hàng
+
+Đã đóng thiếu
+HÀNG /orders: rv2-don-01	Đã xác nhận (CONFIRMED)	2 loại	Khách Review Hai	12 Phố Thử Nghiệm, Hà Nội	13.900.000 ₫	00:37:21 23/12/26	Chi tiết
+CHI TIẾT: Trạng thái: Đã xác nhận (CONFIRMED) · Số loại sản phẩm: 2 · Tổng tiền đơn: 13.900.000 ₫
+TIẾN ĐỘ/LỊCH SỬ: ['Đã đóng giao thiếu\nsp-keyboard-k2 · Đã giao 3/5\nĐặt 5 · Phân bổ 5 · Đang soạn/chờ 0 · Đã bàn giao 5\nThiếu 2 · Đang bù 0 · Đã hoàn 2 · Mất 0 · Chờ đối soát 0\nsp-monitor-24 · Đã giao 2/2\nĐặt 2 · Phân bổ 2 · Đang soạn/chờ 0 · Đã bàn giao 2\nThiếu 0 · Đang bù 0 · Đã hoàn 0 · Mất 0 · Chờ đối soát 0', 'Lịch sử thay đổi đơn hàng\nORDER_CLOSED_SHORT\nKhách đồng ý dừng nhận\n00:37:50 23/12/26 · 605003bb-7caa-480a-91bf-a155ffb19a43\nDữ liệu trước/sau\nRETURN_RECEIPT_CONFIRMED\nXác nhận thực nhận hàng hoàn tại kho gốc\n00:37:46 23/12/26 · bffed094-7684-4af4-a97e-a57205d66788\nDữ liệu trước/sau\nDELIVERY_RESULT_RECORDED\nKhông ghi lý do\n00:37:39 23/12/26 · 605003bb-7caa-480a-91bf-a155ffb19a43\nDữ liệu trước/sau\nCARRIER_SHIPMENT_HANDED_OVER\nKiểm đếm khớp số lượng phân bổ trên cả 2 dòng hàng.\n00:37:37 23/12/26 · 605003bb-7caa-480a-91bf-a155ffb19a43\nDữ liệu trước/sau\nCARRIER_SHIPMENT_CREATED\nKhông ghi lý do\n00:']
+ADMIN_BOOTSTRAPPED |  | -
+CARRIER_CREATED |  | admin01
+WAREHOUSE_STAFF_ASSIGNED |  | coordinator01
+ORDER_CREATED |  | coordinator01
+ALLOCATION_RESERVED | Xác nhận đơn và giữ hàng | coordinator01
+ORDER_CONFIRMED | Kho c66820a6-f181-4da1-8047-f266fa1d2082 đã giữ đủ hàng cho toàn bộ đơn. | coordinator01
+WAREHOUSE_TASK_ASSIGN |  | coordinator01
+WAREHOUSE_TASK_START |  | warehouse01
+WAREHOUSE_TASK_READY |  | warehouse01
+CARRIER_SHIPMENT_CREATED |  | coordinator01
+CARRIER_SHIPMENT_HANDED_OVER | Kiểm đếm khớp số lượng phân bổ trên cả 2 dòng hàng. | coordinator01
+DELIVERY_RESULT_RECORDED |  | coordinator01
+ALERT_OPENED |  | -
+RETURN_RECEIPT_CONFIRMED | Xác nhận thực nhận hàng hoàn tại kho gốc | warehouse01
+ORDER_CLOSED_SHORT | Khách đồng ý dừng nhận | coordinator01
+TỒN cuối => kho-hn-01 | sp-keyboard-k2 | 16 | 0 || kho-hn-01 | sp-monitor-24 | 8 | 0

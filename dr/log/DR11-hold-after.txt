@@ -1,0 +1,193 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 25018 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -----------------------< com.example:Vi-vu-Viet >-----------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 25018 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to flyway-community-db-support (https://maven.pkg.github.com/flyway/flyway-community-db-support): HTTP Status: 401
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to MavenFeed (https://red-gate.pkgs.visualstudio.com/MavenFeed/_packaging/MavenFeed/maven/v1/): HTTP Status: 401
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ Vi-vu-Viet ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 9 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ Vi-vu-Viet ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 180 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ Vi-vu-Viet ---
+[INFO] Copying 2 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ Vi-vu-Viet ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 55 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] <may>/src/test/java/com/example/vivuviet/AuthAndTripIntegrationTests.java: Some input files use or override a deprecated API.
+[INFO] <may>/src/test/java/com/example/vivuviet/AuthAndTripIntegrationTests.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ Vi-vu-Viet ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests
+00:28:11.150 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests]: BookingExpiryPolicyIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:28:11.500 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests
+00:28:11.708 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests]: BookingExpiryPolicyIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:28:11.713 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-12-23T00:28:12.395+07:00  INFO 45804 --- [vivuviet-backend] [           main] .v.i.BookingExpiryPolicyIntegrationTests : Starting BookingExpiryPolicyIntegrationTests using Java 21.0.13 with PID 45804 (started by may-review in <may>)
+2026-12-23T00:28:12.397+07:00  INFO 45804 --- [vivuviet-backend] [           main] .v.i.BookingExpiryPolicyIntegrationTests : The following 1 profile is active: "test"
+2026-12-23T00:28:15.094+07:00  INFO 45804 --- [vivuviet-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T00:28:15.550+07:00  INFO 45804 --- [vivuviet-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 426 ms. Found 22 JPA repository interfaces.
+2026-12-23T00:28:17.220+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T00:28:17.361+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-23T00:28:18.361+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T00:28:18.404+07:00  INFO 45804 --- [vivuviet-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-23T00:28:18.665+07:00  INFO 45804 --- [vivuviet-backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:vivuviet-test user=SA
+2026-12-23T00:28:18.667+07:00  INFO 45804 --- [vivuviet-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-23T00:28:18.745+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:vivuviet-test]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: vivuviet-test/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-23T00:28:21.426+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T00:28:21.587+07:00  INFO 45804 --- [vivuviet-backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T00:28:21.954+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-23T00:28:25.751+07:00  WARN 45804 --- [vivuviet-backend] [           main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: e1fd0f45-9984-4117-bf6d-2ed519147085
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-23T00:28:25.775+07:00  INFO 45804 --- [vivuviet-backend] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-23T00:28:27.066+07:00  INFO 45804 --- [vivuviet-backend] [           main] .v.i.BookingExpiryPolicyIntegrationTests : Started BookingExpiryPolicyIntegrationTests in 15.242 seconds (process running for 17.65)
+2026-12-23T00:28:27.070+07:00  WARN 45804 --- [vivuviet-backend] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-23T00:28:27.071+07:00  WARN 45804 --- [vivuviet-backend] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (<may>\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.15\byte-buddy-agent-1.18.15.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.06 s -- in com.example.vivuviet.integration.BookingExpiryPolicyIntegrationTests
+2026-12-23T00:28:28.837+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-12-23T00:28:29.259+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.t.d.DockerClientProviderStrategy       : Loaded org.testcontainers.dockerclient.NpipeSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+2026-12-23T00:28:29.981+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with local Npipe socket (npipe:////./pipe/docker_engine)
+2026-12-23T00:28:29.985+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-23T00:28:30.013+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.9.2
+  API Version: 1.56
+  Operating System: Docker Desktop
+  Total Memory: 15874 MB
+  Labels: 
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli
+2026-12-23T00:28:30.037+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-23T00:28:30.041+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-23T00:28:30.270+07:00  INFO 45804 --- [vivuviet-backend] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-12-23T00:28:30.455+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.t.utility.RegistryAuthLocator          : Credential helper/store (docker-credential-desktop) does not have credentials for https://index.docker.io/v1/
+2026-12-23T00:28:30.793+07:00  INFO 45804 --- [vivuviet-backend] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 0ad453be35b259b464c4eca0290abbe2bf4fb2f13db5f0489e839343c441f26f
+2026-12-23T00:28:31.401+07:00  INFO 45804 --- [vivuviet-backend] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT1.1308018S
+2026-12-23T00:28:31.415+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-23T00:28:31.416+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-23T00:28:31.418+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
+[INFO] Running com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests
+2026-12-23T00:28:31.422+07:00  INFO 45804 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests]: PostgresExpiredHoldSeatCountTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:28:31.427+07:00  INFO 45804 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests
+2026-12-23T00:28:31.429+07:00  INFO 45804 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests]: PostgresExpiredHoldSeatCountTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:28:31.430+07:00  INFO 45804 --- [vivuviet-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.vivuviet.integration.AbstractPostgresIntegrationTest]: AbstractPostgresIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-23T00:28:31.433+07:00  INFO 45804 --- [vivuviet-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.vivuviet.ViVuVietApplication for test class com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-12-23T00:28:31.516+07:00  INFO 45804 --- [vivuviet-backend] [           main] .e.v.i.PostgresExpiredHoldSeatCountTests : Starting PostgresExpiredHoldSeatCountTests using Java 21.0.13 with PID 45804 (started by may-review in <may>)
+2026-12-23T00:28:31.517+07:00  INFO 45804 --- [vivuviet-backend] [           main] .e.v.i.PostgresExpiredHoldSeatCountTests : The following 1 profile is active: "testcontainers"
+2026-12-23T00:28:32.150+07:00  INFO 45804 --- [vivuviet-backend] [           main] tc.postgres:16-alpine                    : Creating container for image: postgres:16-alpine
+2026-12-23T00:28:32.260+07:00  INFO 45804 --- [vivuviet-backend] [           main] tc.postgres:16-alpine                    : Container postgres:16-alpine is starting: f5ee81209f0278af308cc1db0f1469d83fd6478652e0e53a3b32a1e6de2a1eb1
+2026-12-23T00:28:34.052+07:00  INFO 45804 --- [vivuviet-backend] [           main] tc.postgres:16-alpine                    : Container postgres:16-alpine started in PT1.9022064S
+2026-12-23T00:28:34.052+07:00  INFO 45804 --- [vivuviet-backend] [           main] tc.postgres:16-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:59745/test?loggerLevel=OFF)
+2026-12-23T00:28:34.156+07:00  INFO 45804 --- [vivuviet-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T00:28:34.253+07:00  INFO 45804 --- [vivuviet-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 95 ms. Found 22 JPA repository interfaces.
+2026-12-23T00:28:34.574+07:00  INFO 45804 --- [vivuviet-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-23T00:28:34.747+07:00  INFO 45804 --- [vivuviet-backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@11ade3d0
+2026-12-23T00:28:34.748+07:00  INFO 45804 --- [vivuviet-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-23T00:28:34.767+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:59745/test?loggerLevel=OFF (PostgreSQL 16.15)
+2026-12-23T00:28:34.870+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-23T00:28:34.876+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 8 migrations (execution time 00:00.052s)
+2026-12-23T00:28:34.897+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-23T00:28:34.978+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-23T00:28:35.001+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - init auth module"
+2026-12-23T00:28:35.072+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - init company hr module"
+2026-12-23T00:28:35.131+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - init area route module"
+2026-12-23T00:28:35.179+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - init vehicle seat layout module"
+2026-12-23T00:28:35.249+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - init trip operation module"
+2026-12-23T00:28:35.346+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - init booking ticket module"
+2026-12-23T00:28:35.415+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - init integrity triggers"
+2026-12-23T00:28:35.444+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - extend trip incidents handling"
+2026-12-23T00:28:35.467+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 8 migrations to schema "public", now at version v8 (execution time 00:00.333s)
+2026-12-23T00:28:35.536+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T00:28:35.577+07:00  INFO 45804 --- [vivuviet-backend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T00:28:35.596+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:59745/test?loggerLevel=OFF]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.15
+	Default catalog/schema: test/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-23T00:28:35.859+07:00  INFO 45804 --- [vivuviet-backend] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T00:28:35.923+07:00  INFO 45804 --- [vivuviet-backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T00:28:36.493+07:00  WARN 45804 --- [vivuviet-backend] [           main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 6a13963c-f8f7-47df-91b7-65e7c07c048d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-23T00:28:36.494+07:00  INFO 45804 --- [vivuviet-backend] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-23T00:28:36.726+07:00  INFO 45804 --- [vivuviet-backend] [           main] .e.v.i.PostgresExpiredHoldSeatCountTests : Started PostgresExpiredHoldSeatCountTests in 5.27 seconds (process running for 27.31)
+2026-12-23T00:28:36.727+07:00  WARN 45804 --- [vivuviet-backend] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-23T00:28:36.727+07:00  WARN 45804 --- [vivuviet-backend] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.870 s -- in com.example.vivuviet.integration.PostgresExpiredHoldSeatCountTests
+[INFO] Running com.example.vivuviet.unit.service.TripServiceImplTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.676 s -- in com.example.vivuviet.unit.service.TripServiceImplTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:03 min
+[INFO] Finished at: 2026-12-23T00:28:40+07:00
+[INFO] ------------------------------------------------------------------------
