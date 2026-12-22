@@ -88,19 +88,4 @@ GitHub backend không có Pull Request (tên merge nhắc "pull request #15–24
 
 ## DR09 – Đóng góp thành viên
 
-`git shortlog -sn --no-merges` trên main mới của 4 repo, đối chiếu bảng tự khai V2.
-
-| Thành viên | Backend | Admin | Driver | User | Tổng | Tự khai V2 |
-|---|---:|---:|---:|---:|---:|---:|
-| Đỗ Lê Hoàng | 7 | 10 | 19 | 33 | 69 | 69 |
-| Vũ Hoàng Dương | 57 | 4 | 4 | 3 | 68 | 67 |
-| Phạm Quốc Anh | 49 | 12 | 0 | 2 | 63 | 63 |
-| Nguyễn Thái Bình | 1 | 32 | 14 | 12 | 59 | 59 |
-| Hà Đức Duy | 1 | 8 | 31 | 19 | 59 | 59 |
-| Lê Quang Lộc | 44 | 2 | 12 | 0 | 58 | 58 |
-| Mạnh Hà Huy | 49 | 3 | 0 | 0 | 52 | 52 |
-| Lại Quốc Minh | 15 | 13 | 17 | 6 | 51 | 51 |
-| **Tổng** | **223** | **84** | **97** | **75** | **479** | **478** |
-
-- Lệch 1 ở Vũ Hoàng Dương: commit `b9b793c` tên `Vhd` tạo sau khi nhóm chốt bảng. Người review gộp `Vhd` cho Vũ Hoàng Dương theo chữ viết tắt, cần nhóm xác nhận.
-- Số commit chỉ là dấu vết, không phải thước đo công sức. Ví dụ [`2b847d8`](https://github.com/ViVuViet/ViVuViet-backend/commit/2b847d8bad29b2176dd22c33fdeb3cf6daef9d24) là một commit sửa "14 QA audit bugs", ngang nhiều commit nhỏ.
+Xem [phân tích đầy đủ theo hướng dẫn C5.5](phan-tich-dong-gop.md): tổ chức repo, danh tính, bảng đóng góp, nhịp làm việc, cảnh báo và phản biện.

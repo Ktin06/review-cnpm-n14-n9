@@ -1,0 +1,77 @@
+cap xoa+them cung duong dan: 303 giong het: 303 khac tac gia: 302 dong: 34179
+so file khac nhau (khac tac gia): 291
+('backend', 'Lai Quoc Minh', 'Lai Quoc Minh') 1 giong 1 dong 3
+('frontend-admin', 'Ha Duc Duy', 'Manh Ha Huy') 26 giong 26 dong 5582
+('frontend-admin', 'Manh Ha Huy', 'Le Quang Loc') 3 giong 3 dong 461
+('frontend-admin', 'Nguyen Thai Binh', 'Lai Quoc Minh') 6 giong 6 dong 157
+('frontend-admin', 'Nguyen Thai Binh', 'Le Quang Loc') 27 giong 27 dong 3086
+('frontend-admin', 'Nguyen Thai Binh', 'Manh Ha Huy') 13 giong 13 dong 2718
+('frontend-admin', 'Nguyen Thai Binh', 'Pham Quoc Anh') 60 giong 60 dong 6685
+('frontend-admin', 'Nguyen Thai Binh', 'Vu Hoang Duong') 40 giong 40 dong 2125
+('frontend-admin', 'Pham Quoc Anh', 'Lai Quoc Minh') 4 giong 4 dong 548
+('frontend-admin', 'Pham Quoc Anh', 'Vu Hoang Duong') 4 giong 4 dong 533
+('frontend-driver', 'Ha Duc Duy', 'Le Quang Loc') 40 giong 40 dong 5698
+('frontend-driver', 'Ha Duc Duy', 'Vu Hoang Duong') 26 giong 26 dong 1443
+('frontend-user', 'Ha Duc Duy', 'Do Le Hoang') 4 giong 4 dong 815
+('frontend-user', 'Ha Duc Duy', 'Pham Quoc Anh') 3 giong 3 dong 289
+('frontend-user', 'Ha Duc Duy', 'Vu Hoang Duong') 32 giong 32 dong 3061
+('frontend-user', 'Nguyen Thai Binh', 'Pham Quoc Anh') 7 giong 7 dong 665
+('frontend-user', 'Nguyen Thai Binh', 'Vu Hoang Duong') 7 giong 7 dong 310
+giao {'Nguyen Thai Binh': 15746, 'Ha Duc Duy': 16888, 'Pham Quoc Anh': 1081, 'Manh Ha Huy': 461}
+nhan {'Lai Quoc Minh': 705, 'Manh Ha Huy': 8300, 'Le Quang Loc': 9245, 'Vu Hoang Duong': 7472, 'Pham Quoc Anh': 7639, 'Do Le Hoang': 815}
+54 commit
+frontend-admin bf46aa771da785997d19ee0288b7452aff06ef57 Ha Duc Duy 2026-12-20T16:00:00+07:00 refactor(admin): bàn giao module quản lý chuyến — components
+frontend-driver 9a7c84143add9edee13d035bbfd08613f46ea6a2 Ha Duc Duy 2026-12-20T16:15:00+07:00 test(driver): gỡ 12 file kiểm thử đã bàn giao — nhóm 1
+frontend-admin 03a8d977958d5c349a647f13ea3ae7dfc4ec90ff Ha Duc Duy 2026-12-20T16:25:00+07:00 refactor(admin): bàn giao module quản lý chuyến — hooks, utils, data
+frontend-user 79c1fb8cb12107dd8d1038c61e873fc1460231b1 Ha Duc Duy 2026-12-20T16:30:00+07:00 test(user): gỡ 12 file kiểm thử đã bàn giao — nhóm 1
+frontend-driver 52206a80b0222731acaf726c73793f3d40b9aec4 Ha Duc Duy 2026-12-20T16:40:00+07:00 test(driver): gỡ 15 file kiểm thử đã bàn giao — nhóm 2
+frontend-driver 7ffe9d3314e3b47b2f5803aacad5165100092c95 Ha Duc Duy 2026-12-20T16:53:00+07:00 test(driver): gỡ 10 file kiểm thử đã bàn giao — nhóm 3
+frontend-user 4dd53f3a064fbabb91e0c4e2dbb76f548d62c4da Ha Duc Duy 2026-12-20T16:55:00+07:00 test(user): gỡ 13 file kiểm thử đã bàn giao — nhóm 2
+frontend-admin fa5ddf087f4b6c0545c3393887e0d5548163a4ef Nguyen Thai Binh 2026-12-20T16:58:00+07:00 test(admin): gỡ 13 file kiểm thử đã bàn giao — nhóm 1
+frontend-user 82b1845dcbd6318c281fdc53ee90dd0857548197 Ha Duc Duy 2026-12-20T17:08:00+07:00 test(user): gỡ 13 file kiểm thử đã bàn giao — nhóm 3 và tài liệu kiểm thử
+frontend-driver 78a200cab8e6eb48002f320fc351c1cd7a65b3c4 Ha Duc Duy 2026-12-20T17:13:00+07:00 test(driver): gỡ 14 file kiểm thử đã bàn giao — nhóm 4
+frontend-admin 6c1a50bb8bb95d729cf2f9737e7ab2af1b2cb7ba Nguyen Thai Binh 2026-12-20T17:25:00+07:00 test(admin): gỡ 13 file kiểm thử đã bàn giao — nhóm 2
+frontend-admin 896d898a95232d7247818dafc29c9e6dff03158d Nguyen Thai Binh 2026-12-20T17:40:00+07:00 test(admin): gỡ 12 file kiểm thử đã bàn giao — nhóm 3
+frontend-driver d829788051d658a9a57217c8bfbdb161e3c64a6c Ha Duc Duy 2026-12-20T17:40:00+07:00 docs(driver): gỡ 7 tài liệu kiểm thử đã bàn giao
+frontend-driver bc8d1c77eba7931a35db612fd3022bd70c64a608 Ha Duc Duy 2026-12-20T17:55:00+07:00 refactor(driver): bàn giao module chuyen
+frontend-user 69db53b2f1528ebafbdc2e3d2877aebd5de86b32 Nguyen Thai Binh 2026-12-20T17:55:00+07:00 test(user): gỡ 9 file kiểm thử đã bàn giao
+frontend-admin d1c28b92e28b676db088f459c02eb51f5557f3fa Nguyen Thai Binh 2026-12-20T18:02:00+07:00 test(admin): gỡ 16 file kiểm thử đã bàn giao — nhóm 4
+frontend-user 3019424e62451d2ad68a1c18ff595c6b9f2ea60b Nguyen Thai Binh 2026-12-20T18:10:00+07:00 refactor(user): bàn giao module ho-so
+frontend-admin 23444769cee847fe934bca85f449eac33c6665cc Nguyen Thai Binh 2026-12-20T18:31:00+07:00 test(admin): gỡ 12 file kiểm thử đã bàn giao — nhóm 5
+frontend-driver 34dbd1949b9b0f8b71097823def9a2e1108cd7b9 Le Quang Loc 2026-12-20T18:46:00+07:00 refactor(driver): nhận bàn giao module chuyen (8 file)
+frontend-admin 4f741924e8a8c2506d8a6fb0f3a52728747f879f Nguyen Thai Binh 2026-12-20T18:48:00+07:00 test(admin): gỡ 21 file kiểm thử đã bàn giao — nhóm 6
+frontend-user 73b93cb5853025f6b33c25809b77112d194d4a67 Do Le Hoang 2026-12-20T19:01:00+07:00 test(user): nhận bàn giao 4 file kiểm thử
+frontend-driver ab0208087ed5f51bf211f0e5b8a90083a0dc3cb5 Le Quang Loc 2026-12-20T19:03:00+07:00 test(driver): nhận bàn giao 10 file kiểm thử-1
+frontend-admin 979513b40483ac834059a7d97073f1592c86d82e Nguyen Thai Binh 2026-12-20T19:12:00+07:00 docs(admin): gỡ 7 tài liệu kiểm thử đã bàn giao
+frontend-admin af932ba8481fc214140790dae33210b6a124a061 Nguyen Thai Binh 2026-12-20T19:24:00+07:00 refactor(admin): bàn giao module don-dat
+frontend-driver 3bf03ac618611aff7cdf8ec14cb44f7f2e25cde8 Le Quang Loc 2026-12-20T19:27:00+07:00 test(driver): nhận bàn giao 5 file kiểm thử và 5 tài liệu-2
+frontend-driver 6457fb6382efadf358a024f45f95d78daec8a9b6 Le Quang Loc 2026-12-20T19:39:00+07:00 test(driver): nhận bàn giao 12 file kiểm thử-3
+frontend-user 6f3e893c465fb5e28da49889c64fb9b3fda92f8d Vu Hoang Duong 2026-12-20T19:42:00+07:00 test(user): nhận bàn giao 10 file kiểm thử-1
+frontend-admin 436bd434f062ff05a9724d6f708374d674543bf3 Nguyen Thai Binh 2026-12-20T19:43:00+07:00 refactor(admin): bàn giao module khach-hang
+frontend-user b9b9363f01461e28f9b3b6dce3d765c39a82cf17 Vu Hoang Duong 2026-12-20T19:54:00+07:00 test(user): nhận bàn giao 11 file kiểm thử và 1 tài liệu-2
+frontend-admin 9835466dc3535e764737c840e06a18d0afcc421b Nguyen Thai Binh 2026-12-20T20:09:00+07:00 refactor(admin): bàn giao module xe
+frontend-user 62d88d13fa80101dc5b4749860c42e0a223d87f6 Vu Hoang Duong 2026-12-20T20:13:00+07:00 test(user): nhận bàn giao 17 file kiểm thử-3
+frontend-driver efc2f29eb97e87befc1918704aca882d202baeb4 Vu Hoang Duong 2026-12-20T20:24:00+07:00 test(driver): nhận bàn giao 12 file kiểm thử và 2 tài liệu-1
+frontend-driver e35c5ebd31fc71e8149e1d257e7a247515deb068 Vu Hoang Duong 2026-12-20T20:38:00+07:00 test(driver): nhận bàn giao 12 file kiểm thử-2
+frontend-admin 6518f99aed4893512abcb75be248c319e096097d Lai Quoc Minh 2026-12-20T20:44:00+07:00 test(admin): nhận bàn giao 6 file kiểm thử
+frontend-user c06cddc982c41db5ef21d66c5039cf40b1be7f12 Pham Quoc Anh 2026-12-20T20:53:00+07:00 refactor(user): nhận bàn giao module ho-so (5 file)
+frontend-user 383ea9ef8ac7edb3ca13db52bbdd4d88e9a10e8b Pham Quoc Anh 2026-12-20T21:14:00+07:00 test(user): nhận bàn giao 5 file kiểm thử
+frontend-admin 68953acd7fad423a899c31806849f30a0adcc88f Manh Ha Huy 2026-12-20T21:28:00+07:00 refactor(admin): nhận bàn giao module chuyen (26 file)
+frontend-admin d6c8ac52d2912f4bd7bc467190bc6e693c7fa27d Manh Ha Huy 2026-12-20T21:51:00+07:00 test(admin): nhận bàn giao 12 file kiểm thử và 1 tài liệu
+frontend-admin 0858a17f5804cdb113cc59e35bacaa3fe39ebb44 Le Quang Loc 2026-12-20T22:20:00+07:00 refactor(admin): nhận bàn giao module xe (27 file)
+frontend-admin bd2339523ca0fd5bf660c9d56560ac2f9b3a8030 Vu Hoang Duong 2026-12-20T22:58:00+07:00 test(admin): nhận bàn giao 11 file kiểm thử-1
+frontend-admin 7f95e1a35d8889e41e96bd2212011beab8f08b1f Vu Hoang Duong 2026-12-20T23:18:00+07:00 test(admin): nhận bàn giao 8 file kiểm thử và 2 tài liệu-2
+frontend-admin 4daf538579eb5ed0459211e199c86a7ebc6d1bdf Vu Hoang Duong 2026-12-20T23:45:00+07:00 test(admin): nhận bàn giao 19 file kiểm thử-3
+frontend-admin 4e86322099857320f5e7f79f9522d50b832b463d Pham Quoc Anh 2026-12-21T00:22:00+07:00 refactor(admin): nhận bàn giao module don-dat (13 file)
+frontend-admin f781ed37925576d5a69dcf4ffb1437f036027c9c Pham Quoc Anh 2026-12-21T00:51:00+07:00 refactor(admin): nhận bàn giao module khach-hang (12 file)
+frontend-admin bb3e470cb75801dade31d1a2d0b758fd277ab112 Pham Quoc Anh 2026-12-21T01:08:00+07:00 test(admin): nhận bàn giao 12 file kiểm thử-1
+frontend-admin 620b3603dd8dd2297a891cf7df13b542510d3b84 Pham Quoc Anh 2026-12-21T01:32:00+07:00 test(admin): nhận bàn giao 8 file kiểm thử và 4 tài liệu-2
+frontend-admin 2893861f929a9f50ebd6a897db0ba0d43a20442c Pham Quoc Anh 2026-12-21T01:44:00+07:00 test(admin): nhận bàn giao 11 file kiểm thử-3
+backend a9d2b86f7041fe4a08775a60b0ac53db7fc86d44 Lai Quoc Minh 2026-12-21T07:45:00+07:00 fix(be): bat buoc AUTH_JWT_SECRET ngoai dev/test, tat demo data mac dinh (BUG-03)
+backend 64ba81e2cf1e7e863375947f36b0f21cd8e68655 Lai Quoc Minh 2026-12-21T19:20:00+07:00 fix(be): bat lai seed data mac dinh moi moi truong, seed data khong phai bug (BUG-03)
+frontend-admin 4b5167854b460f5334754803cd3a0b8d79ac8ec3 Pham Quoc Anh 2026-12-21T21:31:36+07:00 refactor(admin): tinh chinh chuyen 8 file test ban giao sang Minh/Duong (R5)
+frontend-admin be77142e43fa132fcd935f6f0d2eb409d00d6622 Lai Quoc Minh 2026-12-21T21:31:47+07:00 refactor(admin): nhan ban giao 4 file test tu Anh (tinh chinh R5)
+frontend-admin 87336607fb765fe6220f0a638f81b7da4ba3788c Vu Hoang Duong 2026-12-21T21:32:02+07:00 refactor(admin): nhan ban giao 4 file test tu Anh (tinh chinh R5)
+frontend-admin eb3febc3617ad55cd32a5c5fa61afad9e1f77aa1 Manh Ha Huy 2026-12-21T21:32:12+07:00 refactor(admin): tinh chinh chuyen 3 file test ban giao cho Loc (R5)
+frontend-admin acf96fd4ae6b112ec3655f054b7638cec8232566 Le Quang Loc 2026-12-21T21:32:20+07:00 refactor(admin): nhan ban giao 3 file test tu Huy (tinh chinh R5)
+KHAC NOI DUNG []
