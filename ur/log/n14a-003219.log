@@ -1,0 +1,27 @@
+N14-A - Đơn quá hạn giao không lập được vận đơn
+Commit: f7e18da00e584b84fbe18edd2d4c4b067abf1ccc (main, Nhóm 14)
+Bắt đầu: 25/12/2026 00:32:19
+
+Hạn giao của rv3-han-02 rv3-bu-02 rv3-truochan-02 : 25/12/2026 00:33:08 | dựng xong lúc 00:32:35
+Đã qua hạn lúc 00:33:10
+
+== CA 1: đơn rv3-han-02 (5 chiếc, kho đã 'Sẵn sàng', chưa có vận đơn, đã qua hạn giao)
+  Hạn bàn giao ngày mai   -> Hạn bàn giao phải trước hạn giao đủ của đơn hàng.
+  Hạn bàn giao hôm qua    -> Hạn bàn giao phải ở tương lai.
+  Form sửa đơn có ô hạn giao: False
+  Gọi API lùi hạn giao    -> 409 ORDER_FULFILLMENT_LOCKED Sau xác nhận chỉ có thể sửa điện thoại và địa chỉ giao.
+
+== CA 2: đơn rv3-bu-02 (đã giao 3/5, kho đã nhận hoàn 2, đã qua hạn giao) - lập lô giao bù 2 chiếc
+  Giữ hàng giao bù        -> Đã giữ tồn và tạo nhiệm vụ cho lô giao bổ sung.
+  Tồn thực tế/đang giữ: 188/52
+  Hạn bàn giao ngày mai   -> Hạn bàn giao phải trước hạn giao đủ của đơn hàng.
+  Hạn bàn giao hôm qua    -> Hạn bàn giao phải ở tương lai.
+  Hủy đơn để tạo lại      -> 409 FULFILLMENT_ALREADY_ISSUED Không thể hủy đơn vì một phần hàng đã xuất kho.
+  Đóng thiếu khi còn lô bù -> 409 CLOSE_SHORT_BLOCKED Cần có kết quả giao thiếu và hoàn tất các công việc đang xử lý.
+  Trạng thái lô bù: HELD / nhiệm vụ READY / số vận đơn 0
+
+== ĐỐI CHỨNG
+  rv3-khonghan-02: không đặt hạn giao, hạn bàn giao ngày mai -> Đã tạo vận đơn nháp DEMO-20261225-611965EA0991.
+  rv3-truochan-02: vận đơn nháp lập TRƯỚC khi hết hạn, bàn giao SAU khi hết hạn -> 200 HANDED_OVER
+
+Kết thúc: 25/12/2026 00:33:42

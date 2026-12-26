@@ -1,0 +1,34 @@
+N14-C - Nhận hàng hoàn đồng thời với chỉnh tồn, 60 lượt, chỉnh tồn gửi sau 0-29 ms
+Commit: f7e18da00e584b84fbe18edd2d4c4b067abf1ccc (main, Nhóm 14)
+Bắt đầu: 25/12/2026 00:38:04
+
+== ĐỐI CHỨNG: gửi lần lượt
+  nhận hoàn 201, chỉnh tồn 200
+  nhận hoàn 201, chỉnh tồn 200
+
+== ĐỒNG THỜI: 60 lượt
+   43 lượt: nhận hoàn 201  / chỉnh tồn 409 CONCURRENT_UPDATE
+   13 lượt: nhận hoàn 201  / chỉnh tồn 200 
+    3 lượt: nhận hoàn 201  / chỉnh tồn 500 INTERNAL_ERROR
+    1 lượt: nhận hoàn 500 INTERNAL_ERROR / chỉnh tồn 200 
+
+=> HTTP 500: 4/60 lượt; 'deadlock detected' trong log PostgreSQL: 4
+Nội dung người dùng nhận được khi lỗi: {'nhận hoàn': {'code': 'INTERNAL_ERROR', 'message': 'Hệ thống gặp lỗi ngoài dự kiến.', 'details': []}, 'chỉnh tồn': {'code': 'INTERNAL_ERROR', 'message': 'Hệ thống gặp lỗi ngoài dự kiến.', 'details': []}}
+Độ lệch (ms) của các lượt lỗi: [6, 7, 16, 7]
+
+Trích log PostgreSQL:
+t starting: time
+2026-12-24 17:38:11.821 UTC [3287] ERROR:  deadlock detected
+2026-12-24 17:38:11.821 UTC [3287] DETAIL:  Process 3287 waits for ShareLock on transaction 1419; blocked by process 3229.
+	Process 3229 waits for ShareLock on transaction 1418; blocked by process 3287.
+	Process 3287: INSERT INTO "public"."return_receipts" ("id","allocation_id","delivery_attempt_id","warehouse_id","idempotency_key","payload_hash","status","confirmed_by","confirmed_at","version") VALUES ($1,$2,$3,$4,$5,$6,CAST($7::text AS "public"."return_receipt_status"),$8,$9,$10) RETURNING "public"."return_receipts"."id"
+	Process 3229: UPDATE "public"."inventories" SET "quantity" = $1, "version" = ("public"."inventories"."version" + $2), "updated_by" = $3, "updated_at" = $4 WHERE ("public"."inventories"."id" IN ($5) AND (("public"."inventories"."warehouse_id" = $6 AND "public"."inventories"."product_id" = $7) AND 1=1)) RETURNING "public"."inventories"."id", "public"."inventories"."warehouse_id", "public"."inventories"."product_id", "public"."inventories"."quantity", "public"."inventories"."reserved_quantity", "public"."inventories"."version", "public"."inventories"."updated_by", "public"."inventories"."created_at", "public"."inventories"."updated_at"
+2026-12-24 17:38:11.821 UTC [3287] HINT:  See server log for query details.
+2026-12-24 17:38:11.821 UTC [3287] CONTEXT:  while locking tuple (0,1) in relation "warehouses"
+	SQL statement "SELECT 1 FROM ONLY "public"."warehouses" x WHERE "id" OPERATOR(pg_catalog.=) $1 FOR KEY SHARE OF x"
+2026-12-24 17:38:11.821
+
+== Tồn cuối có khớp lịch sử biến động không
+  tồn hiện tại: 5895 | after_on_hand của biến động cuối: 5895 | tổng delta: 5895
+
+Kết thúc: 25/12/2026 00:38:23

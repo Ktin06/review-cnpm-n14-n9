@@ -1,0 +1,26 @@
+N9-A - Khách hủy vé đồng thời với tài xế thu tiền, 60 lượt
+Commit: b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad (main, Nhóm 9 backend) - bản gốc cổng 8080
+Bắt đầu: 25/12/2026 00:28:32
+
+Chuyến SCHEDULED: RV3-D935FFD9 | SCHEDULED
+
+== ĐỐI CHỨNG: gửi lần lượt, 3 lượt mỗi chiều
+  thu tiền trước -> 200, khách hủy sau -> 409 (Không thể tự hủy đơn đặt vé đã thu tiền, vui lòng liên hệ nhà xe); vé CONFIRMED, khoản thu 1
+  thu tiền trước -> 200, khách hủy sau -> 409 (Không thể tự hủy đơn đặt vé đã thu tiền, vui lòng liên hệ nhà xe); vé CONFIRMED, khoản thu 1
+  thu tiền trước -> 200, khách hủy sau -> 409 (Không thể tự hủy đơn đặt vé đã thu tiền, vui lòng liên hệ nhà xe); vé CONFIRMED, khoản thu 1
+  khách hủy trước -> 200, thu tiền sau -> 409 (Chỉ được thu tiền cho vé đã xác nhận); vé CANCELLED, khoản thu 0
+  khách hủy trước -> 200, thu tiền sau -> 409 (Chỉ được thu tiền cho vé đã xác nhận); vé CANCELLED, khoản thu 0
+  khách hủy trước -> 200, thu tiền sau -> 409 (Chỉ được thu tiền cho vé đã xác nhận); vé CANCELLED, khoản thu 0
+
+== ĐỒNG THỜI: 60 lượt, mỗi lượt một vé mới
+   48 lượt: thu 200 / hủy 200 / vé CANCELLED / đơn CANCELLED / khoản thu 1
+    8 lượt: thu 409 / hủy 200 / vé CANCELLED / đơn CANCELLED / khoản thu 0
+    4 lượt: thu 200 / hủy 409 / vé CONFIRMED / đơn CONFIRMED / khoản thu 1
+
+=> LỖI (vé đã CANCELLED nhưng tiền đã thu): 48/60 lượt
+Ví dụ mã đơn: BK9986BD3925F2, BKF55BFB261E02, BKD3BF7B11360E, BK00894107F011, BKF0EA2180D1DD
+Một ca lỗi trong DB (mã đơn, trạng thái đơn, lúc hủy, trạng thái vé, tiền thu, lúc thu):
+   BK9986BD3925F2 | CANCELLED | 2026-12-24 17:28:37.366699+00 | CANCELLED | 100000 | 2026-12-24 17:28:37.372628+00
+Màn tài xế còn thấy vé này trong danh sách khách: False | số tiền: {'expectedRevenue': 700000, 'collectedRevenue': 700000}
+
+Kết thúc: 25/12/2026 00:29:21

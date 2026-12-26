@@ -1,0 +1,27 @@
+N9-B - Admin hủy chuyến đồng thời với tài xế xuất bến, 50 lượt
+Commit: b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad (main, Nhóm 9 backend) - bản gốc cổng 8080
+Bắt đầu: 25/12/2026 00:28:32
+
+== ĐỐI CHỨNG: gửi lần lượt
+  xuất bến trước -> 200, hủy sau -> 409 (Chỉ được hủy chuyến chưa khởi hành); chuyến IN_PROGRESS, vé CONFIRMED
+  hủy trước -> 200, xuất bến sau -> 409 (Chỉ có thể xuất bến chuyến đang ở trạng thái đã lên lịch); chuyến CANCELLED, vé CANCELLED
+  xuất bến trước -> 200, hủy sau -> 409 (Chỉ được hủy chuyến chưa khởi hành); chuyến IN_PROGRESS, vé CONFIRMED
+  hủy trước -> 200, xuất bến sau -> 409 (Chỉ có thể xuất bến chuyến đang ở trạng thái đã lên lịch); chuyến CANCELLED, vé CANCELLED
+
+== ĐỒNG THỜI: 50 lượt, mỗi lượt một chuyến mới có 1 vé đã xác nhận
+   48 lượt: xuất bến 200 / hủy 200 / chuyến IN_PROGRESS / đơn CANCELLED / vé CANCELLED
+    2 lượt: xuất bến 200 / hủy 409 / chuyến IN_PROGRESS / đơn CONFIRMED / vé CONFIRMED
+
+=> LỖI (chuyến IN_PROGRESS nhưng vé đã CANCELLED): 48/50 lượt
+Ví dụ mã chuyến: RV3-39EC8CB7, RV3-E645C526, RV3-167330FC, RV3-AD7102B3, RV3-FF074FC5
+Một ca lỗi trong DB (mã, trạng thái, bán vé, lúc hủy, lý do hủy, xuất bến thực tế):
+   RV3-FB19456E | IN_PROGRESS | CLOSED |  |  | 2026-12-24 17:29:15.943686+00
+Lịch sử chuyến:
+   CREATED | 2026-12-24 17:29:15.571693+00 | Tạo chuyến nháp
+   ASSIGNED | 2026-12-24 17:29:15.594802+00 | 51B-88888 · Lê Minh Đức
+   PUBLISHED | 2026-12-24 17:29:15.635464+00 | Khách bắt đầu đặt vé
+   ACCEPTED | 2026-12-24 17:29:15.669206+00 | Tài xế đã xác nhận nhận chuyến
+   CANCELLED | 2026-12-24 17:29:15.943152+00 | RV3 xe hỏng
+   STARTED | 2026-12-24 17:29:15.943686+00 | Xe đã xuất bến
+
+Kết thúc: 25/12/2026 00:29:16

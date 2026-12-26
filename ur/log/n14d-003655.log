@@ -1,0 +1,37 @@
+N14-D - Đổi giá sản phẩm, lịch sử không lưu giá
+Commit: f7e18da00e584b84fbe18edd2d4c4b067abf1ccc (main, Nhóm 14)
+Bắt đầu: 25/12/2026 00:36:55
+
+
+== LẦN 1: đổi giá trên giao diện
+  trước: Sản phẩm RV3 đổi giá | 100000 | 1.000
+  giao diện báo: Đã lưu sản phẩm.
+  sau  : Sản phẩm RV3 đổi giá | 1000000 | 1.000
+  audit: PRODUCT_UPDATED
+    trước: {"name": "Sản phẩm RV3 đổi giá", "unit": "cai", "active": true, "product_code": "rv3-sp-01"}
+    sau  : {"name": "Sản phẩm RV3 đổi giá", "unit": "cai", "active": true, "product_code": "rv3-sp-01"}
+    lý do: (NULL)
+    trước và sau giống hệt nhau: True | có giá trong nhật ký: False
+
+== LẦN 2: đổi giá trên giao diện
+  trước: Sản phẩm RV3 đổi giá | 1000000 | 1.000
+  giao diện báo: Đã lưu sản phẩm.
+  sau  : Sản phẩm RV3 đổi giá | 250000 | 1.000
+  audit: PRODUCT_UPDATED
+    trước: {"name": "Sản phẩm RV3 đổi giá", "unit": "cai", "active": true, "product_code": "rv3-sp-01"}
+    sau  : {"name": "Sản phẩm RV3 đổi giá", "unit": "cai", "active": true, "product_code": "rv3-sp-01"}
+    lý do: (NULL)
+    trước và sau giống hệt nhau: True | có giá trong nhật ký: False
+
+== Đổi khối lượng
+  sản phẩm: Sản phẩm RV3 đổi giá | 250000 | 2.500
+  trước và sau giống hệt nhau: True
+
+== ĐỐI CHỨNG: đổi tên
+    trước: {"name": "Sản phẩm RV3 đổi giá", "unit": "cai", "active": true, "product_code": "rv3-sp-01"}
+    sau  : {"name": "Sản phẩm RV3 đổi tên 003712", "unit": "cai", "active": true, "product_code": "rv3-sp-01"}
+  có khác biệt: True
+
+Giá có được lưu ở bảng nào khác không (các cột có chữ price): products.current_unit_price_vnd, order_items.unit_price_vnd_snapshot
+
+Kết thúc: 25/12/2026 00:37:16

@@ -13,3 +13,24 @@ Thiết kế: nhánh `docs/thiet-ke-sprint-3`, commit `ce68237`, 14/12/2026 20:2
 |---|---|
 | [Activity 03, đối soát và giao thiếu](https://github.com/naclnacloh2o-blip/fulfillops/blob/ce68237a181acf42bface48669122c1cc4525921/docs/sprint-3/thiet-ke/activity/03.png) | Khớp: ghi kết quả → kho kiểm hàng tốt/hỏng, chỉ cộng hàng tốt → chọn giao bù hoặc dừng → kiểm điều kiện → đóng. TC-UR-01 đi nhánh dừng, TC-UR-05 đi nhánh giao bù. |
 | [Sequence 04, giao bù hoặc đóng thiếu](https://github.com/naclnacloh2o-blip/fulfillops/blob/ce68237a181acf42bface48669122c1cc4525921/docs/sprint-3/thiet-ke/sequence/04-giao-bu-dong-thieu.png) | Khớp. Bù vượt số thiếu bị từ chối đúng nhánh "chưa đủ điều kiện". |
+
+## Use Case Diagram
+
+Đối chiếu 7 sơ đồ ở [`use-case`](https://github.com/naclnacloh2o-blip/fulfillops/tree/ce68237a181acf42bface48669122c1cc4525921/docs/sprint-3/thiet-ke/use-case) (`ce68237`) với phân quyền `@Authorized` trong các controller backend `f7e18da`.
+
+| Sơ đồ | UC | Tác nhân trong sơ đồ | Quyền trong code | Khớp |
+|---|---|---|---|---|
+| 01 Tài khoản và đối tác | UC-03, 04 | Quản trị viên | `ADMIN` | Có |
+| 01 Tài khoản và đối tác | UC-01, 02 | Cả ba vai trò | Đăng nhập và phiên dùng chung | Có |
+| 02 Danh mục và tồn kho | UC-05, 06, 08 | Điều phối viên, nhân viên kho | `COORDINATOR`, `WAREHOUSE_STAFF` | Có |
+| 02 Danh mục và tồn kho | UC-07, 09, 10 | Điều phối viên | `COORDINATOR` | Có |
+| 03 Tiếp nhận và theo dõi đơn | UC-13 | Điều phối viên, nhân viên kho | `COORDINATOR`, `WAREHOUSE_STAFF` | Có |
+| 03 Tiếp nhận và theo dõi đơn | UC-11, 12, 14, 15 | Điều phối viên | `COORDINATOR` | Có |
+| 04 Phân bổ và tác vụ kho | UC-16, 17, 18 | Điều phối viên | `COORDINATOR` | Có |
+| 04 Phân bổ và tác vụ kho | UC-19 | Nhân viên kho | `WAREHOUSE_STAFF` (chung API với UC-18) | Có |
+| 05 Vận đơn và bàn giao | UC-20, 21, 22 | Điều phối viên | `COORDINATOR` | Có |
+| 06 Hàng hoàn và giao thiếu | UC-23 | Nhân viên kho | `WAREHOUSE_STAFF` | Có |
+| 06 Hàng hoàn và giao thiếu | UC-24, 25 | Điều phối viên | `COORDINATOR` | Có |
+
+- Sơ đồ tổng quan 00 có đủ 25 UC, mã và tác nhân khớp với sơ đồ 01–06.
+- UC-026-A (xem cảnh báo) không có trong sơ đồ. Nhóm đã ghi rõ đây là phần mở rộng mô tả riêng, nên không tính lỗi.

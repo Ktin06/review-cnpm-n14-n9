@@ -1,0 +1,37 @@
+N14-E - Đơn giao thất bại, đang giao bù vẫn báo ngoại lệ
+Commit: f7e18da00e584b84fbe18edd2d4c4b067abf1ccc (main, Nhóm 14)
+Bắt đầu: 25/12/2026 00:32:19
+
+
+== LẦN 1: rv3-tb-01, giao 0/2
+  sau kết quả giao: EXCEPTION
+  kho nhận hoàn đủ: EXCEPTION
+  lô bù vừa giữ hàng    | nhiệm vụ kho: PENDING | tiến độ đơn: EXCEPTION
+  kho đang soạn lô bù    | nhiệm vụ kho: IN_PROGRESS | tiến độ đơn: EXCEPTION
+  lô bù đã sẵn sàng      | nhiệm vụ kho: READY | tiến độ đơn: EXCEPTION
+  /control (đối soát) nói: OPEN | số đang giao bù: 2
+
+== LẦN 2: rv3-tb-02, giao 0/2
+  sau kết quả giao: EXCEPTION
+  kho nhận hoàn đủ: EXCEPTION
+  lô bù vừa giữ hàng    | nhiệm vụ kho: PENDING | tiến độ đơn: EXCEPTION
+  kho đang soạn lô bù    | nhiệm vụ kho: IN_PROGRESS | tiến độ đơn: EXCEPTION
+  lô bù đã sẵn sàng      | nhiệm vụ kho: READY | tiến độ đơn: EXCEPTION
+  /control (đối soát) nói: OPEN | số đang giao bù: 2
+
+Các lựa chọn lọc trên giao diện: [('', 'Tất cả kết quả'), ('CANCELLED', 'Đã hủy'), ('CLOSED_SHORT', 'Đã đóng giao thiếu'), ('DELIVERED', 'Đã giao đủ'), ('IN_TRANSIT', 'Đang vận chuyển'), ('PARTIALLY_DELIVERED', 'Đã giao một phần'), ('EXCEPTION', 'Có ngoại lệ'), ('READY_FOR_TRANSPORT', 'Chờ vận chuyển'), ('PREPARING', 'Đang xử lý tại kho'), ('UNALLOCATED', 'Chưa phân bổ')]
+Giao diện, lọc READY_FOR_TRANSPORT: thấy đơn = False
+Giao diện, lọc EXCEPTION: thấy đơn = True
+
+== ĐỐI CHỨNG 1: rv3-tbdc-01, giao một phần 1/2 rồi giao bù
+  sau kết quả giao: PARTIALLY_DELIVERED
+  kho nhận hoàn đủ: PARTIALLY_DELIVERED
+  lô bù vừa giữ hàng    | nhiệm vụ kho: PENDING | tiến độ đơn: PARTIALLY_DELIVERED
+  kho đang soạn lô bù    | nhiệm vụ kho: IN_PROGRESS | tiến độ đơn: PARTIALLY_DELIVERED
+  lô bù đã sẵn sàng      | nhiệm vụ kho: READY | tiến độ đơn: PARTIALLY_DELIVERED
+
+== ĐỐI CHỨNG 2: rv3-tbmoi-01, đơn mới chưa từng giao thất bại
+  vừa giữ hàng: PREPARING
+  đã sẵn sàng: READY_FOR_TRANSPORT
+
+Kết thúc: 25/12/2026 00:32:43
