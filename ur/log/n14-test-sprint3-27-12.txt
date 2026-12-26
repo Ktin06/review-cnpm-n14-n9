@@ -1,0 +1,79 @@
+Chạy lại bộ test của Nhóm 14, commit f7e18da, 27/12/2026
+PostgreSQL 16 riêng, Node 22.23.4 (nhóm yêu cầu Node 24 trở lên)
+Chỉ giữ dòng kết quả của từng bài.
+
+npm run test:sprint3
+ok 1 - alert inbox exposes only the read-only Coordinator alert feed
+ok 2 - CLOSED_SHORT không sinh ORDER_DELIVERY_OVERDUE, tự đóng cảnh báo đã mở và đơn quá hạn thực vẫn cảnh báo
+ok 3 - DELIVERY_FAILED_OR_PARTIAL bám carrier_shipments: cảnh báo PARTIAL/FAILED, không cảnh báo FULL và tự đóng khi CLOSED_SHORT hoặc giao bù đủ
+ok 4 - TRANSPORT_DATA_MISSING không báo động giả thiếu khối lượng tùy chọn ở Sprint 3 và tự đóng cảnh báo tồn dư cũ
+ok 5 - TC-002 TC-005: auth rejects unauthenticated, invalid request, wrong origin and credentials
+ok 6 - TC-001 TC-003 TC-005: login, me, CSRF-protected logout and revocation
+ok 7 - TC-003 TC-005: sessions are independent and the historical driver role is rejected
+ok 8 - TC-034 TC-047 TC-102: legacy provenance, balance, snapshot and append-only history survive migration
+ok 9 - TC-053/056/057: result is role-scoped and concurrent supplement stays below the per-line ceiling
+ok 10 - TC-054/058/059: damaged return does not increase stock and physically reconciled failure can close short
+ok 11 - TC-054: mixed-condition return on one line only restores eligible stock
+ok 12 - TC-054/055: origin return stays open after supplemental delivery and remains idempotent under concurrent over-return
+ok 13 - QD-03: cancel only a held supplement, release once and cancel its task and draft
+ok 14 - QD-03/04: handed-over supplement cannot be cancelled, next lot waits for its return
+ok 15 - QD-03: handover and cancellation cannot both change inventory
+ok 16 - QD-05: close with exact loss evidence after a partial return, reject extra returns
+ok 17 - B14 TC-029: 5 đặt, 3 giao, 1 hoàn, 1 mất
+ok 18 - B14 TC-029: lọc trước phân trang theo lô, kết quả và ngày Việt Nam
+ok 19 - Lịch sử đơn chỉ nhận page và page_size
+ok 20 - TC-012 TC-013 TC-014 TC-015: CRUD đối tác, lọc danh mục và phạm vi kho có audit
+ok 21 - TC-016 TC-017 TC-018: mã danh mục, cảnh báo đổi đơn vị và inactive bảo toàn lịch sử
+ok 22 - TC-019 TC-020 TC-021 TC-022 TC-023 TC-024: tồn, ledger, inactive và tranh optimistic version
+ok 23 - UC-06/08: API giới hạn kho và tồn theo kho được phân công
+ok 24 - UC-09/10: lý do bắt buộc, inactive vẫn kiểm kê và bộ lọc lịch sử hoạt động
+ok 25 - UC-04: Admin quản lý đối tác, mã bất biến, không có hạn mức lô và chống ghi đè
+ok 26 - TC-027: CSV sáu cột gom nhiều dòng, lưu số điện thoại và vẫn nhận mẫu Sprint 2
+ok 27 - TC-028: thiếu hoặc mâu thuẫn số điện thoại rollback toàn bộ file
+ok 28 - TC-060: API nhập 5.000 dòng sáu cột trong tối đa 30 giây
+ok 29 - TC-042 transfers an open task with a reason without changing its reservation
+ok 30 - TC-V2-03: giữ hàng 1 kho cho đơn CONFIRMED lịch sử chưa có phân bổ và chặn các ca lỗi + duyệt lặp
+ok 31 - TC-060: lô ISSUED trước nâng cấp có DEDUCT đi bàn giao mà tồn giữ nguyên
+ok 32 - TC-050: bàn giao đua hủy cùng đơn chỉ ghi DEDUCT hoặc RELEASE
+ok 33 - TC-048: từ chối kiện đủ giữ READY, kiểm thiếu chuyển BLOCKED và tồn giữ nguyên
+ok 34 - TC-050: lỗi ghi audit bàn giao hoàn tác DEDUCT và trạng thái
+ok 35 - TC-035: hai người sửa cùng phiên bản khi có vận đơn nháp, chỉ một người lưu được
+ok 36 - TC-035: sửa liên hệ sau khi đối tác từ chối, khóa sau bàn giao thành công
+ok 37 - TC-035: sửa liên hệ và bàn giao cùng lúc không thể cùng thành công với dữ liệu cũ
+ok 38 - B14 TC-035: lỗi audit hoàn tác sửa đơn và vận đơn nháp
+ok 39 - B14 TC-037: 409 giữ nguyên cả hai kho, phân bổ, nhiệm vụ và sổ
+ok 40 - B14 TC-028: lỗi ghi đơn hai, SKU dòng ba và hai nháp hợp lệ
+ok 41 - B14 NFR-06: kiểm người, giờ và lý do của sáu sự kiện mới
+ok 42 - B14 TC-029: hai SKU từ kho đến bàn giao, xem tiến độ không ghi dữ liệu
+ok 43 - TC-044 TC-045 TC-047 TC-049 TC-050: READY keeps stock and handover deducts exactly once
+ok 44 - TC-013: ngừng đối tác chặn nghiệp vụ mới, cho đổi nháp và không cản trở đối soát cũ
+ok 45 - TC-018: kho và sản phẩm inactive chặn luồng mới nhưng nhiệm vụ cũ vẫn hoàn tất
+ok 46 - TC-025/026/030/031/032/033: kiểm tra chỉ đọc, trọn đơn tại một kho và khóa snapshot
+ok 47 - TC-031: điều phối viên chọn kho thứ hai đủ hàng, bỏ qua kho ngừng hoạt động
+ok 48 - TC-034: hai đơn tranh tồn và lỗi ghi audit rollback xác nhận, lô, tác vụ và sổ tồn
+ok 49 - TC-005/006/007/029/036/037/038: truy cập theo nhiệm vụ, phân bổ lại và hủy đồng bộ
+ok 50 - TC-060: p95 đánh giá khả năng đáp ứng trên 12 kho và 24 dòng hàng
+ok 51 - TC-035 QD-01: cho phép sửa liên hệ khi lập và hủy vận đơn nháp
+ok 52 - TC-V2-02: GET /api/orders/suggest-code kiểm quyền, giữ mã nhập tay trong DB và tăng tuần tự theo ngày VN
+ok 53 - B14 TC-004: Origin trước cấp phiên và hai header sau cấp phiên
+ok 54 - TC-039: gán, chuyển và gỡ kho có nhật ký, từ chối kho ngừng hoạt động
+ok 55 - TC-035: sau xác nhận, khóa dòng hàng và từ chối sửa lẫn liên hệ với số lượng
+ok 56 - TC-040..043: chặn chuyển kho khi còn việc, xử lý sai lệch và bàn giao nhiệm vụ
+ok 57 - TC-046, TC-042: sửa, hủy nháp giữ nguyên số dư và khóa thao tác sau bàn giao
+ok 58 - TC-002, TC-004: từ chối đăng nhập đồng nhất và chặn ghi với phiên không hợp lệ
+# tests 58
+# pass 58
+# fail 0
+# skipped 0
+# duration_ms 73698.3983
+
+npm run test:admin:integration
+ok 1 - TC-008: bootstrap is idempotent, account operations are Admin-only and auditable
+ok 2 - TC-001/003: Admin can restore its session and log out only the current device
+ok 3 - TC-006: warehouse staff can read products but price is omitted from list and detail
+ok 4 - TC-010: password reset, role change and disable each revoke every prior session
+ok 5 - TC-011: staff with open work can be disabled and must hand off before changing role
+ok 6 - TC-009: the last active Admin is protected even during simultaneous changes
+# tests 6
+# pass 6
+# fail 0
