@@ -1,0 +1,33 @@
+# commit: 8cbb5aa4d9eb973c3cc5b57eb7be5bbfae754ed0
+v24.22.2
+
+> @fulfillops/backend@0.1.0 build
+> nest build
+
+
+All migrations have been successfully applied.
+> node prisma/seed.cjs
+
+Inserted 3 demo users.
+$ cd backend; node --test --test-concurrency=1 test/review-ur01-delivery-reason.integration.test.cjs; cd ..; npm run check --workspace=@fulfillops/backend; npm run lint
+✔ UR 01: lý do giao thiếu phải hiện trong lịch sử thay đổi của đơn (896.47311ms)
+✔ UR 01: hai dòng hai lý do thì lịch sử có cả hai, lý do trùng chỉ ghi một lần (1267.589723ms)
+✔ UR 01: tổng lý do dài hơn cột 500 ký tự vẫn lưu được kết quả, bản đầy đủ nằm trong after_state (592.951397ms)
+✔ UR 01 đối chứng: giao đủ thì lịch sử không có lý do (562.1189ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3398.129521
+
+> @fulfillops/backend@0.1.0 check
+> tsc --noEmit
+
+
+> fulfillops@0.1.0 lint
+> eslint frontend/src backend/src --max-warnings=0
+
+# exit code: 0

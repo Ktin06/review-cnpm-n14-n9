@@ -1,0 +1,9 @@
+18:08:21 tạo nháp: Đã tạo chuyến nháp VC-1002. Bấm "Công bố" để mở bán vé.
+18:08:21 dòng trước: VC-1002 Hà Nội → Hải Phòng 08:00 · 28/12 Ngày mai RTXA rv5 Tài xế ACF74 Chưa nhận lệnh RV6ACF74 Limousine thử · 8 chỗ 0/8 ghế 100.000đ mỗi ghế Sắp tới Chi tiết Công bố
+18:08:25 bấm Lưu chuyến: Đang hiển thị 1–1 trong 1 chuyến | Đã lưu thay đổi chuyến VC-1002. [('PATCH', 'localhost:8083/bus-companies/15682723-6d0e-4d55-b8ac-095fd9e49496/trips/062f4ee8-c186-4ee2-96b0-fe0901ad15a4', 200), ('PUT', 'localhost:8083/bus-companies/15682723-6d0e-4d55-b8ac-095fd9e49496/trips/062f4ee8-c186-4ee2-96b0-fe0901ad15a4/assignment', 200)]
+18:08:25 dòng ngay sau khi lưu: VC-1002 Đà Nẵng → Huế 09:00 · 28/12 Ngày mai RTXA rv5 Tài xế ACF74 Chưa nhận lệnh RV6ACF74 Limousine thử · 8 chỗ 0/8 ghế 300.000đ mỗi ghế Sắp tới Chi tiết Công bố
+18:08:27 bấm Công bố: Đang hiển thị 1–1 trong 1 chuyến | Chuyến đã được công bố và mở bán vé.
+18:08:27 dòng sau công bố: VC-1002 Đà Nẵng → Huế 09:00 · 28/12 Ngày mai RTXA rv5 Tài xế ACF74 Chưa nhận lệnh RV6ACF74 Limousine thử · 8 chỗ 0/8 ghế 300.000đ mỗi ghế Sắp tới Chi tiết
+18:08:30 dòng sau F5: VC-1002 Đà Nẵng → Huế 09:00 · 28/12 Ngày mai RTXA rv5 Tài xế ACF74 Chưa nhận lệnh RV6ACF74 Limousine thử · 8 chỗ 0/8 ghế 300.000đ mỗi ghế Sắp tới Chi tiết
+18:08:40 khách tìm Đà Nẵng→Huế thấy: True
+18:08:44 khách tìm Hà Nội→Hải Phòng thấy: False

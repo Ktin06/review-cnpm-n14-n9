@@ -1,0 +1,57 @@
+# commit: e3b6de9d470f070bf995520d0bc537cd34ef5a78
+v24.22.2
+
+> @fulfillops/backend@0.1.0 build
+> nest build
+
+
+All migrations have been successfully applied.
+> node prisma/seed.cjs
+
+Inserted 3 demo users.
+$ cd backend; node --test --test-concurrency=1 test/review-ur11-inactive-warehouse-return.integration.test.cjs; cd ../frontend; node --import tsx --test test/fulfillment-ui.test.tsx; cd ..; npm run check; npm run lint
+✔ UR 11: kho đã ngừng còn hàng chờ hoàn thì gán lại được nhân viên để nhận hàng, nhận xong thì hết (1030.956554ms)
+✔ UR 11: hàng đã bàn giao nhưng chưa có kết quả thì cũng gán được (611.245943ms)
+✔ UR 11 đối chứng: kho ngừng không còn hàng chờ thì vẫn không gán được (1206.944275ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2944.460004
+✔ TC-033 điều phối viên chọn một kho đủ hàng cho đơn lịch sử (289.188013ms)
+✔ TC-032 tổng tồn đủ qua hai kho vẫn khóa giữ hàng khi từng kho thiếu (38.353805ms)
+✔ TC-044 nhân viên kho soạn hàng đến READY (53.812212ms)
+✔ TC-042 chuyển giao nhiệm vụ IN_PROGRESS với lý do riêng (80.112987ms)
+✔ TC-042 chuyển giao nhiệm vụ BLOCKED với lý do riêng (89.911299ms)
+✔ TC-046 warehouse staff không thể thao tác task được giao cho người khác (8.683154ms)
+✔ TC-046 warehouse staff báo sai lệch kèm lý do (21.881444ms)
+✔ coordinator có thể bỏ gán kho cho nhân viên (36.713919ms)
+✔ UR 11: ô chọn kho của nhân viên có cả kho đã ngừng để gán người nhận hàng hoàn (36.3395ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1925.670636
+
+> fulfillops@0.1.0 check
+> npm run check --workspaces --if-present
+
+
+> @fulfillops/frontend@0.1.0 check
+> tsc --noEmit
+
+
+> @fulfillops/backend@0.1.0 check
+> tsc --noEmit
+
+
+> fulfillops@0.1.0 lint
+> eslint frontend/src backend/src --max-warnings=0
+
+# exit code: 0

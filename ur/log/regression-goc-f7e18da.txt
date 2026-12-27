@@ -1,0 +1,543 @@
+# commit: f7e18da00e584b84fbe18edd2d4c4b067abf1ccc
+v24.22.2
+
+> @fulfillops/backend@0.1.0 build
+> nest build
+
+
+All migrations have been successfully applied.
+> node prisma/seed.cjs
+
+Inserted 3 demo users.
+$ npm run test:admin:integration --workspace=@fulfillops/backend; npm run check; npm run lint; npm run build; npm run test:release; echo '### ngoai test:release'; cd backend; node --test --test-concurrency=1 test/carrier-shipment.integration.test.cjs test/warehouse-fulfillment.integration.test.cjs
+
+> @fulfillops/backend@0.1.0 test:admin:integration
+> node --test test/admin-users-http.cjs
+
+✔ TC-008: bootstrap is idempotent, account operations are Admin-only and auditable (1397.949574ms)
+✔ TC-001/003: Admin can restore its session and log out only the current device (232.68541ms)
+✔ TC-006: warehouse staff can read products but price is omitted from list and detail (425.749143ms)
+✔ TC-010: password reset, role change and disable each revoke every prior session (1358.302497ms)
+✔ TC-011: staff with open work can be disabled and must hand off before changing role (1056.614533ms)
+✔ TC-009: the last active Admin is protected even during simultaneous changes (455.03165ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5036.365864
+
+> fulfillops@0.1.0 check
+> npm run check --workspaces --if-present
+
+
+> @fulfillops/frontend@0.1.0 check
+> tsc --noEmit
+
+
+> @fulfillops/backend@0.1.0 check
+> tsc --noEmit
+
+
+> fulfillops@0.1.0 lint
+> eslint frontend/src backend/src --max-warnings=0
+
+
+> fulfillops@0.1.0 build
+> npm run build --workspaces --if-present
+
+
+> @fulfillops/frontend@0.1.0 build
+> npm run check && vite build
+
+
+> @fulfillops/frontend@0.1.0 check
+> tsc --noEmit
+
+vite v8.3.5 building client environment for production...
+transforming...
+✓ 36 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                            0.57 kB │ gzip:   0.37 kB
+dist/assets/empty-parcel-DnXzJSRk.jpg     57.96 kB
+dist/assets/parcel-barcode-BoRZUCNl.jpg   75.34 kB
+dist/assets/carrier-truck-Cprh-0IY.jpg   128.33 kB
+dist/assets/warehouse-ops-CyS0WpLF.jpg   168.66 kB
+dist/assets/index-CTeCkaCG.css            36.27 kB │ gzip:   7.43 kB
+dist/assets/index-CV6XLzrb.js            375.60 kB │ gzip: 104.29 kB
+
+✓ built in 208ms
+
+> @fulfillops/backend@0.1.0 build
+> nest build
+
+
+> fulfillops@0.1.0 test:release
+> npm run test:unit --workspace=@fulfillops/backend && npm run test --workspace=@fulfillops/frontend && npm run test:sprint3
+
+
+> @fulfillops/backend@0.1.0 test:unit
+> node --test test/auth-security.test.cjs test/admin-users.test.cjs test/catalog.test.cjs test/inventory.test.cjs test/orders.test.cjs test/control-ranking.test.cjs test/carrier-shipment.test.cjs test/reserve-order-allocation.test.cjs test/reconciliation.test.cjs test/sprint3-warehouse-carrier.test.cjs test/admin-carriers.test.cjs
+
+✔ UC-04 validation giữ mã bất biến và không nhận hạn mức lô (3.863707ms)
+✔ UC-04 tạo đối tác không cấu hình slot và ghi audit (0.961451ms)
+✔ TC-008: three current roles can be provisioned while DRIVER remains legacy-only (4.326332ms)
+✔ TC-008: account filters normalize deterministic paging and role values (0.631934ms)
+✔ TC-009/010/011: updates require a version and an actual supported change (0.652335ms)
+✔ TC-011: login creates no session if credentials change after verification (232.010023ms)
+✔ TC-038: production cookies use secure host scope and protect only the session cookie from JavaScript (2.138015ms)
+✔ password hash round-trip and wrong password (555.501344ms)
+✔ TC-006: me recovers a missing or obsolete CSRF cookie bound to the session (1.056657ms)
+✔ session token is represented by a stable SHA-256 hash (0.531829ms)
+✔ CSRF token is bound to the current session and secret (0.357019ms)
+✔ cookie parser preserves opaque values and first occurrence (0.129507ms)
+✔ role guard permits declared role and rejects a different role (0.770941ms)
+✔ role guard fails closed when an endpoint has no roles configured (0.215411ms)
+✔ default auth guard rejects a request without a session cookie (0.580731ms)
+✔ write guard enforces origin and session-bound CSRF while safe GET skips it (0.990753ms)
+✔ expired database session is rejected even when its token hash exists (0.528129ms)
+✔ vietnamBusinessDate converts UTC instant around Vietnam midnight (4.830058ms)
+✔ shipment create and update enforce UUID, timezone offset, and mandatory reason (2.574038ms)
+✔ idempotency key, cancel, and handover rejection validations are strict (3.649995ms)
+✔ handover rejects duplicate lines and asserts exact full-lot match (1.088258ms)
+✔ product validation chuẩn hóa code, giữ giá 0 và từ chối PATCH rỗng (3.089465ms)
+✔ product validation xử lý an toàn chuỗi giá rất dài có số 0 đầu (1.041256ms)
+✔ catalog query kiểm tra pagination, active và query lạ (4.522242ms)
+✔ product projection trả snake_case và serialize bigint 0 (0.704438ms)
+✔ product list áp dụng filter, pagination và envelope contract (0.895248ms)
+✔ warehouse validation chuẩn hóa dữ liệu và từ chối field thừa (0.782442ms)
+✔ endpoint ghi catalog từ chối content type không phải JSON trước khi gọi service (0.623834ms)
+✔ UC-06: staff chỉ nhận kho được phân công (1.408276ms)
+✔ UC-07: đổi đơn vị khi còn tồn yêu cầu xác nhận cảnh báo (1.700391ms)
+✔ UC-07: ngừng kho khóa và đọc lại trạng thái trước khi kiểm tra tồn/nghiệp vụ (1.48528ms)
+✔ TC-087: workload and stable canonical tie-break never bypass per-SKU capacity (16.61799ms)
+✔ TC-087: a valid split across warehouses is considered, an unchanged plan and a shortage are excluded (0.730739ms)
+✔ TC-058 TC-083: ISO parsing preserves timezone offset and rejects invalid dates (1.216565ms)
+✔ validation chuẩn hóa product_code và chỉ nhận quantity nguyên không âm (3.92261ms)
+✔ Sprint 1 TC-012: lọc sản phẩm phân biệt thiếu bản ghi UNKNOWN với bản ghi quantity bằng 0 (1.549183ms)
+✔ UC-08: nhân viên kho bị chặn khi đọc tồn kho khác (1.036155ms)
+✔ ghi tồn dùng upsert, giữ quantity 0 và cho phép kiểm kê tham chiếu inactive (1.891202ms)
+✔ TC-013 & TC-014: ghi tồn lưu sổ cái InventoryMovement và chặn Lost Update bằng expected_version (1.12386ms)
+✔ multipart giữ chuỗi giống boundary bên trong CSV và từ chối phần kết bị thiếu (3.325978ms)
+✔ validator chuẩn hóa order_code và từ chối sản phẩm lặp trong cùng đơn (2.736646ms)
+✔ PATCH đơn hàng bắt buộc lý do hợp lệ, chuẩn hóa khoảng trắng và không nhận thân chỉ có lý do (4.818258ms)
+✔ TC-021: cập nhật đơn hàng giữ nguyên PK order_items.id, giữ snapshot dòng cũ và lấy snapshot mới cho dòng mới (3.550091ms)
+✔ từ chối tạo đơn mới với sản phẩm ngừng hoạt động và từ chối tăng số lượng dòng ngừng hoạt động (2.199518ms)
+✔ projection ẩn hoàn toàn người nhận, địa chỉ và giá đối với nhân viên kho và tài xế (2.410529ms)
+✔ Sprint 1 TC-035: tổng tiền list luôn là chuỗi thập phân, không dùng ký hiệu mũ (0.620433ms)
+✔ CSV parser hỗ trợ UTF-8 BOM, đổi thứ tự cột, xuống dòng trong dấu nháy và giữ đúng dòng vật lý (1.761894ms)
+✔ UC-12 CSV hỗ trợ cột số điện thoại và giữ tương thích mẫu Sprint 2 (1.240067ms)
+✔ nhập đơn CSV kiểm tra nguyên tử (không ghi đơn nào nếu có lỗi) và trả tối đa 100 lỗi đầu tiên (2.066011ms)
+✔ kiểm tra khả năng đáp ứng ưu tiên SHORTAGE trước UNKNOWN, hỗ trợ cả đơn CANCELLED và không giữ hàng (1.129261ms)
+✔ PATCH khóa và đọc lại đơn trong transaction, không ghi nếu đơn đã bị hủy (5.255081ms)
+✔ confirm và cancel khóa bản ghi trước khi đọc trạng thái (1.793696ms)
+✔ tạo đơn khóa Product và từ chối nếu Product đã inactive trước lúc ghi (0.640735ms)
+✔ CSV tái kiểm tra Product sau khóa và rollback toàn bộ nếu Product vừa inactive (1.373173ms)
+✔ CSV 5.000 dòng chỉ khóa và đọc catalog một lần trong transaction (54.339909ms)
+✔ TC-020: suggestCode lấy số thứ tự lớn nhất theo số học, không kẹt khi vượt 999 -> 1000 (0.456525ms)
+✔ TC-024: cancelOrder lưu cancelledById, cancelReason và ghi AuditLog (1.001154ms)
+✔ Sprint 1 TC-035: batch filter, order version và audit history có contract truy vết (1.766694ms)
+✔ Sprint 1 TC-035: PATCH từ chối expected_version cũ và audit ghi đủ trường thay đổi (0.473225ms)
+✔ TC-028: CSV giới hạn 100 lỗi validation và 100 lỗi mã đơn trùng (4.198725ms)
+✔ TC-028: CSV sai độ rộng trả dòng vật lý gây lỗi (0.398621ms)
+✔ TC-028: CSV invalid quote reports the physical start of the failing record (0.443624ms)
+✔ TC-028: after a CSV write conflict, the duplicate's actual row is reported (0.709938ms)
+✔ UC-16: confirmOrder từ chối đơn khác DRAFT hoặc đơn không có mặt hàng (0.673636ms)
+✔ UC-16: reallocateOrder yêu cầu lý do hợp lệ trước khi mở giao dịch đổi kho (0.401922ms)
+✔ TC-052 accepts a multi-line partial result when every lot line has quantity one (2.169416ms)
+✔ TC-054 requires a reason for damaged returns and keeps good/damaged quantities separate (1.468979ms)
+✔ TC-056 computes missing and supplemental ceiling once per in-flight lot (2.512834ms)
+✔ TC-054 reports every physical return including damaged goods and its reason (2.012207ms)
+✔ TC-057 rejects duplicate supplemental product lines at the request boundary (0.684236ms)
+✔ TC-057/UC-24 rejects empty supplemental lines, zero quantity, or blank reason (0.465425ms)
+✔ TC-058/UC-25 rejects close-short payload with blank reason, duplicate loss, or missing evidence (0.656135ms)
+✔ TC-059/UC-25 projects closed-short outcome with zero supplemental ceiling and recorded loss (0.423823ms)
+✔ UC-16: rejects empty reservation items or non-positive quantities (3.394782ms)
+✔ UC-16: rejects missing or inactive warehouse and inactive product (1.203965ms)
+✔ UC-16: reserves single-warehouse lot atomically and writes movement and audit (5.068071ms)
+✔ UC-16: accumulates repeated product lines against available stock (2.634841ms)
+✔ UC-19 rejects the retired issue action (8.491955ms)
+✔ UC-19 keeps READY and discrepancy actions in the warehouse contract (1.284669ms)
+✔ UC-18 transfer requires a replacement assignee and a reason (0.697938ms)
+✔ UC-21 requires an exact per-line handover (0.437924ms)
+ℹ tests 81
+ℹ suites 0
+ℹ pass 81
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1137.484706
+
+> @fulfillops/frontend@0.1.0 test
+> node --test test/api.test.mjs && node --import tsx --test test/orders-api.test.ts test/auth-ui.test.tsx test/catalog-inventory-ui.test.tsx test/order-workflow-ui.test.tsx test/fulfillment-ui.test.tsx test/transport-ui.test.tsx test/carrier-handover-ui.test.tsx test/control-ui.test.tsx test/notifications-ui.test.tsx test/reconciliation-ui.test.tsx
+
+(node:898) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ login sends JSON without requiring an existing CSRF token (22.743518ms)
+✔ logout sends CSRF cookie in header and accepts 204 (0.36412ms)
+✔ unauthorized protected request reports session expiry (1.458478ms)
+✔ connection failures have a user-readable error (0.272714ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 116.624644
+✔ giao diện login → workspace đúng role → logout với CSRF (982.257139ms)
+✔ dark mode follows the saved choice across app reloads (173.15545ms)
+✔ dark mode follows the system choice when no preference was saved (45.68416ms)
+✔ blocked Storage keeps the app usable and the manual theme in memory (53.380273ms)
+✔ failed Storage reads and writes keep the app usable (48.177462ms)
+✔ TC-038: workspace reports the API and database states independently (43.340764ms)
+✔ khôi phục phiên qua me khi tải lại và hiển thị lỗi kết nối (30.852056ms)
+✔ Admin xem cảnh báo nhiệm vụ và cập nhật tài khoản theo version (129.978892ms)
+✔ trang chủ điều phối mô tả hộp thông báo đúng nghiệp vụ chỉ đọc (21.937094ms)
+✔ React DOM kết nối Vite → NestJS → PostgreSQL với ba role (664.246943ms)
+✔ TV8 coordinator creates DRAFT shipment, records carrier refusal, and confirms full-lot handover (1139.456022ms)
+✔ coordinator identifies similar lots and searches or pages beyond the first 100 (158.464052ms)
+✔ TC-006: nhân viên kho tra cứu danh mục không có cột giá (428.393838ms)
+✔ Sprint 1 TC-036 catalog: điều phối viên tìm kiếm, tạo và vô hiệu hóa sản phẩm (467.377835ms)
+✔ Sprint 1 TC-036 inventory: phân biệt 0/unknown và gửi optimistic version (255.770613ms)
+✔ TC-024 inventory: đổi sản phẩm bỏ lựa chọn chưa áp dụng, giữ đúng bộ lọc đã gửi (356.91073ms)
+✔ TC-024 inventory: hiển thị đầu ngày Việt Nam dù máy đang dùng UTC (109.028439ms)
+✔ TC-024 inventory: lọc lịch sử theo loại và ngày, giữ bộ lọc khi phân trang (149.064969ms)
+✔ TC-024 inventory: hiển thị riêng tồn giữ và nghiệp vụ nguồn (63.590989ms)
+✔ TC-024 inventory: xóa kết quả cũ khi lọc lỗi và nạp lại khi thử lại (110.720508ms)
+✔ TC-084 TC-086 coordinator xử lý alert, sinh và phê duyệt đề xuất có xếp hạng (1200.948903ms)
+✔ TC-089 điều phối lại chuyến sang chuyến nhận không gửi lịch thay thế (199.862737ms)
+✔ TC-097 dashboard dùng UTC và drill-down đúng source IDs (100.20668ms)
+✔ TC-094 warehouse staff xác nhận hàng trả với idempotency key (53.32117ms)
+✔ TC-033 điều phối viên chọn một kho đủ hàng cho đơn lịch sử (622.08991ms)
+✔ TC-032 tổng tồn đủ qua hai kho vẫn khóa giữ hàng khi từng kho thiếu (145.700301ms)
+✔ TC-044 nhân viên kho soạn hàng đến READY (141.792992ms)
+✔ TC-042 chuyển giao nhiệm vụ IN_PROGRESS với lý do riêng (186.929931ms)
+✔ TC-042 chuyển giao nhiệm vụ BLOCKED với lý do riêng (218.974215ms)
+✔ TC-046 warehouse staff không thể thao tác task được giao cho người khác (15.032512ms)
+✔ TC-046 warehouse staff báo sai lệch kèm lý do (50.37315ms)
+✔ coordinator có thể bỏ gán kho cho nhân viên (57.305133ms)
+✔ notification center reuses the alert feed and filters by alert status (309.885693ms)
+✔ late OPEN response cannot replace RESOLVED items or total (47.940367ms)
+✔ obsolete failure cannot end current loading or display an error (36.255742ms)
+✔ current failure is shown but a later obsolete failure is ignored (264.951286ms)
+✔ overlapping automatic refreshes keep the newest response (29.765194ms)
+✔ old page refresh cannot reset the current page (47.213628ms)
+✔ failed filter change hides the previous alert list and total (57.169661ms)
+✔ a valid response can finish loading when each refresh takes over 30 seconds (67.870834ms)
+✔ Sprint 1 TC-037 CSV: hiển thị import_batch_id và mở đúng danh sách đơn (584.040072ms)
+✔ QD-01 điều phối viên chỉ sửa trường liên hệ đã đổi trước bàn giao (828.451326ms)
+✔ QD-01 ẩn thao tác sửa liên hệ sau khi đã bàn giao (142.420399ms)
+✔ Mã đơn: gợi ý đến muộn không ghi đè mã người dùng đã nhập (36.629892ms)
+✔ Mã đơn: phản hồi cũ không áp dụng sau khi đóng và mở lại form (70.442067ms)
+✔ Mã đơn: form tạo mới xóa mã cũ ngay cả khi gợi ý mới gặp lỗi (77.62576ms)
+✔ Mã đơn: không giữ gợi ý trả về khi đang xem chi tiết đơn khác (87.093646ms)
+✔ Mã đơn: thử lại sau lỗi gợi ý và giữ mã nhập trong lúc chờ (60.039045ms)
+✔ TC-029: chọn kết quả, ngày và xóa lọc khi phản hồi trước về muộn (21.876691ms)
+✔ TC-029: lưu liên hệ chậm vẫn giữ bộ lọc và đúng dòng đã giao đủ (156.454169ms)
+✔ WAREHOUSE_STAFF trên màn hình Đơn hàng thấy mô tả đúng quyền chỉ đọc kho và không có nút kiểm tra đáp ứng/chỉnh sửa (39.470007ms)
+✔ catalog đơn hàng tải đủ mọi trang sản phẩm (42.688486ms)
+✔ catalog đơn hàng báo lỗi nếu một trang sau không tải được (1.942504ms)
+✔ Sprint 1 TC-037 API đơn hàng gửi batch, expected_version, lý do hủy và phân trang audit (5.120174ms)
+✔ B14 TC-028: hướng dẫn thử lại theo mã tra cứu, không phản chiếu lỗi lưu (1.68209ms)
+✔ TC-052 records partial delivery for two one-unit lines (527.800461ms)
+✔ TC-054 warehouse page separates good and damaged returned quantities (142.879451ms)
+✔ QD-03 coordinator cancels only a held supplement with a reason (162.791516ms)
+✔ QD-04 and QD-05 wait for returns or declare the exact loss with evidence (237.813496ms)
+✔ TC-055 retries the same partial receipt after a lost response, then starts a new receipt (116.038224ms)
+✔ QD-05 identifies each shipment and reports damaged returns by receipt (133.509936ms)
+✔ TC-059 coordinator lập chuyến từ allocation đủ điều kiện (838.388691ms)
+✔ TC-060 TC-062 coordinator tạo xe và cập nhật hồ sơ tài xế theo version (286.82539ms)
+✔ TC-069 TC-070 coordinator sửa, ready và hủy chuyến theo version (376.491428ms)
+✔ TC-059 driver bắt đầu, báo PARTIAL có idempotency và hoàn tất chuyến (93.133992ms)
+ℹ tests 65
+ℹ suites 0
+ℹ pass 65
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5581.777749
+
+> fulfillops@0.1.0 test:sprint3
+> npm run test:sprint3 --workspace=@fulfillops/backend
+
+
+> @fulfillops/backend@0.1.0 test:sprint3
+> node --test --test-concurrency=1 test/auth-api.integration.test.cjs test/migration-upgrade.integration.test.cjs test/sprint3-*.integration.test.cjs test/reconciliation.integration.test.cjs test/sprint3-catalog-inventory-http.cjs test/alert-inbox.integration.test.cjs
+
+✔ alert inbox exposes only the read-only Coordinator alert feed (461.417386ms)
+✔ CLOSED_SHORT không sinh ORDER_DELIVERY_OVERDUE, tự đóng cảnh báo đã mở và đơn quá hạn thực vẫn cảnh báo (870.522842ms)
+✔ DELIVERY_FAILED_OR_PARTIAL bám carrier_shipments: cảnh báo PARTIAL/FAILED, không cảnh báo FULL và tự đóng khi CLOSED_SHORT hoặc giao bù đủ (803.978732ms)
+✔ TRANSPORT_DATA_MISSING không báo động giả thiếu khối lượng tùy chọn ở Sprint 3 và tự đóng cảnh báo tồn dư cũ (493.025772ms)
+✔ TC-002 TC-005: auth rejects unauthenticated, invalid request, wrong origin and credentials (243.054796ms)
+✔ TC-001 TC-003 TC-005: login, me, CSRF-protected logout and revocation (212.886567ms)
+✔ TC-003 TC-005: sessions are independent and the historical driver role is rejected (776.265703ms)
+✔ TC-034 TC-047 TC-102: legacy provenance, balance, snapshot and append-only history survive migration (477.23843ms)
+✔ TC-053/056/057: result is role-scoped and concurrent supplement stays below the per-line ceiling (540.3734ms)
+✔ TC-054/058/059: damaged return does not increase stock and physically reconciled failure can close short (463.446268ms)
+✔ TC-054: mixed-condition return on one line only restores eligible stock (456.737995ms)
+✔ TC-054/055: origin return stays open after supplemental delivery and remains idempotent under concurrent over-return (521.719668ms)
+✔ QD-03: cancel only a held supplement, release once and cancel its task and draft (555.164698ms)
+✔ QD-03/04: handed-over supplement cannot be cancelled, next lot waits for its return (536.687533ms)
+✔ QD-03: handover and cancellation cannot both change inventory (540.214118ms)
+✔ QD-05: close with exact loss evidence after a partial return, reject extra returns (514.574178ms)
+✔ B14 TC-029: 5 đặt, 3 giao, 1 hoàn, 1 mất (516.236665ms)
+✔ B14 TC-029: lọc trước phân trang theo lô, kết quả và ngày Việt Nam (1370.861305ms)
+✔ Lịch sử đơn chỉ nhận page và page_size (228.462833ms)
+✔ TC-012 TC-013 TC-014 TC-015: CRUD đối tác, lọc danh mục và phạm vi kho có audit (741.544334ms)
+✔ TC-016 TC-017 TC-018: mã danh mục, cảnh báo đổi đơn vị và inactive bảo toàn lịch sử (125.446853ms)
+✔ TC-019 TC-020 TC-021 TC-022 TC-023 TC-024: tồn, ledger, inactive và tranh optimistic version (182.133714ms)
+✔ UC-06/08: API giới hạn kho và tồn theo kho được phân công (660.070578ms)
+✔ UC-09/10: lý do bắt buộc, inactive vẫn kiểm kê và bộ lọc lịch sử hoạt động (51.967014ms)
+✔ UC-04: Admin quản lý đối tác, mã bất biến, không có hạn mức lô và chống ghi đè (33.68966ms)
+✔ TC-027: CSV sáu cột gom nhiều dòng, lưu số điện thoại và vẫn nhận mẫu Sprint 2 (256.442495ms)
+✔ TC-028: thiếu hoặc mâu thuẫn số điện thoại rollback toàn bộ file (15.169992ms)
+✔ TC-060: API nhập 5.000 dòng sáu cột trong tối đa 30 giây (2386.135242ms)
+ℹ CSV 5.000 dòng qua API/PostgreSQL: 2382 ms
+✔ TC-042 transfers an open task with a reason without changing its reservation (814.713173ms)
+✔ TC-V2-03: giữ hàng 1 kho cho đơn CONFIRMED lịch sử chưa có phân bổ và chặn các ca lỗi + duyệt lặp (478.793737ms)
+✔ TC-060: lô ISSUED trước nâng cấp có DEDUCT đi bàn giao mà tồn giữ nguyên (566.28933ms)
+✔ TC-050: bàn giao đua hủy cùng đơn chỉ ghi DEDUCT hoặc RELEASE (657.400714ms)
+✔ TC-048: từ chối kiện đủ giữ READY, kiểm thiếu chuyển BLOCKED và tồn giữ nguyên (552.3754ms)
+✔ TC-050: lỗi ghi audit bàn giao hoàn tác DEDUCT và trạng thái (528.436843ms)
+✔ TC-035: hai người sửa cùng phiên bản khi có vận đơn nháp, chỉ một người lưu được (534.302451ms)
+✔ TC-035: sửa liên hệ sau khi đối tác từ chối, khóa sau bàn giao thành công (638.687332ms)
+✔ TC-035: sửa liên hệ và bàn giao cùng lúc không thể cùng thành công với dữ liệu cũ (511.888975ms)
+✔ B14 TC-035: lỗi audit hoàn tác sửa đơn và vận đơn nháp (779.101603ms)
+✔ B14 TC-037: 409 giữ nguyên cả hai kho, phân bổ, nhiệm vụ và sổ (1371.974496ms)
+✔ B14 TC-028: lỗi ghi đơn hai, SKU dòng ba và hai nháp hợp lệ (693.572955ms)
+✔ B14 NFR-06: kiểm người, giờ và lý do của sáu sự kiện mới (1655.839834ms)
+ℹ ORDER_UPDATED có lý do đúng: 2/2
+ℹ ORDER_CONFIRMED có lý do đúng: 2/2
+ℹ CARRIER_SHIPMENT_HANDED_OVER có lý do đúng: 2/2
+✔ B14 TC-029: hai SKU từ kho đến bàn giao, xem tiến độ không ghi dữ liệu (1079.828358ms)
+✔ TC-044 TC-045 TC-047 TC-049 TC-050: READY keeps stock and handover deducts exactly once (593.734108ms)
+✔ TC-013: ngừng đối tác chặn nghiệp vụ mới, cho đổi nháp và không cản trở đối soát cũ (1149.061997ms)
+✔ TC-018: kho và sản phẩm inactive chặn luồng mới nhưng nhiệm vụ cũ vẫn hoàn tất (605.113406ms)
+✔ TC-025/026/030/031/032/033: kiểm tra chỉ đọc, trọn đơn tại một kho và khóa snapshot (388.908342ms)
+✔ TC-031: điều phối viên chọn kho thứ hai đủ hàng, bỏ qua kho ngừng hoạt động (281.260483ms)
+✔ TC-034: hai đơn tranh tồn và lỗi ghi audit rollback xác nhận, lô, tác vụ và sổ tồn (523.71651ms)
+✔ TC-005/006/007/029/036/037/038: truy cập theo nhiệm vụ, phân bổ lại và hủy đồng bộ (695.194793ms)
+✔ TC-060: p95 đánh giá khả năng đáp ứng trên 12 kho và 24 dòng hàng (572.863471ms)
+ℹ availability HTTP p95=12.6ms (30 requests, 12 fixture warehouses × 24 items)
+✔ TC-035 QD-01: cho phép sửa liên hệ khi lập và hủy vận đơn nháp (386.222374ms)
+✔ TC-V2-02: GET /api/orders/suggest-code kiểm quyền, giữ mã nhập tay trong DB và tăng tuần tự theo ngày VN (473.454354ms)
+✔ B14 TC-004: Origin trước cấp phiên và hai header sau cấp phiên (262.808995ms)
+✔ TC-039: gán, chuyển và gỡ kho có nhật ký, từ chối kho ngừng hoạt động (567.356982ms)
+✔ TC-035: sau xác nhận, khóa dòng hàng và từ chối sửa lẫn liên hệ với số lượng (327.723703ms)
+✔ TC-040..043: chặn chuyển kho khi còn việc, xử lý sai lệch và bàn giao nhiệm vụ (1432.963621ms)
+✔ TC-046, TC-042: sửa, hủy nháp giữ nguyên số dư và khóa thao tác sau bàn giao (1045.984006ms)
+✔ TC-002, TC-004: từ chối đăng nhập đồng nhất và chặn ghi với phiên không hợp lệ (1122.493923ms)
+ℹ tests 58
+ℹ suites 0
+ℹ pass 58
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37538.568636
+### ngoai test:release
+✖ UC-033 (TC-111..114): create DRAFT, idempotency replay/conflict, update/cancel slot release (535.824627ms)
+✖ UC-033 blocks allocation already dispatched by legacy Trip (607.732412ms)
+✖ UC-034 (TC-115..117): full-lot handover, discrepancy rejection, inactive/date/version/RBAC guards (596.382117ms)
+✖ UC-038 & UC-039 (TC-134..138): capacity race, exclusion reasons, deadlines, and handover_overdue (395.683979ms)
+✖ TC-040: mixed allocation preserves snapshots, updates availability, ledger and audit (285.291782ms)
+✖ TC-041: invalid lines, insufficient stock and a failed ledger write leave no allocations (239.524678ms)
+✖ TC-042: concurrent approvals cannot reserve more than physical stock (221.325522ms)
+✖ TC-043 TC-044 TC-045: roles, discrepancy, one-time issue, release on cancel and refusal after issue (605.344088ms)
+✖ TC-048: warehouse deactivation winning the row lock prevents reservation (206.570348ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 0
+ℹ fail 9
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3848.334872
+
+✖ failing tests:
+
+test at test/carrier-shipment.integration.test.cjs:58:1
+✖ UC-033 (TC-111..114): create DRAFT, idempotency replay/conflict, update/cancel slot release (535.824627ms)
+  AssertionError [ERR_ASSERTION]: POST /orders {"code":"VALIDATION_FAILED","message":"Dữ liệu tạo đơn hàng không hợp lệ.","details":[{"field":"recipient_phone","reason":"required"}]}
+  
+  422 !== 201
+  
+      at request (/app/backend/test/fulfillment-fixture.cjs:48:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Object.order (/app/backend/test/fulfillment-fixture.cjs:131:23)
+      at async /app/backend/test/carrier-shipment.integration.test.cjs:64:15
+      at async TestContext.<anonymous> (/app/backend/test/carrier-shipment.integration.test.cjs:63:37)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 422,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/carrier-shipment.integration.test.cjs:185:1
+✖ UC-033 blocks allocation already dispatched by legacy Trip (607.732412ms)
+  AssertionError [ERR_ASSERTION]: {"code":"INVALID_CREDENTIALS","message":"Tên đăng nhập hoặc mật khẩu không đúng.","details":[]}
+  
+  401 !== 200
+  
+      at login (/app/backend/test/fulfillment-fixture.cjs:71:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.<anonymous> (/app/backend/test/carrier-shipment.integration.test.cjs:188:18)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 401,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/carrier-shipment.integration.test.cjs:231:1
+✖ UC-034 (TC-115..117): full-lot handover, discrepancy rejection, inactive/date/version/RBAC guards (596.382117ms)
+  AssertionError [ERR_ASSERTION]: {"code":"INVALID_CREDENTIALS","message":"Tên đăng nhập hoặc mật khẩu không đúng.","details":[]}
+  
+  401 !== 200
+  
+      at login (/app/backend/test/fulfillment-fixture.cjs:71:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.<anonymous> (/app/backend/test/carrier-shipment.integration.test.cjs:234:18)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 401,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/carrier-shipment.integration.test.cjs:417:1
+✖ UC-038 & UC-039 (TC-134..138): capacity race, exclusion reasons, deadlines, and handover_overdue (395.683979ms)
+  AssertionError [ERR_ASSERTION]: POST /orders {"code":"VALIDATION_FAILED","message":"Dữ liệu tạo đơn hàng không hợp lệ.","details":[{"field":"recipient_phone","reason":"required"}]}
+  
+  422 !== 201
+  
+      at request (/app/backend/test/fulfillment-fixture.cjs:48:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async order (/app/backend/test/fulfillment-fixture.cjs:131:23)
+      at async buildIssuedLot (/app/backend/test/carrier-shipment.integration.test.cjs:50:17)
+      at async TestContext.<anonymous> (/app/backend/test/carrier-shipment.integration.test.cjs:421:32)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 422,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/warehouse-fulfillment.integration.test.cjs:10:1
+✖ TC-040: mixed allocation preserves snapshots, updates availability, ledger and audit (285.291782ms)
+  AssertionError [ERR_ASSERTION]: POST /orders {"code":"VALIDATION_FAILED","message":"Dữ liệu tạo đơn hàng không hợp lệ.","details":[{"field":"recipient_phone","reason":"required"}]}
+  
+  422 !== 201
+  
+      at request (/app/backend/test/fulfillment-fixture.cjs:48:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async order (/app/backend/test/fulfillment-fixture.cjs:131:23)
+      at async TestContext.<anonymous> (/app/backend/test/warehouse-fulfillment.integration.test.cjs:19:17)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 422,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/warehouse-fulfillment.integration.test.cjs:113:1
+✖ TC-041: invalid lines, insufficient stock and a failed ledger write leave no allocations (239.524678ms)
+  AssertionError [ERR_ASSERTION]: POST /orders {"code":"VALIDATION_FAILED","message":"Dữ liệu tạo đơn hàng không hợp lệ.","details":[{"field":"recipient_phone","reason":"required"}]}
+  
+  422 !== 201
+  
+      at request (/app/backend/test/fulfillment-fixture.cjs:48:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async order (/app/backend/test/fulfillment-fixture.cjs:131:23)
+      at async TestContext.<anonymous> (/app/backend/test/warehouse-fulfillment.integration.test.cjs:123:17)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 422,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/warehouse-fulfillment.integration.test.cjs:211:1
+✖ TC-042: concurrent approvals cannot reserve more than physical stock (221.325522ms)
+  AssertionError [ERR_ASSERTION]: POST /orders {"code":"VALIDATION_FAILED","message":"Dữ liệu tạo đơn hàng không hợp lệ.","details":[{"field":"recipient_phone","reason":"required"}]}
+  
+  422 !== 201
+  
+      at request (/app/backend/test/fulfillment-fixture.cjs:48:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async order (/app/backend/test/fulfillment-fixture.cjs:131:23)
+      at async TestContext.<anonymous> (/app/backend/test/warehouse-fulfillment.integration.test.cjs:220:17)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 422,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/warehouse-fulfillment.integration.test.cjs:250:1
+✖ TC-043 TC-044 TC-045: roles, discrepancy, one-time issue, release on cancel and refusal after issue (605.344088ms)
+  AssertionError [ERR_ASSERTION]: {"code":"INVALID_CREDENTIALS","message":"Tên đăng nhập hoặc mật khẩu không đúng.","details":[]}
+  
+  401 !== 200
+  
+      at login (/app/backend/test/fulfillment-fixture.cjs:71:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.<anonymous> (/app/backend/test/warehouse-fulfillment.integration.test.cjs:260:18)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 401,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/warehouse-fulfillment.integration.test.cjs:467:1
+✖ TC-048: warehouse deactivation winning the row lock prevents reservation (206.570348ms)
+  AssertionError [ERR_ASSERTION]: POST /orders {"code":"VALIDATION_FAILED","message":"Dữ liệu tạo đơn hàng không hợp lệ.","details":[{"field":"recipient_phone","reason":"required"}]}
+  
+  422 !== 201
+  
+      at request (/app/backend/test/fulfillment-fixture.cjs:48:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async order (/app/backend/test/fulfillment-fixture.cjs:131:23)
+      at async TestContext.<anonymous> (/app/backend/test/warehouse-fulfillment.integration.test.cjs:477:17)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 422,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+# exit code: 1

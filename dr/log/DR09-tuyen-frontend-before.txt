@@ -1,0 +1,56 @@
+# commit: 49fb70e21e1b15ceca59e14521b46a028ab0dd82
+$ npx vitest run chuyen-form.test.ts
+
+ RUN  v3.2.7 <may>/ViVuViet-frontend-admin
+
+ ❯ src/app/(admin)/chuyen/_utils/__tests__/chuyen-form.test.ts (17 tests | 1 failed) 28ms
+   ✓ pct — vị trí % trên trục giờ của lịch > mốc đầu = 0%, mốc cuối = 100% 2ms
+   ✓ pct — vị trí % trên trục giờ của lịch > kẹp trong [0, 100] với giá trị ngoài khung 0ms
+   ✓ pct — vị trí % trên trục giờ của lịch > giá trị không phải số trả NaN (Math.min/max giữ NaN) 0ms
+   ✓ overlaps — hai khoảng giờ chồng nhau > chồng thật khi giao nhau 0ms
+   ✓ overlaps — hai khoảng giờ chồng nhau > chạm biên (kề nhau) KHÔNG tính là chồng 0ms
+   ✓ overlaps — hai khoảng giờ chồng nhau > start/end null → không chồng 0ms
+   ✓ buildBusyMap / busyCua / busyLabel > chỉ gom chuyến đúng ngày, bỏ chuyến đang sửa và chuyến thiếu key 1ms
+   ✓ buildBusyMap / busyCua / busyLabel > thời lượng 0/NaN dùng mặc định 90 phút 0ms
+   ✓ buildBusyMap / busyCua / busyLabel > busyCua trả [] khi thiếu key hoặc key rỗng 1ms
+   ✓ buildBusyMap / busyCua / busyLabel > busyLabel mô tả khoảng bận hoặc rảnh 0ms
+   ✓ toFormState — giá trị khởi tạo form > mode edit lấy từ chuyến, thiếu xe/tài xế → chuỗi rỗng 2ms
+   ✓ toFormState — giá trị khởi tạo form > mode create dùng prefill; thiếu ngày → hôm nay 1ms
+   × buildUpdateTripPayload — gói sửa chuyến nháp (DR 09) > gửi tuyến vừa chọn để backend lưu, không chỉ đổi giờ 12ms
+     → expected { tripCode: 'VC-1001', …(2) } to deeply equal { tripCode: 'VC-1001', …(3) }
+   ✓ buildUpdateTripPayload — gói sửa chuyến nháp (DR 09) > tuyến không còn trong danh sách đang hoạt động → không gửi routeId, giữ tuyến cũ 0ms
+   ✓ seatBarVariant — biến thể thanh lấp ghế > chuyến đã hủy dùng biến thể muted 0ms
+   ✓ seatBarVariant — biến thể thanh lấp ghế > đủ 100% → full, >= 70% → warn, dưới 70% → mặc định 0ms
+   ✓ seatBarVariant — biến thể thanh lấp ghế > sức chứa 0 không chia cho 0 (tyLe 0 → mặc định) 0ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/(admin)/chuyen/_utils/__tests__/chuyen-form.test.ts > buildUpdateTripPayload — gói sửa chuyến nháp (DR 09) > gửi tuyến vừa chọn để backend lưu, không chỉ đổi giờ
+AssertionError: expected { tripCode: 'VC-1001', …(2) } to deeply equal { tripCode: 'VC-1001', …(3) }
+
+- Expected
++ Received
+
+  {
+    "departureAt": "2026-01-15T08:00:00+07:00",
+    "expectedArrivalAt": "2026-01-15T13:00:00+07:00",
+-   "routeId": "route-2",
+    "tripCode": "VC-1001",
+  }
+
+ ❯ src/app/(admin)/chuyen/_utils/__tests__/chuyen-form.test.ts:178:7
+    176|         expectedArrivalAt,
+    177|       ),
+    178|     ).toEqual({
+       |       ^
+    179|       tripCode: "VC-1001",
+    180|       routeId: "route-2",
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 16 passed (17)
+   Start at  17:40:53
+   Duration  4.68s (transform 167ms, setup 1.13s, collect 39ms, tests 28ms, environment 2.46s, prepare 453ms)
+

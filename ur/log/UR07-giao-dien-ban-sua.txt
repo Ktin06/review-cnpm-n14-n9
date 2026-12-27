@@ -1,0 +1,14 @@
+UR07 · lần 1 · 27/12/2026 18:04:58 · bản đã sửa cổng 5175 · hậu tố 804581
+Đã tạo tài khoản.
+Đã lưu thông tin kho. Đã lưu sản phẩm. Đã cập nhật tồn kho. | Tồn đã ghi nhận: 20 · Phiên bản #1. Đã cập nhật kho làm việc của nhân viên.
+Hẹn giao 2026-12-27T18:06:30 | Đã tạo đơn hàng nháp (DRAFT) thành công.
+Đã xác nhận đơn, giữ đủ hàng tại kho đã chọn và tạo nhiệm vụ soạn. Đã cập nhật trạng thái nhiệm vụ. Đã cập nhật trạng thái nhiệm vụ. Đã cập nhật trạng thái nhiệm vụ. | Sẵn sàng bàn giao cho đối tác.
+Vận đơn lần 1: Đã tạo vận đơn nháp DEMO-20261227-3801D272E453.
+Bàn giao: Đã xác nhận bàn giao nguyên lô DEMO-20261227-3801D272E453. | nhận 6: Đã ghi kết quả giao hàng. | nhận hoàn 4: Đã xác nhận phiếu 70535af5 · sp-804581 thực nhận 4, 4 tốt nhập kho, 0 hỏng | giữ bù: Đã giữ tồn và tạo nhiệm vụ cho lô giao bổ sung.
+Đã cập nhật trạng thái nhiệm vụ. Đã cập nhật trạng thái nhiệm vụ. Đã cập nhật trạng thái nhiệm vụ. | Sẵn sàng bàn giao cho đối tác.
+Bây giờ 18:06:31, đã quá hạn giao
+ĐỐI CHỨNG, hạn bàn giao ở quá khứ: Hạn bàn giao phải ở tương lai.
+LẬP VẬN ĐƠN GIAO BÙ, hạn ngày mai: Đã tạo vận đơn nháp DEMO-20261227-A0BA9285B571.
+Bàn giao lô bù: Đã xác nhận bàn giao nguyên lô DEMO-20261227-A0BA9285B571.
+Khách nhận nốt 4: Đã ghi kết quả giao hàng.
+Đối soát: Đối soát và kết thúc đơn Mã đơn hàng hoặc ID Tải đối soát don-804581  Số đã giao, số còn thiếu và lô đang xử lý theo từng mặt hàng  Đã giao đủ SẢN PHẨM	ĐẶT	ĐÃ GIAO	CÒN THIẾU	ĐANG XỬ LÝ	GIỚI HẠN GIAO BÙ sp-804581 Hàng thử sp-804581	10	10	0	0	0 Chi tiết từng lô (2) ĐIỀU PHỐI THỰC HIỆN ĐƠN HÀNG © NHÓM 14

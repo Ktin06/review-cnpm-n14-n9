@@ -1,0 +1,7 @@
+UR01 · lần 1 · 27/12/2026 18:01:20 · bản đã sửa cổng 5175 · hậu tố 801201
+Đã tạo tài khoản.
+Đã lưu thông tin kho. Đã lưu sản phẩm. Đã cập nhật tồn kho. | Tồn đã ghi nhận: 20 · Phiên bản #1. Đã cập nhật kho làm việc của nhân viên.
+Đã tạo đơn hàng nháp (DRAFT) thành công.
+Đã xác nhận bàn giao nguyên lô DEMO-20261227-06B5CC6F73FA.
+Kết quả nhận 6: Đã ghi kết quả giao hàng.
+Lịch sử: DELIVERY_RESULT_RECORDED Khách chỉ nhận 6 cái 18:01:55 27/12/26 · 27baa768-361e-41c1-a630-8a5a72aa77d0 Dữ liệu trước/sau

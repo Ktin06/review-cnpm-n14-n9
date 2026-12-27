@@ -1,0 +1,13 @@
+18:07:08 tạo chuyến xe 8 chỗ: Đã tạo chuyến VC-1001 và công bố mở bán vé.
+18:07:27 khách 1 đặt 5 ghế xong
+18:07:28 trước, bảng: VC-1001 Đà Nẵng → Huế 10:00 · 31/12 Ngày 31/12 RTXF rv5 Tài xế FC046 Chưa nhận lệnh RV6FC046 Limousine thử · 8 chỗ 5/8 ghế 100.000đ mỗi ghế Sắp tới Chi tiết
+18:07:31 ĐỐI CHỨNG, đổi sang xe khác 4 chỗ: Chưa cập nhật được xe/tài xế cho chuyến VC-1001: Chuyến đã có đặt vé chỉ được đổi sang xe có sơ đồ ghế giống hệt
+18:07:33 hộp sơ đồ ghế, chữ: Cấu hình ghế ngồi · RV6FC046 Limousine thử TÊN SƠ ĐỒ GHẾ* SỐ HÀNG SỐ CỘT CHỌN RỒI BẤM VÀO Ô ĐỂ TÔ GHẾ HOẶC LỐI ĐI Ghế Ô trống (lối đi) Đang tải sơ đồ ghế... Ghế Ô trống 10 ghế Tô tất cả Xóa hết Sơ đồ một tầng, không phân hạng ghế. Lưu sơ đồ sẽ cập nhật sức chứa của xe bằng đúng số ghế (10 ghế). Mỗi 
+18:07:35 sửa sơ đồ xe đang có chuyến, 8 -> 4 chỗ: Xe đang được dùng cho chuyến VC-1001 đã mở bán, không thể đổi sơ đồ ghế | hộp hỏi: []
+18:07:37 dòng xe: RV6FC046 Limousine thử 8 chỗ Đang hoạt động Sửa Sơ đồ ghế Giấy tờ Xóa
+18:07:38 SAU, bảng chuyến: VC-1001 Đà Nẵng → Huế 10:00 · 31/12 Ngày 31/12 RTXF rv5 Tài xế FC046 Chưa nhận lệnh RV6FC046 Limousine thử · 8 chỗ 5/8 ghế 100.000đ mỗi ghế Sắp tới Chi tiết
+18:07:40 chi tiết: CHI TIẾT CHUYẾN VC-1001 Đà Nẵng → Huế 10:00 · 31/12 · Ngày 31/12 Sắp tới LẤP GHẾ 5 /8 ghế GIÁ VÉ 100.000đ mỗi ghế RTXF TÀI XẾ rv5 Tài xế FC046 0879512181 XE RV6FC046 Limousine thử · 8 chỗ Trạng thái phân công Chưa nhận lệnh Admin đã phân công, tài xế chưa xác nhận nhận lệnh. Nhận lệnh Chuẩn bị Có mặt tại bến Đang chạy Hành khách
+18:07:50 khách 2 thấy thẻ chuyến: 10:00 – 11:00 1g00p Còn 3 ghế Đà Nẵng Huế VE ViVuViet Express Đà Nẵng → Huế · RV6-FC046 Mã chuyến VC-1001 100.000đ / ghế Chọn chuyến
+18:07:53 khách 2 đặt thêm 3 ghế: http://localhost:3010/dat-cho-thanh-cong?booking=77607eaf-4a37-49d4-8225-fb8c7cd6fd9c
+18:07:56 bảng cuối cùng: VC-1001 Đà Nẵng → Huế 10:00 · 31/12 Ngày 31/12 RTXF rv5 Tài xế FC046 Chưa nhận lệnh RV6FC046 Limousine thử · 8 chỗ 8/8 ghế 100.000đ mỗi ghế Sắp tới Chi tiết
+18:07:56 CSDL: 8 | 8 | 8

@@ -1,0 +1,77 @@
+# commit: e0db60bf2aa0d3fcfef1613c299703a27cbcf97b
+v24.22.2
+
+> @fulfillops/backend@0.1.0 build
+> nest build
+
+
+All migrations have been successfully applied.
+> node prisma/seed.cjs
+
+Inserted 3 demo users.
+$ cd backend; node --test --test-concurrency=1 test/review-ur01-delivery-reason.integration.test.cjs
+✖ UR 01: lý do giao thiếu phải hiện trong lịch sử thay đổi của đơn (883.351665ms)
+✖ UR 01: hai dòng hai lý do thì lịch sử có cả hai, lý do trùng chỉ ghi một lần (663.89782ms)
+✖ UR 01: tổng lý do dài hơn cột 500 ký tự vẫn lưu được kết quả, bản đầy đủ nằm trong after_state (630.661102ms)
+✔ UR 01 đối chứng: giao đủ thì lịch sử không có lý do (581.951084ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 1
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2848.83377
+
+✖ failing tests:
+
+test at test/review-ur01-delivery-reason.integration.test.cjs:119:1
+✖ UR 01: lý do giao thiếu phải hiện trong lịch sử thay đổi của đơn (883.351665ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + null
+  - 'Khách chỉ nhận 3'
+  
+      at TestContext.<anonymous> (/app/backend/test/review-ur01-delivery-reason.integration.test.cjs:123:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: 'Khách chỉ nhận 3',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/review-ur01-delivery-reason.integration.test.cjs:126:1
+✖ UR 01: hai dòng hai lý do thì lịch sử có cả hai, lý do trùng chỉ ghi một lần (663.89782ms)
+  AssertionError [ERR_ASSERTION]: reason = null
+      at TestContext.<anonymous> (/app/backend/test/review-ur01-delivery-reason.integration.test.cjs:130:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at test/review-ur01-delivery-reason.integration.test.cjs:137:1
+✖ UR 01: tổng lý do dài hơn cột 500 ký tự vẫn lưu được kết quả, bản đầy đủ nằm trong after_state (630.661102ms)
+  AssertionError [ERR_ASSERTION]: reason = null
+      at TestContext.<anonymous> (/app/backend/test/review-ur01-delivery-reason.integration.test.cjs:146:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+# exit code: 1

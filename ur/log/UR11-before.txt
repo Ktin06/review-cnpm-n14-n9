@@ -1,0 +1,104 @@
+# commit: 093f6c15a865ef4020cf8a826fa7e96fbfdde5fc
+v24.22.2
+
+> @fulfillops/backend@0.1.0 build
+> nest build
+
+
+All migrations have been successfully applied.
+> node prisma/seed.cjs
+
+Inserted 3 demo users.
+$ cd backend; node --test --test-concurrency=1 test/review-ur11-inactive-warehouse-return.integration.test.cjs; cd ../frontend; node --import tsx --test test/fulfillment-ui.test.tsx
+✖ UR 11: kho đã ngừng còn hàng chờ hoàn thì gán lại được nhân viên để nhận hàng, nhận xong thì hết (879.433948ms)
+✖ UR 11: hàng đã bàn giao nhưng chưa có kết quả thì cũng gán được (661.173269ms)
+✔ UR 11 đối chứng: kho ngừng không còn hàng chờ thì vẫn không gán được (1219.436873ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 1
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2841.440533
+
+✖ failing tests:
+
+test at test/review-ur11-inactive-warehouse-return.integration.test.cjs:155:1
+✖ UR 11: kho đã ngừng còn hàng chờ hoàn thì gán lại được nhân viên để nhận hàng, nhận xong thì hết (879.433948ms)
+  AssertionError [ERR_ASSERTION]: {"code":"WAREHOUSE_INACTIVE","message":"Không thể gán nhân viên vào kho ngừng hoạt động.","details":[]}
+  
+  409 !== 200
+  
+      at TestContext.<anonymous> (/app/backend/test/review-ur11-inactive-warehouse-return.integration.test.cjs:163:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/review-ur11-inactive-warehouse-return.integration.test.cjs:179:1
+✖ UR 11: hàng đã bàn giao nhưng chưa có kết quả thì cũng gán được (661.173269ms)
+  AssertionError [ERR_ASSERTION]: {"code":"WAREHOUSE_INACTIVE","message":"Không thể gán nhân viên vào kho ngừng hoạt động.","details":[]}
+  
+  409 !== 200
+  
+      at TestContext.<anonymous> (/app/backend/test/review-ur11-inactive-warehouse-return.integration.test.cjs:183:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+✔ TC-033 điều phối viên chọn một kho đủ hàng cho đơn lịch sử (227.614369ms)
+✔ TC-032 tổng tồn đủ qua hai kho vẫn khóa giữ hàng khi từng kho thiếu (30.610196ms)
+✔ TC-044 nhân viên kho soạn hàng đến READY (43.016243ms)
+✔ TC-042 chuyển giao nhiệm vụ IN_PROGRESS với lý do riêng (67.206504ms)
+✔ TC-042 chuyển giao nhiệm vụ BLOCKED với lý do riêng (69.006198ms)
+✔ TC-046 warehouse staff không thể thao tác task được giao cho người khác (8.683853ms)
+✔ TC-046 warehouse staff báo sai lệch kèm lý do (20.209654ms)
+✔ coordinator có thể bỏ gán kho cho nhân viên (30.344582ms)
+✖ UR 11: ô chọn kho của nhân viên có cả kho đã ngừng để gán người nhận hàng hoàn (14.111836ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1640.895252
+
+✖ failing tests:
+
+test at test/fulfillment-ui.test.tsx:1:13437
+✖ UR 11: ô chọn kho của nhân viên có cả kho đã ngừng để gán người nhận hàng hoàn (14.111836ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      'Chưa gán',
+      'HN · Kho Hà Nội',
+      'BN · Kho Bắc Ninh',
+  -   'HP · Kho Hải Phòng (Ngừng hoạt động)'
+    ]
+  
+      at TestContext.<anonymous> (/app/frontend/test/fulfillment-ui.test.tsx:565:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'Chưa gán', 'HN · Kho Hà Nội', 'BN · Kho Bắc Ninh' ],
+    expected: [ 'Chưa gán', 'HN · Kho Hà Nội', 'BN · Kho Bắc Ninh', 'HP · Kho Hải Phòng (Ngừng hoạt động)' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+# exit code: 1

@@ -1,0 +1,82 @@
+# commit: 018ceb3596845362840f4c84062e18a309ee2bb9
+v24.22.2
+
+> @fulfillops/backend@0.1.0 build
+> nest build
+
+
+All migrations have been successfully applied.
+> node prisma/seed.cjs
+
+Inserted 3 demo users.
+$ cd backend; node --test --test-concurrency=1 test/review-ur07-overdue-shipment.integration.test.cjs
+✖ UR 07: đơn đã quá hạn giao vẫn lập được vận đơn với hạn bàn giao ở tương lai (847.433403ms)
+✖ UR 07: vận đơn nháp của đơn đã quá hạn vẫn dời được hạn bàn giao (726.300398ms)
+✖ UR 07: giao thiếu, nhận hoàn, quá hạn rồi vẫn giao bù được đến cùng (736.252532ms)
+✔ UR 07 đối chứng: hạn bàn giao ở quá khứ vẫn bị từ chối, kể cả khi đơn đã quá hạn (522.143537ms)
+✔ UR 07 đối chứng: đơn còn hạn thì hạn bàn giao vẫn phải trước hạn giao (528.015751ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 2
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3449.278907
+
+✖ failing tests:
+
+test at test/review-ur07-overdue-shipment.integration.test.cjs:117:1
+✖ UR 07: đơn đã quá hạn giao vẫn lập được vận đơn với hạn bàn giao ở tương lai (847.433403ms)
+  AssertionError [ERR_ASSERTION]: {"code":"INVALID_HANDOVER_DEADLINE","message":"Hạn bàn giao phải trước hạn giao đủ của đơn hàng.","details":[]}
+  
+  409 !== 201
+  
+      at TestContext.<anonymous> (/app/backend/test/review-ur07-overdue-shipment.integration.test.cjs:121:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/review-ur07-overdue-shipment.integration.test.cjs:125:1
+✖ UR 07: vận đơn nháp của đơn đã quá hạn vẫn dời được hạn bàn giao (726.300398ms)
+  AssertionError [ERR_ASSERTION]: {"code":"INVALID_HANDOVER_DEADLINE","message":"Hạn bàn giao phải trước hạn giao đủ của đơn hàng.","details":[]}
+  
+  409 !== 200
+  
+      at TestContext.<anonymous> (/app/backend/test/review-ur07-overdue-shipment.integration.test.cjs:135:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/review-ur07-overdue-shipment.integration.test.cjs:138:1
+✖ UR 07: giao thiếu, nhận hoàn, quá hạn rồi vẫn giao bù được đến cùng (736.252532ms)
+  AssertionError [ERR_ASSERTION]: {"code":"INVALID_HANDOVER_DEADLINE","message":"Hạn bàn giao phải trước hạn giao đủ của đơn hàng.","details":[]}
+  
+  409 !== 201
+  
+      at TestContext.<anonymous> (/app/backend/test/review-ur07-overdue-shipment.integration.test.cjs:180:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+# exit code: 1

@@ -1,0 +1,11 @@
+# commit: 1f1ca3e9f94d3f2db6d687de36c7ba315bcc2295
+
+ RUN  v3.2.7 <may>/ViVuViet-frontend-admin
+
+ ✓ src/app/(admin)/chuyen/_utils/__tests__/chuyen-form.test.ts (17 tests) 18ms
+
+ Test Files  1 passed (1)
+      Tests  17 passed (17)
+   Start at  17:41:01
+   Duration  4.80s (transform 163ms, setup 1.17s, collect 36ms, tests 18ms, environment 2.73s, prepare 402ms)
+

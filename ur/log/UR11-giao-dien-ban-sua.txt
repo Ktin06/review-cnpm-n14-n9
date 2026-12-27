@@ -1,0 +1,14 @@
+UR11 · lần 1 · 27/12/2026 18:01:59 · bản đã sửa cổng 5175 · hậu tố 801591
+Đã tạo tài khoản.
+Đã lưu thông tin kho. Đã lưu thông tin kho. Đã lưu sản phẩm. Đã cập nhật tồn kho. | Tồn đã ghi nhận: 20 · Phiên bản #1. Đã cập nhật kho làm việc của nhân viên. Đã tạo đơn hàng nháp (DRAFT) thành công.
+Đã xác nhận bàn giao nguyên lô DEMO-20261227-D86A73996D87. | tồn/giữ 10/0
+Chuyển nhân viên sang kho A: Đã cập nhật kho làm việc của nhân viên.
+   HỘP HỎI: Kho còn tồn hoặc nghiệp vụ đang xử lý. Cần xác nhận cảnh báo trước khi ngừng hoạt động.  Các nghiệp vụ cũ vẫn được tiếp tục xử lý. Tiếp tục?
+Ngừng kho B: Đã tạm ngừng hoạt động kho.
+Kết quả nhận 6: Đã ghi kết quả giao hàng.
+Nhân viên thấy hàng hoàn: 0
+GÁN LẠI vào kho B đã ngừng: Đã cập nhật kho làm việc của nhân viên.
+  ô chọn: ['Chưa gán', 'kho-801201 · Kho thử kho-801201', 'kho-a-801591 · Kho thử kho-a-801591', 'kho-b-801591 · Kho thử kho-b-801591 (Ngừng hoạt động)']
+Nhận hoàn 4: Đã xác nhận phiếu 4adb1522 · sp-801591 thực nhận 4, 4 tốt nhập kho, 0 hỏng | tồn/giữ 14/0
+Chuyển đi kho A: Đã cập nhật kho làm việc của nhân viên.
+ĐỐI CHỨNG, hết hàng chờ, gán lại kho B: Không thể gán nhân viên vào kho ngừng hoạt động.

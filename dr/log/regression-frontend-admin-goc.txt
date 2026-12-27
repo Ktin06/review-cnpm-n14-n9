@@ -1,0 +1,182 @@
+# commit goc: 868c0a2
+
+ RUN  v3.2.7 <may>/ViVuViet-frontend-admin
+
+ ✓ src/app/(admin)/tai-xe/_components/__tests__/tai-xe-filters.test.tsx (4 tests) 1027ms
+   ✓ TaiXeFilters — bộ lọc danh sách tài xế > gõ từ khóa cập nhật search và đưa về trang 1  576ms
+ ✓ src/app/(admin)/tai-xe/_components/__tests__/tai-xe-table.test.tsx (8 tests) 1190ms
+   ✓ TaiXeTable — bảng danh sách tài xế > tài xế bị khóa hiển thị nhãn trạng thái và nút 'Mở khóa'  575ms
+ ✓ src/app/(admin)/tuyen-duong/_components/__tests__/tuyen-duong-toolbar.test.tsx (4 tests) 1140ms
+   ✓ TuyenDuongToolbar — lọc danh sách tuyến > hiển thị nội dung đếm truyền vào qua role=status  440ms
+ ✓ src/app/(admin)/tai-xe/_components/__tests__/tai-xe-form-body.test.tsx (6 tests) 1157ms
+   ✓ TaiXeFormBody — form tạo/sửa tài xế > submit form trống báo lỗi và KHÔNG gọi onSave  658ms
+ ✓ src/app/(admin)/xe/_components/__tests__/xe-filters.test.tsx (5 tests) 1241ms
+   ✓ XeFilters — bộ lọc danh sách xe > gõ từ khóa cập nhật search và đưa về trang 1  517ms
+ ✓ src/app/(admin)/xe/_components/__tests__/xe-table.test.tsx (5 tests) 1441ms
+   ✓ XeTable — bảng danh sách xe > xe ngưng sử dụng khóa nút 'Sơ đồ ghế'  529ms
+   ✓ XeTable — bảng danh sách xe > bấm các nút thao tác gọi đúng handler  383ms
+ ✓ src/app/(admin)/khach-hang/_components/__tests__/khach-hang-table.test.tsx (8 tests) 1434ms
+   ✓ KhachHangTable — bảng tài khoản khách hàng > email rỗng hiển thị dấu gạch dài thay vì dòng trống  504ms
+ ✓ src/components/ui/form/__tests__/time-picker.test.tsx (6 tests) 1474ms
+   ✓ TimePicker (component) > hiển thị placeholder khi chưa có giá trị  368ms
+   ✓ TimePicker (component) > chọn giờ khi chưa có phút → ghép phút 00  443ms
+ ✓ src/components/ui/form/__tests__/date-picker.test.tsx (7 tests) 1697ms
+   ✓ DatePicker (component) > chọn một ngày phát onChange theo ISO  721ms
+   ✓ DatePicker (component) > nút Hôm nay phát onChange với ngày hiện tại  374ms
+ ✓ src/app/(admin)/don-dat/_components/__tests__/don-dat-cancel-modal.test.tsx (4 tests) 1561ms
+   ✓ DonDatCancelModal — hủy đơn đặt vé > lý do rỗng thì báo lỗi tại chỗ và không gọi API  605ms
+   ✓ DonDatCancelModal — hủy đơn đặt vé > nhập lý do hợp lệ gọi API và báo hoàn tất  558ms
+   ✓ DonDatCancelModal — hủy đơn đặt vé > API lỗi thì hiển thị thông điệp lỗi từ backend  318ms
+ ✓ src/app/(auth)/_components/__tests__/login-form.test.tsx (4 tests) 3361ms
+   ✓ LoginForm — đăng nhập quản trị > bỏ trống thông tin thì báo lỗi, không gọi API  699ms
+   ✓ LoginForm — đăng nhập quản trị > sai thông tin đăng nhập thì hiển thị thông điệp lỗi từ backend  812ms
+   ✓ LoginForm — đăng nhập quản trị > đăng nhập thành công với quyền admin thì chuyển hướng /tong-quan  1362ms
+   ✓ LoginForm — đăng nhập quản trị > tài khoản chưa kích hoạt thì bị chặn ngay tại form  479ms
+ ✓ src/app/(admin)/tai-xe/_components/__tests__/tai-xe-detail-modal.test.tsx (11 tests) 1063ms
+   ✓ TaiXeDetailModal — chi tiết tài xế > tài xế bị khóa hiển thị nút 'Mở khóa'  466ms
+ ✓ src/app/(admin)/don-dat/_components/__tests__/don-dat-table.test.tsx (6 tests) 1100ms
+   ✓ DonDatTable — bảng danh sách đơn đặt > đơn đã hoàn thành khóa nút Hủy  510ms
+ ✓ src/app/(admin)/tai-xe/_components/__tests__/tai-xe-credential-modal.test.tsx (5 tests) 935ms
+   ✓ TaiXeCredentialModal — thông tin đăng nhập cấp một lần > sao chép thành công gọi onCopied(true) với nội dung đầy đủ  523ms
+ ✓ src/app/(admin)/tai-xe/_components/__tests__/tai-xe-confirm-body.test.tsx (7 tests) 1147ms
+   ✓ TaiXeConfirmBody — hộp xác nhận khóa/mở khóa/đặt lại mật khẩu > mode lock hiển thị mô tả và nhãn lý do khóa  475ms
+   ✓ TaiXeConfirmBody — hộp xác nhận khóa/mở khóa/đặt lại mật khẩu > gõ ghi chú rồi xác nhận trả về đúng nội dung  396ms
+ ✓ src/app/(admin)/tuyen-duong/_components/__tests__/tuyen-duong-table.test.tsx (7 tests) 1234ms
+   ✓ TuyenDuongTable — bảng danh sách tuyến đường > tuyến đang chạy có công tắc bật và nhãn 'Đang chạy'  496ms
+ ✓ src/components/ui/form/__tests__/select.test.tsx (6 tests) 1270ms
+   ✓ Select (component) > hiển thị placeholder khi chưa chọn  449ms
+ ✓ src/app/(admin)/xe/_components/__tests__/xe-delete-modal.test.tsx (5 tests) 812ms
+   ✓ XeDeleteModal — xác nhận xóa xe > bấm 'Xóa xe' gọi onConfirm  465ms
+ ✓ src/app/(admin)/xe/_components/__tests__/xe-form-body.test.tsx (6 tests) 1091ms
+   ✓ XeFormBody — form thêm/sửa xe > submit dữ liệu hợp lệ gọi onSave với giá trị đã trim  609ms
+ ✓ src/app/(admin)/don-dat/_components/__tests__/don-dat-detail-drawer.test.tsx (8 tests) 902ms
+   ✓ DonDatDetailDrawer — ngăn kéo chi tiết đơn đặt > đơn đã hoàn thành KHÔNG hiển thị nút Hủy đơn  310ms
+ ✓ src/app/(admin)/don-dat/_components/__tests__/don-dat-toolbar.test.tsx (6 tests) 1351ms
+   ✓ DonDatToolbar — bộ lọc đơn đặt > hiển thị số đếm theo từng tab trạng thái  642ms
+ ✓ src/app/(admin)/tuyen-duong/_components/__tests__/tuyen-duong-confirm-modal.test.tsx (5 tests) 696ms
+   ✓ TuyenDuongConfirmModal — xác nhận ngừng tuyến > bấm 'Ngừng tuyến' gọi onConfirm  376ms
+ ✓ src/app/(admin)/tai-xe/_components/__tests__/tai-xe-error-state.test.tsx (2 tests) 571ms
+   ✓ TaiXeErrorState — lỗi tải danh sách tài xế > hiển thị thông điệp lỗi và gọi onRetry  503ms
+ ✓ src/app/(admin)/doanh-thu/_components/__tests__/summary-cards.collected.test.tsx (5 tests) 718ms
+   ✓ SummaryCards — thẻ thực thu (BUG-04) > thẻ Doanh thu thực thu dùng collectedRevenue, không dùng ticketValue  454ms
+ ✓ src/app/(admin)/khach-hang/_components/__tests__/khach-hang-filters.test.tsx (4 tests) 760ms
+   ✓ KhachHangFilters — bộ lọc danh sách khách hàng > gõ từ khóa cập nhật search và đưa về trang 1  518ms
+ ✓ src/app/(admin)/tuyen-duong/_components/__tests__/tuyen-duong-empty-state.test.tsx (2 tests) 624ms
+   ✓ TuyenDuongEmptyState — trạng thái rỗng > variant no-routes hiển thị CTA thêm tuyến  525ms
+ ✓ src/components/ui/__tests__/modal.test.tsx (4 tests) 792ms
+   ✓ Modal — UI hộp thoại quản trị > render tiêu đề, nội dung, footer và khoá cuộn nền  421ms
+ ✓ src/app/(admin)/chuyen/_components/__tests__/chuyen-suco-ket-qua-modal.test.tsx (2 tests) 633ms
+   ✓ ChuyenSucoKetQuaModal — ghi nhận kết quả sự cố > thiếu biện pháp/kết quả thì báo lỗi và không gọi API  578ms
+ ✓ src/app/(admin)/khach-hang/_components/__tests__/khach-hang-error-state.test.tsx (2 tests) 563ms
+   ✓ KhachHangErrorState — lỗi tải danh sách khách hàng > hiển thị thông điệp lỗi và gọi onRetry khi bấm thử lại  516ms
+ ✓ src/app/(admin)/chuyen/_components/__tests__/chuyen-suco-xu-ly-modal.test.tsx (2 tests) 715ms
+   ✓ ChuyenSucoXuLyModal — nhận xử lý sự cố > thiếu người xử lý/biện pháp thì báo lỗi và không gọi API  625ms
+ ✓ src/app/(admin)/tong-quan/_components/__tests__/dash-states.test.tsx (4 tests) 659ms
+   ✓ DashStates — trạng thái lỗi dashboard > không có lỗi thì hiển thị thông điệp mặc định  443ms
+ ✓ src/app/(admin)/khach-hang/_components/__tests__/khach-hang-detail-modal.test.tsx (8 tests) 814ms
+ ✓ src/hooks/__tests__/use-admin-access.test.tsx (5 tests) 516ms
+ ✓ src/components/ui/form/__tests__/text-area.test.tsx (4 tests) 404ms
+   ✓ TextArea > render textarea với giá trị và placeholder  339ms
+ ✓ src/components/ui/__tests__/toast.test.tsx (4 tests) 476ms
+   ✓ Toast — thông báo tạm thời > hiển thị thông điệp trong vùng role=status  352ms
+ ✓ src/app/(admin)/xe/_components/__tests__/xe-stats.test.tsx (2 tests) 585ms
+   ✓ XeStats — thống kê đội xe > hiển thị đúng giá trị cho từng thẻ trạng thái  449ms
+ ✓ src/app/(admin)/xe/_components/__tests__/xe-empty-state.test.tsx (2 tests) 727ms
+   ✓ XeEmptyState — trạng thái rỗng > variant no-vehicles hiển thị CTA thêm xe  626ms
+ ✓ src/app/(admin)/doanh-thu/_components/__tests__/recon-detail-modal.test.tsx (2 tests) 779ms
+   ✓ ReconDetailModal — tiền từng khách đã đóng > hiển thị số tiền tài xế thực thu, không lấy giá vé  686ms
+ ✓ src/app/(admin)/khach-hang/_components/__tests__/khach-hang-empty-state.test.tsx (2 tests) 804ms
+   ✓ KhachHangEmptyState — không có kết quả > hiển thị tiêu đề gợi ý và nút đặt lại bộ lọc  624ms
+ ✓ src/app/(admin)/tuyen-duong/_components/__tests__/tuyen-duong-error-state.test.tsx (2 tests) 741ms
+   ✓ TuyenDuongErrorState — lỗi tải danh sách tuyến > hiển thị thông điệp lỗi và gọi onRetry  697ms
+ ✓ src/hooks/__tests__/use-session-refresh-loop.test.tsx (2 tests) 597ms
+   ✓ useSessionRefresh — không làm mới lặp vô hạn > token ban đầu ngắn nhưng server trả TTL dài → chỉ refresh đúng một lần  332ms
+ ✓ src/hooks/__tests__/use-company-bootstrap.test.tsx (4 tests) 389ms
+ ✓ src/hooks/__tests__/use-session-refresh.test.tsx (4 tests) 389ms
+ ✓ src/components/ui/form/__tests__/form-field.test.tsx (3 tests) 469ms
+   ✓ FormField / TextInput — ô nhập biểu mẫu > gõ chữ gọi onChange và forward ref tới input  347ms
+ ✓ src/app/(admin)/don-dat/_components/__tests__/don-dat-stats.test.tsx (4 tests) 179ms
+ ✓ src/api/__tests__/interceptor.test.ts (14 tests) 368ms
+ ✓ src/app/(admin)/tong-quan/_components/__tests__/top-routes-panel.test.tsx (3 tests) 232ms
+ ✓ src/app/(admin)/tong-quan/_components/__tests__/today-trips-panel.test.tsx (3 tests) 200ms
+ ✓ src/hooks/__tests__/use-date-picker.test.tsx (16 tests) 143ms
+ ✓ src/app/(admin)/tong-quan/_components/__tests__/stat-card.test.tsx (4 tests) 168ms
+ ✓ src/api/__tests__/method.test.ts (4 tests) 237ms
+stderr | src/app/(admin)/tong-quan/_hooks/__tests__/use-tong-quan-dashboard.test.tsx > useTongQuanDashboard — làm mới dashboard > reload invalidate đúng key dashboard-overview (BUG-ADM-05)
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ ✓ src/app/(admin)/tong-quan/_hooks/__tests__/use-tong-quan-dashboard.test.tsx (1 test) 284ms
+ ✓ src/app/(admin)/tong-quan/_components/__tests__/open-incidents-panel.test.tsx (2 tests) 174ms
+ ✓ src/hooks/__tests__/use-admin-logout.test.tsx (2 tests) 255ms
+ ✓ src/api/khach-hang/api/__tests__/customers.test.ts (2 tests) 116ms
+ ✓ src/app/(auth)/_components/__tests__/auth-gate.test.tsx (3 tests) 136ms
+ ✓ src/hooks/__tests__/use-modal-behavior.test.tsx (7 tests) 104ms
+ ✓ src/hooks/__tests__/use-select.test.tsx (12 tests) 103ms
+ ✓ src/hooks/__tests__/use-reveal.test.tsx (2 tests) 88ms
+ ✓ src/api/client/__tests__/base.test.ts (4 tests) 39ms
+ ✓ src/app/(admin)/tong-quan/_utils/__tests__/map-dashboard.test.ts (15 tests) 92ms
+ ✓ src/hooks/__tests__/use-popover-position.test.tsx (4 tests) 77ms
+ ✓ src/hooks/__tests__/use-toast-lifecycle.test.tsx (4 tests) 96ms
+ ✓ src/hooks/__tests__/use-time-picker.test.tsx (6 tests) 74ms
+ ✓ src/utils/__tests__/vn-date.test.ts (3 tests) 57ms
+ ✓ src/api/don-dat/api/__tests__/list-bookings.test.ts (1 test) 55ms
+ ✓ src/app/(admin)/xe/_utils/__tests__/xe-list.test.ts (7 tests) 51ms
+ ✓ src/app/(admin)/chuyen/_utils/__tests__/chuyen-lich.test.ts (15 tests) 35ms
+ ✓ src/app/(admin)/tai-xe/_utils/__tests__/tai-xe.test.ts (9 tests) 31ms
+ ✓ src/global-states/__tests__/doanh-thu-store-boundaries.test.ts (9 tests) 34ms
+ ✓ src/global-states/__tests__/session-store.test.ts (7 tests) 38ms
+ ✓ src/app/(admin)/xe/_utils/__tests__/map-vehicle.test.ts (5 tests) 32ms
+ ✓ src/app/(admin)/xe/_utils/__tests__/seat-layout.test.ts (15 tests) 33ms
+ ✓ src/api/__tests__/types.test.ts (5 tests) 36ms
+ ✓ src/app/(admin)/chuyen/_utils/__tests__/map-trip.test.ts (16 tests) 44ms
+ ✓ src/app/(admin)/chuyen/_utils/__tests__/chuyen-detail.test.ts (13 tests) 38ms
+ ✓ src/app/(admin)/tai-xe/_utils/__tests__/tai-xe-form.test.ts (12 tests) 37ms
+ ✓ src/global-states/__tests__/doanh-thu-store.test.ts (6 tests) 34ms
+ ✓ src/global-states/__tests__/company-store.test.ts (4 tests) 50ms
+ ✓ src/app/(admin)/chuyen/_utils/__tests__/chuyen-form.test.ts (15 tests) 47ms
+ ✓ src/app/(admin)/khach-hang/_utils/__tests__/map-customer.test.ts (9 tests) 33ms
+ ✓ src/global-states/__tests__/filters-stores.test.ts (11 tests) 36ms
+ ✓ src/config/__tests__/storage.test.ts (7 tests) 34ms
+ ✓ src/global-states/__tests__/company-store-boundaries.test.ts (6 tests) 26ms
+ ✓ src/global-states/__tests__/filters-stores-boundaries.test.ts (7 tests) 43ms
+ ✓ src/app/(admin)/tuyen-duong/_utils/__tests__/tuyen-duong-form.test.ts (9 tests) 42ms
+ ✓ src/app/(admin)/xe/_utils/__tests__/xe-form.test.ts (7 tests) 28ms
+ ✓ src/app/(admin)/tai-xe/_utils/__tests__/tai-xe-list.test.ts (5 tests) 19ms
+ ✓ src/app/(admin)/don-dat/_utils/__tests__/map-booking.test.ts (7 tests) 27ms
+ ✓ src/app/(admin)/khach-hang/_utils/__tests__/tach-email.test.ts (7 tests) 23ms
+ ✓ src/app/(admin)/doanh-thu/_utils/__tests__/map-report.test.ts (8 tests) 29ms
+ ✓ src/utils/__tests__/table-boundaries.test.ts (8 tests) 22ms
+ ✓ src/app/(admin)/doanh-thu/_utils/__tests__/map-recon-detail.test.ts (5 tests) 38ms
+ ✓ src/app/(admin)/tuyen-duong/_utils/__tests__/map-route.test.ts (5 tests) 26ms
+ ✓ src/api/auth/__tests__/admin-access.test.ts (5 tests) 27ms
+ ✓ src/utils/__tests__/route-label-boundaries.test.ts (7 tests) 20ms
+ ✓ src/utils/__tests__/table.test.ts (4 tests) 24ms
+ ✓ src/components/ui/form/__tests__/utils.test.ts (6 tests) 29ms
+ ✓ src/api/doanh-thu/api/__tests__/get-revenue-overview.test.ts (2 tests) 14ms
+ ✓ src/utils/__tests__/route-label.test.ts (4 tests) 9ms
+ ✓ src/api/__tests__/query-client-registry.test.ts (3 tests) 8ms
+
+ Test Files  101 passed (101)
+      Tests  590 passed (590)
+   Start at  18:11:56
+   Duration  74.99s (transform 5.08s, setup 195.13s, collect 38.65s, tests 46.42s, environment 420.28s, prepare 38.02s)
+
