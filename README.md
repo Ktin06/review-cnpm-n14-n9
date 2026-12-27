@@ -20,22 +20,22 @@
 
 Từ 24/12 đến 26/12 có thêm 14 lỗi. Căn cứ, cách tái hiện và ảnh hưởng của từng lỗi ghi trong file Review Record (xlsx); bảng dưới chỉ để tra minh chứng. Ở nhóm "trên giao diện", kết quả "n/n lần" do trình duyệt tự động (Playwright) thao tác, mỗi lần một bộ dữ liệu mới. Các lỗi này chưa sửa.
 
-| Dòng trong RR | Lỗi | Cách kiểm chứng | Minh chứng |
-|---|---|---|---|
-| UR 07 | Đơn quá hạn không lập được vận đơn giao bù | Giao diện | [ngày mai](ur/anh/N14-A-02-ca2-2-han-ngay-mai.png) · [hôm qua](ur/anh/N14-A-02-ca2-3-han-hom-qua.png) · [log](ur/log/n14a-003219.log) |
-| UR 08 | Nhận hoàn trùng lúc chỉnh tồn gây deadlock | Script gửi đồng thời | [ảnh](ur/anh/N14-C-hai-man-1-dieu-phoi.png) · [log 1](ur/log/n14c-003655.log) · [log 2](ur/log/n14c-003804.log) |
-| UR 09 | Lô bù đã sẵn sàng mà đơn vẫn "Có ngoại lệ" | Giao diện | [lọc Chờ vận chuyển](ur/anh/N14-E-01-loc-READY_FOR_TRANSPORT.png) · [lọc Có ngoại lệ](ur/anh/N14-E-01-loc-EXCEPTION.png) · [log](ur/log/n14e-003219.log) |
-| UR 10 | Đổi giá sản phẩm nhưng lịch sử không ghi giá | Giao diện và đọc CSDL | [ảnh](ur/anh/N14-D-1-doi-gia.png) · [log](ur/log/n14d-003655.log) |
-| UR 11 | Ngừng kho rồi chuyển nhân viên: hàng hoàn không ai nhận được | Giao diện, 6/6 lần | [chưa gán](ur/anh/N14-KHOHOAN-1-bang-ghi-chua-gan.png) · [không thấy hàng hoàn](ur/anh/N14-KHOHOAN-2-nhan-vien-khong-thay-hang-hoan.png) · [đối soát kẹt](ur/anh/N14-KHOHOAN-4-doi-soat-ket.png) |
-| UR 12 | Ngừng sản phẩm đang trên đường giao mà không cảnh báo | Giao diện, 3/3 lần | [ngừng ngay](ur/anh/N14-W-1-san-pham.png) · [không giao bù được](ur/anh/N14-W-man-hinh.png) |
-| UR 13 | Ngừng kho, sản phẩm rồi không kích hoạt lại được | Giao diện, 3/3 lần | [sản phẩm](ur/anh/N14-K-man-hinh.png) · [kho](ur/anh/N14-KHOHOAN-6-sua-kho-khong-co-bat-lai.png) |
-| DR 06 | Hủy chuyến trùng lúc xuất bến, cả hai đều thành công | Script gửi đồng thời | [log](dr/log/n9b-002832.log) · [kịch bản](kich-ban/n9b.py) |
-| DR 07 | Khách hủy vé trùng lúc tài xế thu tiền | Script gửi đồng thời | [log](dr/log/n9a-002832.log) · [kịch bản](kich-ban/n9a.py) |
-| DR 08 | Sửa sơ đồ xe còn 4 ghế, vẫn bán được 8 vé | Giao diện, 3/3 lần | [đối chứng](dr/anh/N9-SODO-2-doi-chung-doi-xe-bi-chan.png) · [5/4 ghế](dr/anh/N9-SODO-4-bang-5-tren-4.png) · [8/4 ghế](dr/anh/N9-SODO-8-bang-8-tren-4.png) |
-| DR 09 | Đổi tuyến báo "Đã lưu" nhưng vẫn bán tuyến cũ | Giao diện, 3/3 lần | [trước F5](dr/anh/N9-DOITUYEN-4-sau-cong-bo.png) · [sau F5](dr/anh/N9-DOITUYEN-5-sau-F5.png) |
-| DR 10 | Tài xế từ chối, xe cũng biến mất khỏi màn Admin | Giao diện, 3/3 lần | [chưa gán xe](dr/anh/N9-TUCHOI-4-sau-tu-choi.png) · [form báo rảnh](dr/anh/N9-TUCHOI-7-form-bao-trong.png) · [bị từ chối](dr/anh/N9-TUCHOI-8-bi-tu-choi.png) |
-| DR 11 | Đổi giờ và xe cùng lúc, bị so với xe cũ | Giao diện, 4/4 lần | [form báo rảnh](dr/anh/N9-GIOXE-4-form-bao-xe-moi-ranh.png) · [bị từ chối](dr/anh/N9-GIOXE-5-bi-tu-choi.png) |
-| DR 12 | Tài xế bị khóa vẫn chạy xe, thu tiền | Giao diện, 3/3 lần | [đã khóa](dr/anh/N9-R-r2-da-khoa.png) · [vẫn thu tiền](dr/anh/N9-R-r3-thu-tien.png) |
+| Dòng trong RR | Lỗi | Cách kiểm chứng | Minh chứng | Phản hồi của nhóm |
+|---|---|---|---|---|
+| UR 07 | Đơn quá hạn không lập được vận đơn giao bù | Giao diện | [ngày mai](ur/anh/N14-A-02-ca2-2-han-ngay-mai.png) · [hôm qua](ur/anh/N14-A-02-ca2-3-han-hom-qua.png) · [log](ur/log/n14a-003219.log) | Đồng ý. Hướng xử lý: không chặn cứng hạn bàn giao phải trước hạn giao đối với lô giao bổ sung hoặc đơn đã quá hạn giao. |
+| UR 08 | Nhận hoàn trùng lúc chỉnh tồn gây deadlock | Script gửi đồng thời | [ảnh](ur/anh/N14-C-hai-man-1-dieu-phoi.png) · [log 1](ur/log/n14c-003655.log) · [log 2](ur/log/n14c-003804.log) | Đồng ý, có thể gây deadlock và trả lỗi 500. Hướng xử lý: thống nhất thứ tự khóa warehouses/products (FOR SHARE) → inventories (FOR UPDATE) trên mọi giao dịch tồn kho. |
+| UR 09 | Lô bù đã sẵn sàng mà đơn vẫn "Có ngoại lệ" | Giao diện | [lọc Chờ vận chuyển](ur/anh/N14-E-01-loc-READY_FOR_TRANSPORT.png) · [lọc Có ngoại lệ](ur/anh/N14-E-01-loc-EXCEPTION.png) · [log](ur/log/n14e-003219.log) | Không đồng ý, đúng thiết kế thang ưu tiên tiến độ (fulfillment-status.ts, DELTA-MOD-02; DOC-02 Mục 3, dòng 815 và 825). Lô bù mới READY, chưa rời kho, khách chưa nhận hàng nên đơn giữ "Có ngoại lệ" để theo dõi sát. Bàn giao lô bù thì chuyển "Đang vận chuyển"; hết ngoại lệ khi DELIVERED hoặc CLOSED_SHORT. |
+| UR 10 | Đổi giá sản phẩm nhưng lịch sử không ghi giá | Giao diện và đọc CSDL | [ảnh](ur/anh/N14-D-1-doi-gia.png) · [log](ur/log/n14d-003655.log) | Đồng ý, lệch BR-05 và NFR-06. Hướng xử lý: bổ sung current_unit_price_vnd và unit_weight_kg vào beforeState/afterState khi tạo hoặc sửa sản phẩm. |
+| UR 11 | Ngừng kho rồi chuyển nhân viên: hàng hoàn không ai nhận được | Giao diện, 6/6 lần | [chưa gán](ur/anh/N14-KHOHOAN-1-bang-ghi-chua-gan.png) · [không thấy hàng hoàn](ur/anh/N14-KHOHOAN-2-nhan-vien-khong-thay-hang-hoan.png) · [đối soát kẹt](ur/anh/N14-KHOHOAN-4-doi-soat-ket.png) | Đồng ý. Hướng xử lý: chặn rút nhân viên kho hoạt động cuối cùng khi kho còn lô đang vận chuyển hoặc hàng ngoài kho chưa đối soát, kết hợp thêm nút Kích hoạt lại kho. |
+| UR 12 | Ngừng sản phẩm đang trên đường giao mà không cảnh báo | Giao diện, 3/3 lần | [ngừng ngay](ur/anh/N14-W-1-san-pham.png) · [không giao bù được](ur/anh/N14-W-man-hinh.png) | Đồng ý. Hướng xử lý: kiểm tra lô đang mở/chờ đối soát để cảnh báo khi ngừng sản phẩm, kèm nút Kích hoạt lại. Nhóm lưu ý: chặn giao bù khi sản phẩm đang inactive là đúng BR-06. |
+| UR 13 | Ngừng kho, sản phẩm rồi không kích hoạt lại được | Giao diện, 3/3 lần | [sản phẩm](ur/anh/N14-K-man-hinh.png) · [kho](ur/anh/N14-KHOHOAN-6-sua-kho-khong-co-bat-lai.png) | Đồng ý. Backend đã hỗ trợ active = true nhưng giao diện thiếu nút. Hướng xử lý: hiển thị nút "Kích hoạt lại" cho sản phẩm và kho đang inactive. |
+| DR 06 | Hủy chuyến trùng lúc xuất bến, cả hai đều thành công | Script gửi đồng thời | [log](dr/log/n9b-002832.log) · [kịch bản](kich-ban/n9b.py) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 07 | Khách hủy vé trùng lúc tài xế thu tiền | Script gửi đồng thời | [log](dr/log/n9a-002832.log) · [kịch bản](kich-ban/n9a.py) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 08 | Sửa sơ đồ xe còn 4 ghế, vẫn bán được 8 vé | Giao diện, 3/3 lần | [đối chứng](dr/anh/N9-SODO-2-doi-chung-doi-xe-bi-chan.png) · [5/4 ghế](dr/anh/N9-SODO-4-bang-5-tren-4.png) · [8/4 ghế](dr/anh/N9-SODO-8-bang-8-tren-4.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 09 | Đổi tuyến báo "Đã lưu" nhưng vẫn bán tuyến cũ | Giao diện, 3/3 lần | [trước F5](dr/anh/N9-DOITUYEN-4-sau-cong-bo.png) · [sau F5](dr/anh/N9-DOITUYEN-5-sau-F5.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 10 | Tài xế từ chối, xe cũng biến mất khỏi màn Admin | Giao diện, 3/3 lần | [chưa gán xe](dr/anh/N9-TUCHOI-4-sau-tu-choi.png) · [form báo rảnh](dr/anh/N9-TUCHOI-7-form-bao-trong.png) · [bị từ chối](dr/anh/N9-TUCHOI-8-bi-tu-choi.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 11 | Đổi giờ và xe cùng lúc, bị so với xe cũ | Giao diện, 4/4 lần | [form báo rảnh](dr/anh/N9-GIOXE-4-form-bao-xe-moi-ranh.png) · [bị từ chối](dr/anh/N9-GIOXE-5-bi-tu-choi.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 12 | Tài xế bị khóa vẫn chạy xe, thu tiền | Giao diện, 3/3 lần | [đã khóa](dr/anh/N9-R-r2-da-khoa.png) · [vẫn thu tiền](dr/anh/N9-R-r3-thu-tien.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
 
 Hai kịch bản `n9a.py`, `n9b.py` dùng chung một thư viện nội bộ không đưa lên đây, nên chỉ để đọc cách thử.
 
@@ -62,7 +62,7 @@ Chạy app từ mã nguồn bằng Docker Compose, PostgreSQL 17. Đơn, tồn k
 - **Tái hiện:** (1) Bàn giao lô 5 bàn phím. (2) `/transport`: Khách nhận = 3, lý do "Khách chỉ nhận 3", Xác nhận. (3) Mở Lịch sử thay đổi của đơn. → Dòng `DELIVERY_RESULT_RECORDED` ghi **"Không ghi lý do"**. Trong DB `audit_logs.reason` là NULL ở 4/4 bản ghi đã tạo; lý do chỉ nằm trong JSON "Dữ liệu trước/sau".
 - **Minh chứng:** [nhập lý do](ur/anh/UR-06-ghi-ket-qua.png) → [lịch sử ghi "Không ghi lý do"](ur/anh/F-UR01-lich-su-khong-ghi-ly-do.png).
 - **Ảnh hưởng:** Khi tranh chấp giao thiếu, điều phối viên đọc lịch sử sẽ tưởng nhân viên không ghi lý do.
-- **Phản hồi của nhóm:** Chưa có.
+- **Phản hồi của nhóm:** Đồng ý. Lý do từng dòng đã lưu trong after_state nhưng sót cột reason. Hướng xử lý: ghi lý do tổng hợp vào audit_logs.reason khi lưu kết quả giao.
 
 #### F-UR02 – Đơn đã đóng giao thiếu vẫn hiện "Đã xác nhận" ở màn Đơn hàng
 - **Vị trí:** `/orders`, cột Trạng thái và đầu trang chi tiết; code [`OrdersPage.tsx` L973](https://github.com/naclnacloh2o-blip/fulfillops/blob/f7e18da00e584b84fbe18edd2d4c4b067abf1ccc/frontend/src/features/orders/OrdersPage.tsx#L973), [L1089](https://github.com/naclnacloh2o-blip/fulfillops/blob/f7e18da00e584b84fbe18edd2d4c4b067abf1ccc/frontend/src/features/orders/OrdersPage.tsx#L1089).
@@ -71,7 +71,7 @@ Chạy app từ mã nguồn bằng Docker Compose, PostgreSQL 17. Đơn, tồn k
 - **Minh chứng:** [`/control`](ur/anh/UR-10-da-dong-control.png) đối chiếu [`/orders`](ur/anh/F-UR02-orders-sau-dong.png).
 - **Ảnh hưởng:** Nhìn danh sách không phân biệt được đơn đã kết thúc với đơn vừa xác nhận, dễ xử lý nhầm.
 - **Lưu ý:** Hệ thống tách trạng thái đơn và kết quả thực hiện, và danh sách có bộ lọc "kết quả". Lỗi nằm ở chỗ giao diện không hiển thị kết quả, không phải dữ liệu lưu sai. Tổng tiền là giá trị đặt hàng nên không tính là lỗi riêng.
-- **Phản hồi của nhóm:** Chưa có.
+- **Phản hồi của nhóm:** Không đồng ý, đúng thiết kế. DOC-06 §3.1, SPEC-005 (BR-039) và DOC-07 (DELTA-MOD-02) tách 2 trục: Order.status (tiếp nhận đơn) và fulfillment_status (kết quả thực hiện). "Đã đóng giao thiếu" có ở bộ lọc và mục Tiến độ xử lý. Nhóm ghi nhận góp ý thêm cột "Kết quả thực hiện" vào danh sách ở bản sau.
 
 #### F-UR03 – Thông báo lỗi lộ tên trường kỹ thuật khi thiếu lý do hàng hỏng
 - **Vị trí:** Nhận hàng trả; code [`reconciliation.validation.ts` L41–50](https://github.com/naclnacloh2o-blip/fulfillops/blob/f7e18da00e584b84fbe18edd2d4c4b067abf1ccc/backend/src/modules/reconciliation/reconciliation.validation.ts#L41-L50), gọi tại L98–101.
@@ -79,7 +79,7 @@ Chạy app từ mã nguồn bằng Docker Compose, PostgreSQL 17. Đơn, tồn k
 - **Tái hiện:** Đăng nhập nhân viên kho → Nhận hàng trả → Hàng tốt 1, Hàng hỏng 1, bỏ trống Lý do hỏng → Xác nhận. Kết quả: `lines[0].damage_reason không hợp lệ.` Mong đợi: thông báo kiểu "Nhập lý do hỏng cho sp-keyboard-k2". Tồn kho không đổi, nên phần chặn dữ liệu là đúng. Nhập CSV sai cũng hiện mã thô [`PRODUCT_NOT_FOUND`, `INVALID_QUANTITY`](ur/anh/UR-TC03-csv-loi.png).
 - **Minh chứng:** [ảnh](ur/anh/F-UR03-thieu-ly-do-hong.png).
 - **Ảnh hưởng:** Nhân viên kho không hiểu lỗi, việc nhận hoàn bị dừng; với nhiều mặt hàng càng khó biết dòng nào sai.
-- **Phản hồi của nhóm:** Chưa có.
+- **Phản hồi của nhóm:** Đồng ý. Hướng xử lý: đổi thông báo thành "Vui lòng nhập lý do hàng hư hỏng" và bắt buộc ô Lý do hỏng khi số lượng hỏng > 0.
 
 #### F-UR04 – Người thực hiện hiện bằng UUID, không biết là ai
 - **Vị trí:** Lịch sử biến động tồn kho, Lịch sử thay đổi đơn; code [`CatalogInventoryPage.tsx` L1283](https://github.com/naclnacloh2o-blip/fulfillops/blob/f7e18da00e584b84fbe18edd2d4c4b067abf1ccc/frontend/src/features/catalog/CatalogInventoryPage.tsx#L1283).
@@ -87,7 +87,7 @@ Chạy app từ mã nguồn bằng Docker Compose, PostgreSQL 17. Đơn, tồn k
 - **Tái hiện:** `/inventory` → kho-hn-01 → sp-keyboard-k2 → Xem lịch sử biến động → "Người thực hiện: bffed094-7684-…" (là `warehouse01`).
 - **Minh chứng:** [lịch sử tồn](ur/anh/F-UR04-lich-su-ton-uuid.png) · [lịch sử đơn](ur/anh/F-UR01-lich-su-khong-ghi-ly-do.png).
 - **Ảnh hưởng:** Có dữ liệu truy vết nhưng người vận hành không dùng được nếu không tra DB.
-- **Phản hồi của nhóm:** Chưa có.
+- **Phản hồi của nhóm:** Đồng ý. Hướng xử lý: join bảng users ở API listMovements để hiển thị họ tên / tài khoản thay cho UUID.
 
 #### F-UR05 – Cảnh báo hiện JSON thô và thiếu lý do giao một phần
 - **Vị trí:** `/notifications`; code [`NotificationsPage.tsx` L154](https://github.com/naclnacloh2o-blip/fulfillops/blob/f7e18da00e584b84fbe18edd2d4c4b067abf1ccc/frontend/src/features/control/NotificationsPage.tsx#L154), [`alerts.service.ts` L175–176](https://github.com/naclnacloh2o-blip/fulfillops/blob/f7e18da00e584b84fbe18edd2d4c4b067abf1ccc/backend/src/modules/control/alerts.service.ts#L175-L176).
@@ -96,11 +96,11 @@ Chạy app từ mã nguồn bằng Docker Compose, PostgreSQL 17. Đơn, tồn k
 - **Minh chứng:** [ảnh](ur/anh/F-UR05-thong-bao-json.png).
 - **Ảnh hưởng:** Nhận cảnh báo nhưng không biết thuộc đơn nào và vì sao.
 - **Lưu ý:** Màn này được chốt là chỉ đọc, nên việc thiếu nút xử lý **không** tính là lỗi.
-- **Phản hồi của nhóm:** Chưa có.
+- **Phản hồi của nhóm:** Đồng ý, là hạn chế UX của tính năng mở rộng V2 ngoài 25 UC lõi. Hướng xử lý: bổ sung mã đơn, mã kho và diễn giải tiếng Việt thay cho JSON thô.
 
 #### F-UR06 – Tài liệu test tự mâu thuẫn về trạng thái
 - **Vị trí và căn cứ:** Tài liệu `04-test-cases.md`, commit `f7e18da`, 22/12/2026 09:03: [L7](https://github.com/naclnacloh2o-blip/fulfillops/blob/f7e18da00e584b84fbe18edd2d4c4b067abf1ccc/docs/sprint-3/04-test-cases.md#L7) ghi 59/59 PASS, nhưng 41/60 dòng vẫn mang trạng thái "Đặc tả mục tiêu Sprint 3", ví dụ [TC-051…055, L114–118](https://github.com/naclnacloh2o-blip/fulfillops/blob/f7e18da00e584b84fbe18edd2d4c4b067abf1ccc/docs/sprint-3/04-test-cases.md#L114-L118) ghi "Cần tích hợp lên `main`".
-- **Tái hiện:** Mở hai vị trí trên cùng một file. **Ảnh hưởng:** Người nghiệm thu không biết ca nào thật sự đã chạy. **Phản hồi của nhóm:** Chưa có.
+- **Tái hiện:** Mở hai vị trí trên cùng một file. **Ảnh hưởng:** Người nghiệm thu không biết ca nào thật sự đã chạy. **Phản hồi của nhóm:** Không đồng ý. Mục 1.3–1.4 của chính tài liệu đã quy ước cột trạng thái ở Mục 2 là tại thời điểm lập đặc tả; kết quả thực tế 59/59 PASS nằm ở Mục 4 và ket-qua-kiem-thu-tich-hop.md. Nhóm ghi nhận tên cột và 7 dòng chèn link PR dễ gây hiểu nhầm, sẽ chuẩn hóa tên cột.
 
 ### Lỗi cũ của Nhóm 14 đã xác minh lại
 
@@ -140,7 +140,7 @@ Log: [UR-test-cases.txt](ur/log/UR-test-cases.txt), [UR-e2e.txt](ur/log/UR-e2e.t
 - **Ảnh hưởng:** Một tài xế bị xếp chạy hai xe cùng lúc, cả hai chuyến đều đã bán vé.
 - **Sửa:** Khóa dòng tài xế (`SELECT … FOR UPDATE`) trước khi kiểm tra trùng, thứ tự cố định chuyến → xe → tài xế. [Trước](https://github.com/ViVuViet/ViVuViet-backend/blob/b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad/src/main/java/com/example/vivuviet/service/trip/impl/TripServiceImpl.java#L526-L547) → [Diff sửa](https://github.com/Ktin06/ViVuViet-backend/compare/888b396...23fdf38).
 - **Kiểm thử:** [`PostgresDriverPublishRaceTests`](https://github.com/Ktin06/ViVuViet-backend/blob/23fdf3811dea2adde03f39890954aa7f85f8ec7d/src/test/java/com/example/vivuviet/integration/PostgresDriverPublishRaceTests.java#L52): [Before **Fail**](dr/log/DR11-race-before.txt) (mong 1, được 2) → [After **Pass**](dr/log/DR11-race-after.txt). Sau sửa qua HTTP: [0/20 lượt trùng](dr/log/DR11-app-goc-vs-sua.txt).
-- **Phản hồi của nhóm:** Chưa có cho phát hiện này.
+- **Phản hồi của nhóm:** Đồng ý. Nhóm 9 đã xác nhận lỗi.
 
 #### F-DR02 (L3, đã sửa) – Ghế giữ chỗ quá hạn vẫn bị tính là đã chiếm
 - **Vị trí:** [`TicketRepository.countActiveByTripIds` L61–68](https://github.com/ViVuViet/ViVuViet-backend/blob/b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad/src/main/java/com/example/vivuviet/repository/booking/TicketRepository.java#L61-L68), [`TripServiceImpl.getCompanyTripDetail` L233](https://github.com/ViVuViet/ViVuViet-backend/blob/b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad/src/main/java/com/example/vivuviet/service/trip/impl/TripServiceImpl.java#L233), commit `b9b793c`.
@@ -150,23 +150,23 @@ Log: [UR-test-cases.txt](ur/log/UR-test-cases.txt), [UR-e2e.txt](ur/log/UR-e2e.t
 - **Ảnh hưởng:** Kết quả tìm chuyến và màn Admin báo thiếu ghế, chuyến còn chỗ có thể bị coi là hết. Trang kết quả tìm chuyến của khách gọi thêm `/seats` nên phần nào che lỗi; không dẫn tới bán trùng ghế.
 - **Sửa:** [Diff](https://github.com/Ktin06/ViVuViet-backend/compare/1c1a923...d65eb3a). Bản sửa đầu (`916c9f7`) còn sót chi tiết chuyến Admin; đo từng API mới phát hiện và sửa tiếp ở `d65eb3a`.
 - **Kiểm thử:** `PostgresExpiredHoldSeatCountTests`: [Before Fail](dr/log/DR11-hold-before.txt) và [Before Fail (chi tiết Admin)](dr/log/DR11-hold-chitiet-before.txt) → [After Pass](dr/log/DR11-hold-chitiet-after.txt). HTTP: [từng API trước và sau sửa](dr/log/DR11-hold-tung-api.txt).
-- **Phản hồi của nhóm:** Chưa có.
+- **Phản hồi của nhóm:** Đồng ý. Nhóm 9 đã xác nhận lỗi.
 
 #### F-DR03 – Tài liệu nói Observer chạy bất đồng bộ, code chạy đồng bộ
 - **Vị trí:** [`TripHistoryEventListener.java` L22](https://github.com/ViVuViet/ViVuViet-backend/blob/b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad/src/main/java/com/example/vivuviet/event/TripHistoryEventListener.java#L22), commit `b9b793c`.
 - **Căn cứ:** [`ARCHITECTURE.md` L48](https://github.com/ViVuViet/ViVuViet-backend/blob/b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad/docs/ARCHITECTURE.md#L48) (21/12/2026 23:47) mô tả ghi lịch sử "bất đồng bộ/tách rời". Code dùng `@EventListener`, cả dự án không có `@Async` hay `@EnableAsync`.
 - **Kiểm chứng:** Tìm `@Async` trong `src/main` → 0 kết quả.
 - **Ảnh hưởng:** Theo code, ghi lịch sử lỗi sẽ làm hủy luôn thao tác mở bán hay phân công. Người bảo trì đọc tài liệu sẽ hiểu ngược. Chạy đồng bộ là hợp lý để không mất lịch sử; nên sửa tài liệu.
-- **Phản hồi của nhóm:** Chưa có.
+- **Phản hồi của nhóm:** Đồng ý. Nhóm 9 đã xác nhận lỗi.
 
 #### F-DR04 – Sprint Backlog trỏ tới mã nguồn không tồn tại
 - **Vị trí và căn cứ:** Tài liệu `sprint-backlog.md`, `c3b7c08`, 21/12/2026 23:48: [L153–157](https://github.com/ViVuViet/ViVuViet-frontend-user/blob/f556f7e0b8a003c30d3afb0a25b1a2d92fbb8ef1/docs/sprint-backlog.md#L153-L157), [L203](https://github.com/ViVuViet/ViVuViet-frontend-user/blob/f556f7e0b8a003c30d3afb0a25b1a2d92fbb8ef1/docs/sprint-backlog.md#L203), [L246–248](https://github.com/ViVuViet/ViVuViet-frontend-user/blob/f556f7e0b8a003c30d3afb0a25b1a2d92fbb8ef1/docs/sprint-backlog.md#L246-L248).
 - **Kiểm chứng:** `git ls-files` ở backend `b9b793c`: không có `DATABASE_DESIGN.md`, `TripManagementController`, `RevenueAnalyticsService`, `DashboardApiTests`.
-- **Ảnh hưởng:** Không truy vết được từ task đã "Hoàn thành" sang mã nguồn. **Phản hồi của nhóm:** Chưa có.
+- **Ảnh hưởng:** Không truy vết được từ task đã "Hoàn thành" sang mã nguồn. **Phản hồi của nhóm:** Đồng ý. Nhóm 9 đã xác nhận lỗi.
 
 #### F-DR05 – Sequence SD-03 thiếu bước mở bán và khóa
 - **Vị trí và căn cứ:** [`sequence-diagram.md` L78–104](https://github.com/ViVuViet/ViVuViet-backend/blob/b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad/docs/diagrams/sequence-diagram.md#L78-L104), sửa 14/12/2026 17:06, trong khi kiểm tra trùng ở `publish` được thêm ngày 20/12 ([`2b847d8`](https://github.com/ViVuViet/ViVuViet-backend/commit/2b847d8bad29b2176dd22c33fdeb3cf6daef9d24)).
-- **Ảnh hưởng:** Sơ đồ không cho thấy điểm cần khóa, đúng nơi xảy ra F-DR01. **Phản hồi của nhóm:** Chưa có.
+- **Ảnh hưởng:** Sơ đồ không cho thấy điểm cần khóa, đúng nơi xảy ra F-DR01. **Phản hồi của nhóm:** Đồng ý. Nhóm 9 đã xác nhận lỗi.
 
 ### Lỗi ở bản cũ và phản hồi của Nhóm 9
 
