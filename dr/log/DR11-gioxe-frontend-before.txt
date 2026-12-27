@@ -1,0 +1,118 @@
+# commit: 73b2d22309fe548fc85f4c2c127e9028ecc380d6
+$ npx vitest run use-chuyen-board-save.test.tsx
+
+ RUN  v3.2.7 <may>/ViVuViet-frontend-admin
+
+stderr | src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-board-save.test.tsx > useChuyenBoard — đổi giờ kèm đổi xe trong một lần lưu (DR 11) > chuyến nháp: gửi giờ mới cùng xe, tài xế mới trong một yêu cầu
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-board-save.test.tsx > useChuyenBoard — đổi giờ kèm đổi xe trong một lần lưu (DR 11) > chuyến nháp, lưu và công bố: chỉ công bố sau khi đã lưu xong
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-board-save.test.tsx > useChuyenBoard — đổi giờ kèm đổi xe trong một lần lưu (DR 11) > đối chứng: chuyến đã mở bán vẫn chỉ gửi yêu cầu phân công
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ ❯ src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-board-save.test.tsx (3 tests | 2 failed) 570ms
+   × useChuyenBoard — đổi giờ kèm đổi xe trong một lần lưu (DR 11) > chuyến nháp: gửi giờ mới cùng xe, tài xế mới trong một yêu cầu 272ms
+     → expected 'error' to be 'success' // Object.is equality
+   × useChuyenBoard — đổi giờ kèm đổi xe trong một lần lưu (DR 11) > chuyến nháp, lưu và công bố: chỉ công bố sau khi đã lưu xong 151ms
+     → expected 'error' to be 'success' // Object.is equality
+   ✓ useChuyenBoard — đổi giờ kèm đổi xe trong một lần lưu (DR 11) > đối chứng: chuyến đã mở bán vẫn chỉ gửi yêu cầu phân công 140ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-board-save.test.tsx > useChuyenBoard — đổi giờ kèm đổi xe trong một lần lưu (DR 11) > chuyến nháp: gửi giờ mới cùng xe, tài xế mới trong một yêu cầu
+AssertionError: expected 'error' to be 'success' // Object.is equality
+
+Expected: "success"
+Received: "error"
+
+ ❯ src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-board-save.test.tsx:143:40
+    141|     const result = await save(false);
+    142| 
+    143|     expect(result.current.toast?.type).toBe("success");
+       |                                        ^
+    144|     expect(calls).toHaveLength(1);
+    145|     expect(calls[0]).toMatchObject({
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-board-save.test.tsx > useChuyenBoard — đổi giờ kèm đổi xe trong một lần lưu (DR 11) > chuyến nháp, lưu và công bố: chỉ công bố sau khi đã lưu xong
+AssertionError: expected 'error' to be 'success' // Object.is equality
+
+Expected: "success"
+Received: "error"
+
+ ❯ src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-board-save.test.tsx:165:40
+    163|     const result = await save(true);
+    164| 
+    165|     expect(result.current.toast?.type).toBe("success");
+       |                                        ^
+    166|     expect(calls.map((call) => call.method)).toEqual(["PATCH", "POST"]…
+    167|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 1 passed (3)
+   Start at  19:15:30
+   Duration  5.97s (transform 365ms, setup 901ms, collect 774ms, tests 570ms, environment 2.42s, prepare 231ms)
+

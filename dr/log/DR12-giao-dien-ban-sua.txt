@@ -1,0 +1,11 @@
+19:03:33 tạo chuyến: Đã tạo chuyến VC-1003 và công bố mở bán vé.
+19:03:37 trước khi khóa, tài xế thấy chuyến: True
+19:03:40 hộp hỏi: Khóa tài khoản tài xế? rv5 Tài xế 519BC sẽ không thể được phân công chuyến mới. Các chuyến đã phân công gần đây không thay đổi. LÝ DO KHÓA (KHÔNG BẮT BUỘC) Hủy Khóa tài khoản
+19:03:42 khóa: 1 tài xế | Đã khóa tài khoản của rv5 Tài xế 519BC.
+19:03:45 tài xế tải lại trang, còn thấy chuyến: False http://localhost:3012/lich-chay []
+19:03:45   màn hình ghi: Bỏ qua điều hướng Vi Vu Việt Tổng quan Hồ sơ R rv5 Tài xế 519BC TÀI XẾ KHU VỰC TÀI XẾ Lịch chạy của bạn Lịch chạy theo tuần Tuần này 21/12 – 27/12 27/12/2026 T2 21 T3 22 T4 23 T5 24 T6 25 T7 26 CN 27 Chủ Nhật, 27/120 chuyến Tài khoản hiện tại không có hồ sơ tà
+19:03:50 đăng nhập lại từ đầu, thấy chuyến: False http://localhost:3012/lich-chay [('POST', 'localhost:8083/auth/login', 200)]
+19:03:50   màn hình ghi: Bỏ qua điều hướng Vi Vu Việt Tổng quan Hồ sơ R rv5 Tài xế 519BC TÀI XẾ KHU VỰC TÀI XẾ Lịch chạy của bạn Lịch chạy theo tuần Tuần này 21/12 – 27/12 27/12/2026 T2 21 T3 22 T4 23 T5 24 T6 25 T7 26 CN 27 Chủ Nhật, 27/120 chuyến Tài khoản hiện tại không có hồ sơ tà
+19:03:51 CSDL: SUSPENDED | 1
+19:03:54 mở khóa: 1 tài xế | Đã mở khóa tài khoản của rv5 Tài xế 519BC.
+19:03:58 ĐỐI CHỨNG, mở khóa rồi đăng nhập, thấy chuyến: True

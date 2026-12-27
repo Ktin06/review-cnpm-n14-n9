@@ -103,3 +103,61 @@ git checkout review/n9-l3-fixes && ./mvnw test                                 #
 | frontend-admin gốc `868c0a2` → sửa `1f1ca3e` | 590/590 → **592/592 Pass**; typecheck, lint đạt | [gốc](log/regression-frontend-admin-goc.txt) · [sửa](log/regression-frontend-admin.txt) |
 
 Test đỏ ở lượt 1 là `BookingExpiryPolicyIntegrationTests.confirmExactlyAtHoldExpiry_isRejected`, có sẵn của nhóm. Test này đặt hạn giữ chỗ chỉ sớm hơn giờ hiện tại 1 nano giây nên có thể nhạy với đồng hồ máy; đây là suy đoán, chưa chứng minh được. Chạy riêng 6 lần trên bản gốc và 6 lần trên bản sửa đều Pass, và bản sửa không đụng code đặt vé.
+
+---
+
+# Cập nhật 27/12/2026 (tối): DR 06, 07, 10, 11, 12 và tài liệu DR 03, 04, 05
+
+Từ đây cả 12 lỗi DR đều đã có bản sửa. DR 03–05 là lỗi tài liệu nên không có test Fail → Pass.
+
+## Lỗi ở máy chủ
+
+| | DR 06 hủy chuyến trùng lúc xuất bến | DR 07 hủy vé trùng lúc thu tiền | DR 12 tài xế bị khóa vẫn làm việc |
+|---|---|---|---|
+| Nhánh | [`fix/cancel-depart-race`](https://github.com/Ktin06/ViVuViet-backend/tree/fix/cancel-depart-race) | [`fix/cancel-collect-race`](https://github.com/Ktin06/ViVuViet-backend/tree/fix/cancel-collect-race) | [`fix/suspended-driver-access`](https://github.com/Ktin06/ViVuViet-backend/tree/fix/suspended-driver-access) |
+| Chỉ có test | [`56ddf42`](https://github.com/Ktin06/ViVuViet-backend/commit/56ddf423082b5d40192d26e09188550b29f87f6d) | [`73b8f52`](https://github.com/Ktin06/ViVuViet-backend/commit/73b8f52ee29bf7dd5859347c62b9d8210d078450) | [`eea81d2`](https://github.com/Ktin06/ViVuViet-backend/commit/eea81d2b1aecaee167f2546257d44787305a3e58) |
+| **Before** | [**Fail** 1/4](log/DR06-before.txt): chuyến đã hủy bị ghi đè thành đang chạy | [**Fail** 2/4](log/DR07-before.txt): đơn đã hủy mà vẫn có tiền thu | [**Fail** 5/8](log/DR12-before.txt): mong 403, được 200 |
+| Đã sửa | [`5a875e8`](https://github.com/Ktin06/ViVuViet-backend/commit/5a875e8a300bf6cca19f48d18c08bbb309349f38) | [`6bd9783`](https://github.com/Ktin06/ViVuViet-backend/commit/6bd9783fb0195df8009fd651d81c914793730fb5) | [`11f7ef6`](https://github.com/Ktin06/ViVuViet-backend/commit/11f7ef6a0c615fc16a47551c0d899e2824f891d9) |
+| **After** | [**Pass** 4/4](log/DR06-after.txt) | [**Pass** 4/4](log/DR07-after.txt) | [**Pass** 8/8](log/DR12-after.txt) |
+| Trên giao diện bản sửa | Không bấm tay; chỉ kiểm bằng test đồng thời | Không bấm tay; chỉ kiểm bằng test đồng thời | [Đăng nhập lại cũng không dùng được](anh/SUA-DR12-dang-nhap-lai.png) · [log](log/DR12-giao-dien-ban-sua.txt) |
+| Ca đối chứng | Xuất bến trước thì hủy bị từ chối. Không tranh chấp thì xuất bến rồi hoàn thành bình thường. Tài xế không được phân công nhận 404, không khóa được chuyến | Hủy trước thì thu tiền bị từ chối. Nhà xe vẫn được hủy đơn đã thu. 20 lượt gửi đồng thời: không deadlock, không lượt nào cả hai cùng thành công | Tài xế không bị khóa làm việc bình thường. Mở khóa thì dùng lại được. Phiên của người khác không bị ảnh hưởng |
+
+**DR 06.** Bên hủy khóa dòng chuyến, bên xuất bến thì không, nên xuất bến ghi đè lên chuyến vừa hủy. Bản sửa khóa chuyến trước khi đọc phân công và xét trạng thái; đọc trước rồi mới khóa thì Hibernate vẫn dùng bản cũ.
+
+**DR 07.** Bên hủy khóa đơn, bên thu tiền khóa vé, nên không ai chờ ai. Bản sửa cho bên hủy khóa các vé của đơn, theo thứ tự id, trước khi đọc khoản thu.
+
+**DR 12.** Có hai chỗ hở: khóa tài xế không thu hồi phiên đăng nhập, và truy vấn `findActiveByUserId` không xét trạng thái hồ sơ. Sửa một chỗ thì chưa đủ, vì tài xế đăng nhập lại là dùng tiếp được. Đánh đổi: tài xế vẫn đăng nhập được nhưng mọi chức năng tài xế trả 403, và nếu bị khóa khi đang chạy thì không tự kết thúc chuyến được, nhà xe phải mở khóa.
+
+## Lỗi ở giao diện Admin
+
+| | DR 10 tài xế từ chối, xe cũng biến mất | DR 11 đổi giờ và xe cùng lúc |
+|---|---|---|
+| Nhánh | frontend-admin [`fix/rejected-driver-vehicle`](https://github.com/Ktin06/ViVuViet-frontend-admin/tree/fix/rejected-driver-vehicle) | backend [`fix/draft-trip-time-and-assignment`](https://github.com/Ktin06/ViVuViet-backend/tree/fix/draft-trip-time-and-assignment), frontend-admin [cùng tên](https://github.com/Ktin06/ViVuViet-frontend-admin/tree/fix/draft-trip-time-and-assignment) |
+| Chỉ có test | bảng [`6525881`](https://github.com/Ktin06/ViVuViet-frontend-admin/commit/6525881dd38aabe96329d2fe29bda5d2da6cce7d), chi tiết [`80b75e3`](https://github.com/Ktin06/ViVuViet-frontend-admin/commit/80b75e3d57f3d3f2b7be34de9cbd8426bbf9268b) | backend [`6fd2504`](https://github.com/Ktin06/ViVuViet-backend/commit/6fd2504a678421a7d3c77ab54f8f4502c977dbae), frontend [`73b2d22`](https://github.com/Ktin06/ViVuViet-frontend-admin/commit/73b2d22309fe548fc85f4c2c127e9028ecc380d6) |
+| **Before** | [**Fail** 2/34](log/DR10-bang-before.txt): bảng mất xe, form coi xe là rảnh · [Fail 1/3](log/DR10-chitiet-before.txt): ngăn chi tiết mất xe | [**Fail** 4/7](log/DR11-gioxe-backend-before.txt): đổi giờ kèm xe rảnh bị 409 · [Fail 2/3](log/DR11-gioxe-frontend-before.txt): lưu báo lỗi |
+| Đã sửa | [`7f8b8e3`](https://github.com/Ktin06/ViVuViet-frontend-admin/commit/7f8b8e3dc51fabb33e1ae6499617406186763c18), [`df07800`](https://github.com/Ktin06/ViVuViet-frontend-admin/commit/df07800f45c6955d411cf54dfb0a2da439a9e2ae) | backend [`17d7b11`](https://github.com/Ktin06/ViVuViet-backend/commit/17d7b1140d6b055c5a1cfb85a57d246ce3fc2e38), frontend [`c3fe943`](https://github.com/Ktin06/ViVuViet-frontend-admin/commit/c3fe943509f48c6e8e76f24e976cd9dc161671c0) |
+| **After** | [**Pass** 37/37](log/DR10-after.txt) | [**Pass** 7/7](log/DR11-gioxe-backend-after.txt) · [Pass 3/3](log/DR11-gioxe-frontend-after.txt) |
+| Trên giao diện bản sửa | [Bảng vẫn hiện xe](anh/SUA-DR10-bang-van-hien-xe.png) · [chi tiết](anh/SUA-DR10-chi-tiet.png) · [form ghi trùng lịch](anh/SUA-DR10-form-ghi-trung-lich.png) · [log](log/DR10-giao-dien-ban-sua.txt) | [Lưu được trong một lần](anh/SUA-DR11-luu-duoc.png) · [log](log/DR11-gioxe-giao-dien-ban-sua.txt) |
+| Ca đối chứng | Tài xế chưa từ chối thì vẫn hiện đủ xe và tài xế | Chỉ đổi giờ mà trùng lịch xe hiện tại thì vẫn 409. Xe mới bận thì 409 và không lưu gì. Xe của nhà xe khác thì 404 |
+
+**DR 10.** Máy chủ coi phân công xe và phân công tài xế là hai việc riêng, giao diện gộp làm một. Bản sửa tách hai phần. Lần sửa đầu còn sót ngăn chi tiết; bấm lại trên giao diện mới thấy và sửa tiếp.
+
+**DR 11.** Giao diện gửi hai yêu cầu: sửa giờ trước, gán xe sau; ở yêu cầu đầu, giờ mới bị so với xe cũ. Bản sửa cho máy chủ nhận giờ, xe, tài xế trong một yêu cầu, kiểm và lưu cùng transaction. Trong 4 ca Fail ở backend có 2 ca báo trùng nhầm; 2 ca còn lại Fail vì bản gốc bỏ qua trường xe mới gửi lên nên không từ chối được. Chuyến đã mở bán vẫn dùng API phân công cũ. Lưu ý: phải cập nhật máy chủ trước giao diện, vì máy chủ cũ bỏ qua xe và tài xế gửi kèm.
+
+## Lỗi tài liệu
+
+| Lỗi | Bản sửa | Nội dung |
+|---|---|---|
+| DR 03 | [`dad83fd`](https://github.com/Ktin06/ViVuViet-backend/commit/dad83fded557c21c948aabfbe29cf78b38f75cf7) | `ARCHITECTURE.md` ghi đúng: Observer chạy đồng bộ, cùng transaction. Không thêm `@Async`, vì như vậy có thể mất dòng lịch sử |
+| DR 04 | [bản sửa dạng diff](log/DR04-sua-tai-lieu.diff), [`03c2de2`](https://github.com/Ktin06/ViVuViet-backend/commit/03c2de2fbbb0ed957efcbdae55f5458dd159e33f) | Thay tên file và API không tồn tại trong `sprint-backlog.md` bằng đường dẫn thật. Kho `frontend-user` chưa có fork nên phần này để ở dạng diff |
+| DR 05 | [`9e76796`](https://github.com/Ktin06/ViVuViet-backend/commit/9e767965bc1082ef71d95af6f1c39090762c907e) | SD-03 thêm bước khóa và luồng mở bán |
+
+## Hồi quy sau khi gộp
+
+| Bản | Kết quả | Log |
+|---|---|---|
+| Backend `f6b72a3` | 392/393, 1 Error | [log](log/regression-f6b72a3-1loi-trung-sdt.txt) |
+| **Backend `32496ec`**, 2 lượt | **393/393 Pass** (347 cũ + 46 mới) | [lượt 1](log/regression-32496ec-lan1.txt) · [lượt 2](log/regression-32496ec-lan2.txt) |
+| **frontend-admin `73a0e2b`** | **601/601 Pass** (590 cũ + 11 mới); typecheck, lint, build đạt | [log](log/regression-frontend-admin-73a0e2b.txt) |
+
+Error ở `f6b72a3` lại do `phone7()` sinh trùng số điện thoại, như đã ghi ở trên. Các test của bản sửa chuyển sang số đếm nên không trùng nữa; hàm có sẵn của nhóm giữ nguyên. Không sửa test cũ nào.

@@ -1,0 +1,41 @@
+## Đổi giờ và đổi xe
+19:03:39 xe cũ X = RV6837EE, xe mới Y = RV72ACBF, tài xế 1 = 837EE, tài xế 2 = 2ACBF, ngày 30/12
+19:03:58 chuyến 1 (công bố), 14:00, xe X, tài xế 1: Đã tạo chuyến VC-1007 và công bố mở bán vé.
+19:04:04 chuyến 2 (nháp), 08:00, xe X, tài xế 2: Đã tạo chuyến nháp VC-1008. Bấm "Công bố" để mở bán vé.
+19:04:04 mã: VC-1007 VC-1008
+19:04:06 dòng chuyến 2 trước khi sửa: VC-1008 Đà Nẵng → Huế 08:00 · 30/12 Ngày 30/12 RTX2 rv5 Tài xế 2ACBF Chưa nhận lệnh RV6837EE Limousine thử · 8 chỗ 0/8 ghế 100.000đ mỗi ghế Sắp tới Chi tiết Công bố
+19:04:09 đổi giờ sang 14:00, form ghi: ['Hệ thống kiểm tra trùng lịch xe/tài xế và sức chứa khi lưu.', 'RV6837EE · 8 chỗ · Limousine thử · trùng lịch', 'Trùng lịch ngày đã chọn: tài nguyên đang có chuyến trong khung giờ này — chọn tài nguyên khác hoặc đổi giờ khởi hành.']
+19:04:10 ô Xe, xe X: RV6837EE · 8 chỗ · Limousine thử · trùng lịch | bị khóa: False
+19:04:10 ô Xe, xe Y: RV72ACBF · 8 chỗ · Limousine thử
+19:04:11 chọn xe Y xong, form ghi: ['Hệ thống kiểm tra trùng lịch xe/tài xế và sức chứa khi lưu.', 'Xe và tài xế đều rảnh trong khung giờ đã chọn ngày đã chọn.']
+19:04:12 bấm Lưu chuyến: Đang hiển thị 1–1 trong 1 chuyến | Đã lưu thay đổi chuyến VC-1008. [('PATCH', 'localhost:8083/bus-companies/15682723-6d0e-4d55-b8ac-095fd9e49496/trips/9b6aa2ed-4c5f-41ed-98ab-3673cb817dc2', 200)]
+19:04:12 form còn mở: False
+19:04:12 dữ liệu đã lưu: 14:00 | RV72ACBF | DRAFT
+19:04:16 ĐỐI CHỨNG bước 1, chỉ đổi xe, giữ 08:00: Đang hiển thị 1–1 trong 1 chuyến | Đã lưu thay đổi chuyến VC-1008.
+19:04:19 ĐỐI CHỨNG bước 2, chỉ đổi giờ sang 14:00: Đang hiển thị 1–1 trong 1 chuyến | Đã lưu thay đổi chuyến VC-1008.
+19:04:21 dòng sau hai bước: VC-1008 Đà Nẵng → Huế 14:00 · 30/12 Ngày 30/12 RTX2 rv5 Tài xế 2ACBF Chưa nhận lệnh RV72ACBF Limousine thử · 8 chỗ 0/8 ghế 100.000đ mỗi ghế Sắp tới Chi tiết Công bố
+19:04:21 dữ liệu đã lưu: 14:00 | RV72ACBF | DRAFT
+
+## Đổi giờ và đổi tài xế
+19:03:46 chuyến 1 công bố 14:00, xe khác, tài xế 1: Đã tạo chuyến VC-1005 và công bố mở bán vé.
+19:03:52 chuyến 2 nháp 08:00, xe X, tài xế 1: Đã tạo chuyến nháp VC-1006. Bấm "Công bố" để mở bán vé.
+19:03:56 form ghi: ['Xe và tài xế đều rảnh trong khung giờ đã chọn ngày đã chọn.']
+19:03:57 bấm Lưu chuyến: Đang hiển thị 1–1 trong 1 chuyến | Đã lưu thay đổi chuyến VC-1006.
+
+## Đổi giờ và đổi xe, xe mới bận ở giờ cũ
+19:07:38 xe cũ X = RV676072, xe mới Y = RV7535CE, tài xế 1 = 76072, tài xế 2 = 535CE, ngày 29/12
+19:07:44 chuyến 1 (công bố), 14:00, xe X, tài xế 1: Đã tạo chuyến VC-1010 và công bố mở bán vé.
+19:07:54 chuyến phụ (công bố), 08:00, xe Y, tài xế 3: Đã tạo chuyến VC-1011 và công bố mở bán vé.
+19:08:00 chuyến 2 (nháp), 08:00, xe X, tài xế 2: Đã tạo chuyến nháp VC-1012. Bấm "Công bố" để mở bán vé.
+19:08:00 mã: VC-1010 VC-1012
+19:08:02 dòng chuyến 2 trước khi sửa: VC-1012 Đà Nẵng → Huế 08:00 · 29/12 Ngày 29/12 RTX5 rv5 Tài xế 535CE Chưa nhận lệnh RV676072 Limousine thử · 8 chỗ 0/8 ghế 100.000đ mỗi ghế Sắp tới Chi tiết Công bố
+19:08:05 đổi giờ sang 14:00, form ghi: ['Hệ thống kiểm tra trùng lịch xe/tài xế và sức chứa khi lưu.', 'RV676072 · 8 chỗ · Limousine thử · trùng lịch', 'Trùng lịch ngày đã chọn: tài nguyên đang có chuyến trong khung giờ này — chọn tài nguyên khác hoặc đổi giờ khởi hành.']
+19:08:06 ô Xe, xe X: RV676072 · 8 chỗ · Limousine thử · trùng lịch | bị khóa: False
+19:08:06 ô Xe, xe Y: RV7535CE · 8 chỗ · Limousine thử
+19:08:07 chọn xe Y xong, form ghi: ['Hệ thống kiểm tra trùng lịch xe/tài xế và sức chứa khi lưu.', 'Xe và tài xế đều rảnh trong khung giờ đã chọn ngày đã chọn.']
+19:08:09 bấm Lưu chuyến: Đang hiển thị 1–1 trong 1 chuyến | Đã lưu thay đổi chuyến VC-1012. [('PATCH', 'localhost:8083/bus-companies/15682723-6d0e-4d55-b8ac-095fd9e49496/trips/741b1ef0-8cb7-4b1a-8b48-36b51cfd27a5', 200)]
+19:08:09 form còn mở: False
+19:08:09 dữ liệu đã lưu: 14:00 | RV7535CE | DRAFT
+19:08:11 NGÕ CỤT, thử chỉ đổi xe ở 08:00, ô Xe Y: RV7535CE · 8 chỗ · Limousine thử | bị khóa: False
+19:08:13 NGÕ CỤT, thử chỉ đổi giờ, ô Xe X: RV676072 · 8 chỗ · Limousine thử · trùng lịch | bị khóa: True
+(Kịch bản viết cho bản gốc dừng ở đây vì chờ một hộp thoại không còn mở sau khi đã lưu xong; phần vết lỗi của công cụ đã bỏ.)

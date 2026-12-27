@@ -1,0 +1,93 @@
+# commit: 6525881dd38aabe96329d2fe29bda5d2da6cce7d
+$ npx vitest run map-trip.test.ts chuyen-form.test.ts
+
+ RUN  v3.2.7 <may>/ViVuViet-frontend-admin
+
+ ✓ src/app/(admin)/chuyen/_utils/__tests__/chuyen-form.test.ts (15 tests) 23ms
+ ❯ src/app/(admin)/chuyen/_utils/__tests__/map-trip.test.ts (19 tests | 2 failed) 36ms
+   ✓ mapTrip > map chuyến, dùng nhãn tuyến suy ra từ khu vực 4ms
+   ✓ mapTrip > chuyến đã hủy có lý do/thời điểm hủy 1ms
+   ✓ mapTrip > map trạng thái backend sang nhãn vận hành 1ms
+   ✓ mapTrip > thời lượng không hợp lệ/âm → 0 0ms
+   ✓ mapTrip > map sự cố đang mở của chuyến 0ms
+   ✓ phân công xe/tài xế > bỏ qua phân công thiếu tài xế hoặc đã bị từ chối/thay 1ms
+   ✓ phân công xe/tài xế > ghép xe + tài xế và trạng thái lệnh 1ms
+   ✓ phân công xe/tài xế > thiếu dữ liệu xe vẫn gán tài xế, biển số null 1ms
+   ✓ phân công xe/tài xế > map trạng thái phân công sang lệnh 1ms
+   ✓ buildDepartureAt / buildExpectedArrivalAt > ghép ngày + giờ thành ISO có offset địa phương 3ms
+   ✓ buildDepartureAt / buildExpectedArrivalAt > cộng thời lượng tuyến, không âm 1ms
+   ✓ mapDetailPassengers > map vé, fallback SĐT/địa chỉ và cờ đón/thu/hủy 0ms
+   ✓ mapDetailPassengers > vé hủy/hết hạn đánh dấu đã hủy 0ms
+   ✓ lenhSauPhanCong — trạng thái lệnh sau khi lưu phân công (BUG-ADM-14) > đổi tài xế → phân công mới ở 'chưa nhận' dù trạng thái cũ là đã nhận/có mặt 0ms
+   ✓ lenhSauPhanCong — trạng thái lệnh sau khi lưu phân công (BUG-ADM-14) > giữ nguyên tài xế → giữ trạng thái hiện có 0ms
+   ✓ lenhSauPhanCong — trạng thái lệnh sau khi lưu phân công (BUG-ADM-14) > thiếu xe hoặc tài xế → không có lệnh 0ms
+   × applyTripAssignment — tài xế từ chối nhưng xe vẫn gán (DR 10) > vẫn hiện xe, còn tài xế và lệnh để trống 13ms
+     → expected { id: 'trip-1', ma: 'VC-1001', …(24) } to match object { xeId: 'vehicle-1', …(6) }
+(19 matching properties omitted from actual)
+   × applyTripAssignment — tài xế từ chối nhưng xe vẫn gán (DR 10) > form tạo chuyến khác tính xe đó là đang bận 3ms
+     → expected [] to deeply equal [ [ 480, 840 ] ]
+   ✓ applyTripAssignment — tài xế từ chối nhưng xe vẫn gán (DR 10) > đối chứng: chưa gán cả xe lẫn tài xế thì giữ nguyên chuyến 0ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/(admin)/chuyen/_utils/__tests__/map-trip.test.ts > applyTripAssignment — tài xế từ chối nhưng xe vẫn gán (DR 10) > vẫn hiện xe, còn tài xế và lệnh để trống
+AssertionError: expected { id: 'trip-1', ma: 'VC-1001', …(24) } to match object { xeId: 'vehicle-1', …(6) }
+(19 matching properties omitted from actual)
+
+- Expected
++ Received
+
+  {
+    "lenh": null,
+-   "sucChua": 16,
++   "sucChua": 0,
+    "taixe": null,
+    "taixeId": null,
+-   "xeBienSo": "29B-12345",
+-   "xeId": "vehicle-1",
+-   "xeLoai": "Ford Transit · 16 chỗ",
++   "xeBienSo": null,
++   "xeId": null,
++   "xeLoai": null,
+  }
+
+ ❯ src/app/(admin)/chuyen/_utils/__tests__/map-trip.test.ts:281:20
+    279|       undefined,
+    280|     );
+    281|     expect(result).toMatchObject({
+       |                    ^
+    282|       xeId: "vehicle-1",
+    283|       xeBienSo: "29B-12345",
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/app/(admin)/chuyen/_utils/__tests__/map-trip.test.ts > applyTripAssignment — tài xế từ chối nhưng xe vẫn gán (DR 10) > form tạo chuyến khác tính xe đó là đang bận
+AssertionError: expected [] to deeply equal [ [ 480, 840 ] ]
+
+- Expected
++ Received
+
+- [
+-   [
+-     480,
+-     840,
+-   ],
+- ]
++ []
+
+ ❯ src/app/(admin)/chuyen/_utils/__tests__/map-trip.test.ts:300:40
+    298|     );
+    299|     const busy = buildBusyMap([daTuChoi], "2026-01-15", null, "xe");
+    300|     expect(busyCua(busy, "vehicle-1")).toEqual([[480, 840]]);
+       |                                        ^
+    301|   });
+    302| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  2 failed | 32 passed (34)
+   Start at  19:15:08
+   Duration  4.41s (transform 252ms, setup 2.61s, collect 147ms, tests 59ms, environment 4.28s, prepare 622ms)
+

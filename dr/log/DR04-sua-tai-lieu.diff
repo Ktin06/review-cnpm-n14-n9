@@ -1,0 +1,93 @@
+diff --git a/docs/sprint-backlog.md b/docs/sprint-backlog.md
+index 2e430d6..eb8049f 100644
+--- a/docs/sprint-backlog.md
++++ b/docs/sprint-backlog.md
+@@ -144,19 +144,19 @@ Hai dòng WBS chia lại (tổng SP từng WBS không đổi; không đổi ngư
+ 
+ ### 3.2. Vị trí mã nguồn tương ứng
+ 
+-> Các đường dẫn dưới đây là vị trí tương ứng trong mã nguồn dùng để tra cứu; trạng thái công việc vẫn lấy theo Agile Project Plan.
++> Các đường dẫn dưới đây là vị trí tương ứng trong mã nguồn dùng để tra cứu. File Java nằm trong `ViVuViet-backend`, tính từ `src/main/java/com/example/vivuviet/` (test: `src/test/java/com/example/vivuviet/`); trạng thái công việc vẫn lấy theo Agile Project Plan.
+ 
+ | WBS | Vị trí mã nguồn |
+ |---|---|
+ | 1.1.1 | Cấu trúc bốn kho tách biệt `ViVuViet-frontend-user/`, `ViVuViet-frontend-admin/`, `ViVuViet-frontend-driver/`, `ViVuViet-backend/`; `next.config.ts`, `.env.example`, `compose.yaml`, `Dockerfile` (backend) |
+ | 1.1.2 | `docs/product-vision.md`, `docs/product-backlog.md` |
+-| 1.2.1 | `ViVuViet-backend/DATABASE_DESIGN.md`; các entity trong `Entity/Auth/*`, `Entity/Trip/*`, `Entity/Common/*` |
+-| 1.3.1 | `Controller/Auth/AuthController.java` (`/auth/register`, `/auth/login`, `/auth/refresh`, `/auth/logout`), `Controller/Auth/ProfileController.java` (`/me/profile`), `Controller/Trip/MeController.java` (`/me`, `/me/companies`); `Security/SecurityConfig.java`, `Security/CompanyAuthorization.java`, JWT + `ROLE_*` |
++| 1.2.1 | `docs/DATABASE.md`, `src/main/resources/db/migration/V1…V8`; các entity trong `entity/auth/*`, `entity/company/*`, `entity/route/*`, `entity/trip/*`, `entity/vehicle/*`, `entity/booking/*`, `entity/common/*` |
++| 1.3.1 | `controller/auth/AuthController.java` (`/auth/register`, `/auth/login`, `/auth/refresh`, `/auth/logout`), `controller/auth/MeController.java` (`/me`, `/me/profile`, `/me/companies`); `config/SecurityConfig.java`, `security/CompanyAuthorization.java`, JWT + `ROLE_*` |
+ | 1.3.2 | Cổng khách: `dang-nhap/*`, `dang-ky/*`, `use-login.ts`, `login-store.ts`, `register-store.ts`; cổng quản trị: `(auth)/page.tsx`, `login-form.tsx`; cổng tài xế: `app/dang-nhap/*` |
+-| 1.3.3 | `CustomerApiTests.java`, `RouteApiTests.java` (bộ test Java) |
+-| 1.4.1 | `Controller/Trip/RouteController.java`, `Controller/Trip/TripManagementController.java`, `Controller/Trip/PublicTripController.java` (`/trips`, `/trips/{id}`, `/trips/{id}/seats`) |
++| 1.3.3 | `AuthAndTripIntegrationTests.java`, `AuthRbacNegativeIntegrationTests.java`, `unit/service/AuthServiceImplTest.java` (bộ test Java) |
++| 1.4.1 | `controller/company/RouteController.java`, `controller/company/CompanyTripController.java`, `controller/customer/PublicTripController.java` (`/trips`, `/trips/{id}`, `/trips/{id}/seats`) |
+ | 1.4.2 | Quản trị: `(admin)/tuyen-duong/*`, `(admin)/chuyen/*` (`chuyen-form-modal.tsx`, `chuyen-table.tsx`); hành khách: `ket-qua-tim-chuyen/*`, `(home)/_components/booking-form.tsx` |
+-| 1.4.3 | `RouteApiTests.java` |
++| 1.4.3 | `AuthAndTripIntegrationTests.java`, `unit/service/RouteServiceImplTest.java` |
+ | 1.5 | `compose.yaml` (chạy backend + DB), Swagger UI, seed demo; bốn kho build được |
+ 
+ ### 3.3. Kết quả Sprint (Increment)
+@@ -191,18 +191,18 @@ Nền tảng bốn kho chạy được với đầy đủ xác thực – phân
+ 
+ ### 4.2. Vị trí mã nguồn tương ứng
+ 
+-> Các đường dẫn dưới đây là vị trí tương ứng trong mã nguồn dùng để tra cứu; trạng thái công việc vẫn lấy theo Agile Project Plan.
++> Các đường dẫn dưới đây là vị trí tương ứng trong mã nguồn dùng để tra cứu. File Java nằm trong `ViVuViet-backend`, tính từ `src/main/java/com/example/vivuviet/` (test: `src/test/java/com/example/vivuviet/`); trạng thái công việc vẫn lấy theo Agile Project Plan.
+ 
+ | WBS | Vị trí mã nguồn |
+ |---|---|
+-| 2.1.1 | `DATABASE_DESIGN.md`; entity Vé/Booking; `Util/Enums/BookingStatus` (HOLDING/CONFIRMED/…/EXPIRED); `TripSeat`, ghế chụp từ xe sang chuyến |
+-| 2.1.2 | `Controller/Trip/BookingController.java`: `POST /me/bookings` (giữ ghế 5 phút, giá do server tính), `POST /me/bookings/{id}/confirm`, `POST /me/bookings/{id}/cancel`, `GET /me/bookings` (lọc `status`/`routeId`/`q`, phân trang); `Service/Trip/Implement/BookingServiceImpl.java` |
++| 2.1.1 | `docs/DATABASE.md`; `entity/booking/*` (`Booking`, `Ticket`, `TicketCollection`, `TripSeat` là ghế chụp từ xe sang chuyến); `BookingStatus` trong `util/Enums.java` (HOLDING/CONFIRMED/…/EXPIRED) |
++| 2.1.2 | `controller/customer/CustomerBookingController.java`: `POST /me/bookings` (giữ ghế 5 phút, giá do server tính), `POST /me/bookings/{id}/confirm`, `POST /me/bookings/{id}/cancel`, `GET /me/bookings` (lọc `status`/`routeId`/`q`, phân trang); `service/booking/BookingServiceImpl.java` |
+ | 2.1.3 | Cổng khách: `chi-tiet-chuyen/*` (`seat-map.tsx`, `seat-button.tsx`, `booking-panel.tsx`), `dat-cho-thanh-cong/*`, `chuyen-cua-toi/*` (`trip-tabs.tsx`, `trips-page.tsx`, `ticket-qr.tsx`), `ho-so/profile-form.tsx` |
+-| 2.1.4 | `CustomerApiTests.java` |
+-| 2.2.1 | Entity `Vehicle`, `Driver`, phân công chuyến (`TripManagement`/assignment) |
+-| 2.2.2 | `Controller/Trip/VehicleController.java` (`/bus-companies/{id}/vehicles`, `PUT .../vehicles/{id}/seats`), `Controller/Trip/CompanyDriverController.java` (CRUD tài xế, `/{driver_id}/reset-password`, `/{driver_id}/status`), `Controller/Trip/TripManagementController.java` (`PUT /{trip_id}/assignments`, `POST /{trip_id}/publish`, `POST /{trip_id}/cancel`) |
++| 2.1.4 | `Sprint2BookingDriverDashboardTests.java`, `TripBookingEdgeIntegrationTests.java`, `integration/BookingHoldConfirmIntegrationTests.java`, `unit/service/BookingServiceImplTest.java` |
++| 2.2.1 | Entity `Vehicle`, `DriverProfile`; phân công chuyến `TripVehicleAssignment`, `TripDriverAssignment` |
++| 2.2.2 | `controller/company/CompanyVehicleController.java` (`/bus-companies/{id}/vehicles`, `PUT .../vehicles/{id}/seats`), `controller/company/CompanyDriverController.java` (CRUD tài xế, `/{driverId}/reset-password`, `/{driverId}/status`), `controller/company/CompanyTripController.java` (`PUT /{tripId}/assignment`, `POST /{tripId}/publish`, `POST /{tripId}/cancel`) |
+ | 2.2.3 | Quản trị: `(admin)/xe/*` (`xe-seat-modal.tsx`, `xe-document-modal.tsx`), `(admin)/tai-xe/*`; tài xế: `(driver)/lich-chay/*` (`schedule-board.tsx`, `trip-card.tsx`), `(driver)/chuyen/*`, `(driver)/dieu-hanh/*` |
+-| 2.2.4 | `DriverController` (`/me/driver/trips/*`) — cần bổ sung test tự động cho luồng phân công/trạng thái (xem mục 8) |
++| 2.2.4 | `DriverController` (`/me/driver-trips/*`) — cần bổ sung test tự động cho luồng phân công/trạng thái (xem mục 8) |
+ | 2.3 | Tích hợp end-to-end: đặt vé → tài xế thấy hành khách → nhà vận hành thấy đơn |
+ 
+ ### 4.3. Kết quả Sprint (Increment)
+@@ -239,13 +239,13 @@ Hành khách đặt được vé với sơ đồ ghế trực quan, đơn `HOLDI
+ 
+ ### 5.2. Vị trí mã nguồn tương ứng
+ 
+-> Các đường dẫn dưới đây là vị trí tương ứng trong mã nguồn dùng để tra cứu; trạng thái công việc vẫn lấy theo Agile Project Plan.
++> Các đường dẫn dưới đây là vị trí tương ứng trong mã nguồn dùng để tra cứu. File Java nằm trong `ViVuViet-backend`, tính từ `src/main/java/com/example/vivuviet/` (test: `src/test/java/com/example/vivuviet/`); trạng thái công việc vẫn lấy theo Agile Project Plan.
+ 
+ | WBS | Vị trí mã nguồn |
+ |---|---|
+-| 3.1.1 | `Controller/Trip/DashboardController.java`: `GET /dashboard/summary`, `/dashboard/today-trips`, `/dashboard/top-drivers`, `/dashboard/top-routes`, `/dashboard/open-incidents`, `/dashboard/trips`; `GET /reports/revenue`, `/reports/revenue/by-route`, `/reports/revenue/reconciliation`; `Service/Trip/Implement/RevenueAnalyticsService.java` |
++| 3.1.1 | `controller/company/DashboardController.java`: `GET /bus-companies/{id}/dashboard/overview`; `controller/company/RevenueController.java`: `GET /bus-companies/{id}/reports/revenue/overview`; `service/dashboard/DashboardServiceImpl.java`, `service/dashboard/RevenueServiceImpl.java` |
+ | 3.1.2 | Quản trị: `(admin)/tong-quan/*` (`tong-quan-dashboard.tsx`, `kpi-stats.tsx`, `revenue-chart.tsx`), `(admin)/doanh-thu/*` (`recon-table.tsx`, `route-breakdown.tsx`), `(admin)/don-dat/*`, `(admin)/khach-hang/*`, `(admin)/tai-xe/*` |
+-| 3.1.3 | `DashboardApiTests.java` |
++| 3.1.3 | `Sprint2BookingDriverDashboardTests.java`, `Sprint3AdminAndIncidentIntegrationTests.java`, `unit/service/DashboardServiceImplTest.java`, `unit/service/RevenueServiceImplTest.java` |
+ | 3.3.1–3.3.2 | Rà soát `src/components`, `src/api`, `src/global-states`, quy ước kỹ thuật của dự án (`docs/ARCHITECTURE.md`); chạy `npm run lint` + `npx tsc --noEmit` cho các cổng FE |
+ | 3.3.3 | Bổ sung Integration Tests backend (JUnit + Spring Boot Test) |
+ | 3.4 | Build Docker (`compose.yaml`, `Dockerfile`), Swagger UI; đóng gói và triển khai FE/BE |
+@@ -333,7 +333,7 @@ Sprint Backlog của Vi Vu Việt gồm **3 Sprint với tổng 118 Story Point*
+ 
+ Nội dung WBS, tên công việc, người phụ trách, Story Point, thời gian và trạng thái của từng Sprint được lấy đúng theo file Agile Project Plan. Danh sách nợ kỹ thuật (mục 8) là cơ sở để tiếp tục hoàn thiện ở các Sprint sau.
+ 
+-> **Tài liệu liên quan:** `docs/product-vision.md`, `docs/product-backlog.md`, `docs/ARCHITECTURE.md`, `ViVuViet-backend/DATABASE_DESIGN.md`.
++> **Tài liệu liên quan:** `docs/product-vision.md`, `docs/product-backlog.md`, `docs/ARCHITECTURE.md`, `ViVuViet-backend/docs/DATABASE.md`.
+ 
+ ---
+ 
+diff --git a/docs/user-stories/user-stories.md b/docs/user-stories/user-stories.md
+index c363c56..9c38037 100644
+--- a/docs/user-stories/user-stories.md
++++ b/docs/user-stories/user-stories.md
+@@ -992,5 +992,5 @@ Các hạng mục dưới đây thuộc Product Backlog tương lai (đối chi
+ 
+ ---
+ 
+-> **Tài liệu liên quan:** `docs/product-vision.md` (tầm nhìn sản phẩm), `docs/product-backlog.md` (71 PBI / 5 Epic), `docs/sprint-backlog.md` (phân bổ Sprint), `docs/ARCHITECTURE.md` (kiến trúc và quy ước tổ chức mã nguồn), `ViVuViet-backend/DATABASE_DESIGN.md` (thiết kế CSDL).
++> **Tài liệu liên quan:** `docs/product-vision.md` (tầm nhìn sản phẩm), `docs/product-backlog.md` (71 PBI / 5 Epic), `docs/sprint-backlog.md` (phân bổ Sprint), `docs/ARCHITECTURE.md` (kiến trúc và quy ước tổ chức mã nguồn), `ViVuViet-backend/docs/DATABASE.md` (thiết kế CSDL).
+ 

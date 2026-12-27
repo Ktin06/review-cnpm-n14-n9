@@ -1,0 +1,10 @@
+19:07:38 tạo chuyến 1: Đã tạo chuyến VC-1009 và công bố mở bán vé.
+19:07:40 trước khi từ chối, bảng: VC-1009 Hà Nội → Hải Phòng 09:00 · 29/12 Ngày 29/12 RTXE rv5 Tài xế E4CDC Chưa nhận lệnh RV6E4CDC Limousine thử · 8 chỗ 0/8 ghế 100.000đ mỗi ghế Sắp tới Chi tiết
+19:07:43 ĐỐI CHỨNG, form tạo chuyến khác cùng giờ, ô Xe: RV6E4CDC · 8 chỗ · Limousine thử · trùng lịch | bị khóa: True
+19:07:57 khách đặt 1 vé xong
+19:08:04 SAU khi từ chối, bảng (đã tải lại trang): VC-1009 Hà Nội → Hải Phòng 09:00 · 29/12 Ngày 29/12 Chưa phân công Chưa phân công RV6E4CDC Limousine thử · 8 chỗ 1/8 ghế 100.000đ mỗi ghế Sắp tới Chi tiết
+19:08:06 chi tiết: CHI TIẾT CHUYẾN VC-1009 Hà Nội → Hải Phòng 09:00 · 29/12 · Ngày 29/12 Sắp tới LẤP GHẾ 1 /8 ghế GIÁ VÉ 100.000đ mỗi ghế ? TÀI XẾ Chưa phân công Cần phân công tài xế XE RV6E4CDC Limousine thử · 8 chỗ Trạng thái phân công Chưa phân công Cần phân công tài xế trước khi gửi lệnh. Nhận lệnh Chuẩn bị Có mặt tại bến Đang chạy Hành khách 
+19:08:06   có lý do 'Bị ốm' trong chi tiết: False
+19:08:06 CSDL, xe còn gắn với chuyến: ACTIVE | RV6E4CDC
+19:08:08 tìm theo biển số RV6E4CDC : VC-1009 Hà Nội → Hải Phòng 09:00 · 29/12 Ngày 29/12 Chưa phân công Chưa phân công RV6E4CDC Limousine thử · 8 chỗ 1/8 ghế 100.000đ mỗi ghế Sắp tới Chi tiết
+19:08:13 form tạo chuyến 2 cùng giờ, ô Xe: RV6E4CDC · 8 chỗ · Limousine thử · trùng lịch | bị khóa: True

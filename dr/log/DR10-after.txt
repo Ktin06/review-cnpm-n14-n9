@@ -1,0 +1,50 @@
+# commit: df07800f45c6955d411cf54dfb0a2da439a9e2ae
+$ npx vitest run map-trip.test.ts chuyen-form.test.ts use-chuyen-detail-drawer.test.tsx
+
+ RUN  v3.2.7 <may>/ViVuViet-frontend-admin
+
+ ✓ src/app/(admin)/chuyen/_utils/__tests__/chuyen-form.test.ts (15 tests) 17ms
+ ✓ src/app/(admin)/chuyen/_utils/__tests__/map-trip.test.ts (19 tests) 21ms
+stderr | src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-detail-drawer.test.tsx > useChuyenDetailDrawer — xe và tài xế hiển thị riêng (DR 10) > tài xế từ chối: vẫn ghi biển số xe, chỉ tài xế để trống
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-detail-drawer.test.tsx > useChuyenDetailDrawer — xe và tài xế hiển thị riêng (DR 10) > đối chứng: đủ xe và tài xế thì hiện cả hai
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-detail-drawer.test.tsx > useChuyenDetailDrawer — xe và tài xế hiển thị riêng (DR 10) > đối chứng: chưa phân công gì thì để trống cả hai
+An update to TestComponent inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ ✓ src/app/(admin)/chuyen/_hooks/__tests__/use-chuyen-detail-drawer.test.tsx (3 tests) 271ms
+
+ Test Files  3 passed (3)
+      Tests  37 passed (37)
+   Start at  19:15:23
+   Duration  4.26s (transform 249ms, setup 2.70s, collect 520ms, tests 309ms, environment 5.44s, prepare 818ms)
+

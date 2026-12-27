@@ -18,7 +18,7 @@
 
 ## Cập nhật 27/12/2026
 
-Từ 24/12 đến 26/12 có thêm 14 lỗi. Căn cứ, cách tái hiện và ảnh hưởng của từng lỗi ghi trong file Review Record (xlsx); bảng dưới chỉ để tra minh chứng. Ở nhóm "trên giao diện", kết quả "n/n lần" do trình duyệt tự động (Playwright) thao tác, mỗi lần một bộ dữ liệu mới. Đã sửa UR 01, UR 07, UR 11 ([Before/After UR](ur/before-after.md)) và DR 08, DR 09 ([Before/After DR](dr/before-after.md#cập-nhật-27122026-dr-08-và-dr-09)) trên fork của người review; các lỗi còn lại trong bảng chưa sửa.
+Từ 24/12 đến 26/12 có thêm 14 lỗi. Căn cứ, cách tái hiện và ảnh hưởng của từng lỗi ghi trong file Review Record (xlsx); bảng dưới chỉ để tra minh chứng. Ở nhóm "trên giao diện", kết quả "n/n lần" do trình duyệt tự động (Playwright) thao tác, mỗi lần một bộ dữ liệu mới. Đã sửa UR 01, UR 07, UR 11 ([Before/After UR](ur/before-after.md)) và toàn bộ lỗi DR ([Before/After DR](dr/before-after.md)) trên fork của người review; UR 08, 09, 10, 12, 13 chưa sửa.
 
 | Dòng trong RR | Lỗi | Cách kiểm chứng | Minh chứng | Phản hồi của nhóm |
 |---|---|---|---|---|
@@ -29,13 +29,13 @@ Từ 24/12 đến 26/12 có thêm 14 lỗi. Căn cứ, cách tái hiện và ả
 | UR 11 | Ngừng kho rồi chuyển nhân viên: hàng hoàn không ai nhận được (**[đã sửa](ur/before-after.md)**) | Giao diện, 6/6 lần | [chưa gán](ur/anh/N14-KHOHOAN-1-bang-ghi-chua-gan.png) · [không thấy hàng hoàn](ur/anh/N14-KHOHOAN-2-nhan-vien-khong-thay-hang-hoan.png) · [đối soát kẹt](ur/anh/N14-KHOHOAN-4-doi-soat-ket.png) | Đồng ý. Hướng xử lý: chặn rút nhân viên kho hoạt động cuối cùng khi kho còn lô đang vận chuyển hoặc hàng ngoài kho chưa đối soát, kết hợp thêm nút Kích hoạt lại kho. |
 | UR 12 | Ngừng sản phẩm đang trên đường giao mà không cảnh báo | Giao diện, 3/3 lần | [ngừng ngay](ur/anh/N14-W-1-san-pham.png) · [không giao bù được](ur/anh/N14-W-man-hinh.png) | Đồng ý. Hướng xử lý: kiểm tra lô đang mở/chờ đối soát để cảnh báo khi ngừng sản phẩm, kèm nút Kích hoạt lại. Nhóm lưu ý: chặn giao bù khi sản phẩm đang inactive là đúng BR-06. |
 | UR 13 | Ngừng kho, sản phẩm rồi không kích hoạt lại được | Giao diện, 3/3 lần | [sản phẩm](ur/anh/N14-K-man-hinh.png) · [kho](ur/anh/N14-KHOHOAN-6-sua-kho-khong-co-bat-lai.png) | Đồng ý. Backend đã hỗ trợ active = true nhưng giao diện thiếu nút. Hướng xử lý: hiển thị nút "Kích hoạt lại" cho sản phẩm và kho đang inactive. |
-| DR 06 | Hủy chuyến trùng lúc xuất bến, cả hai đều thành công | Script gửi đồng thời | [log](dr/log/n9b-002832.log) · [kịch bản](kich-ban/n9b.py) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
-| DR 07 | Khách hủy vé trùng lúc tài xế thu tiền | Script gửi đồng thời | [log](dr/log/n9a-002832.log) · [kịch bản](kich-ban/n9a.py) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 06 | Hủy chuyến trùng lúc xuất bến, cả hai đều thành công (**[đã sửa](dr/before-after.md)**) | Script gửi đồng thời | [log](dr/log/n9b-002832.log) · [kịch bản](kich-ban/n9b.py) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 07 | Khách hủy vé trùng lúc tài xế thu tiền (**[đã sửa](dr/before-after.md)**) | Script gửi đồng thời | [log](dr/log/n9a-002832.log) · [kịch bản](kich-ban/n9a.py) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
 | DR 08 | Sửa sơ đồ xe còn 4 ghế, vẫn bán được 8 vé (**[đã sửa](dr/before-after.md)**) | Giao diện, 3/3 lần | [đối chứng](dr/anh/N9-SODO-2-doi-chung-doi-xe-bi-chan.png) · [5/4 ghế](dr/anh/N9-SODO-4-bang-5-tren-4.png) · [8/4 ghế](dr/anh/N9-SODO-8-bang-8-tren-4.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
 | DR 09 | Đổi tuyến báo "Đã lưu" nhưng vẫn bán tuyến cũ (**[đã sửa](dr/before-after.md)**) | Giao diện, 3/3 lần | [trước F5](dr/anh/N9-DOITUYEN-4-sau-cong-bo.png) · [sau F5](dr/anh/N9-DOITUYEN-5-sau-F5.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
-| DR 10 | Tài xế từ chối, xe cũng biến mất khỏi màn Admin | Giao diện, 3/3 lần | [chưa gán xe](dr/anh/N9-TUCHOI-4-sau-tu-choi.png) · [form báo rảnh](dr/anh/N9-TUCHOI-7-form-bao-trong.png) · [bị từ chối](dr/anh/N9-TUCHOI-8-bi-tu-choi.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
-| DR 11 | Đổi giờ và xe cùng lúc, bị so với xe cũ | Giao diện, 4/4 lần | [form báo rảnh](dr/anh/N9-GIOXE-4-form-bao-xe-moi-ranh.png) · [bị từ chối](dr/anh/N9-GIOXE-5-bi-tu-choi.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
-| DR 12 | Tài xế bị khóa vẫn chạy xe, thu tiền | Giao diện, 3/3 lần | [đã khóa](dr/anh/N9-R-r2-da-khoa.png) · [vẫn thu tiền](dr/anh/N9-R-r3-thu-tien.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 10 | Tài xế từ chối, xe cũng biến mất khỏi màn Admin (**[đã sửa](dr/before-after.md)**) | Giao diện, 3/3 lần | [chưa gán xe](dr/anh/N9-TUCHOI-4-sau-tu-choi.png) · [form báo rảnh](dr/anh/N9-TUCHOI-7-form-bao-trong.png) · [bị từ chối](dr/anh/N9-TUCHOI-8-bi-tu-choi.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 11 | Đổi giờ và xe cùng lúc, bị so với xe cũ (**[đã sửa](dr/before-after.md)**) | Giao diện, 4/4 lần | [form báo rảnh](dr/anh/N9-GIOXE-4-form-bao-xe-moi-ranh.png) · [bị từ chối](dr/anh/N9-GIOXE-5-bi-tu-choi.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
+| DR 12 | Tài xế bị khóa vẫn chạy xe, thu tiền (**[đã sửa](dr/before-after.md)**) | Giao diện, 3/3 lần | [đã khóa](dr/anh/N9-R-r2-da-khoa.png) · [vẫn thu tiền](dr/anh/N9-R-r3-thu-tien.png) | Đồng ý. Nhóm 9 đã xác nhận lỗi. |
 
 Hai kịch bản `n9a.py`, `n9b.py` dùng chung một thư viện nội bộ không đưa lên đây, nên chỉ để đọc cách thử.
 
@@ -154,6 +154,7 @@ Log: [UR-test-cases.txt](ur/log/UR-test-cases.txt), [UR-e2e.txt](ur/log/UR-e2e.t
 - **Phản hồi của nhóm:** Đồng ý. Nhóm 9 đã xác nhận lỗi.
 
 #### F-DR03 – Tài liệu nói Observer chạy bất đồng bộ, code chạy đồng bộ
+- **Đã sửa tài liệu:** [xem bản sửa](dr/before-after.md#lỗi-tài-liệu).
 - **Vị trí:** [`TripHistoryEventListener.java` L22](https://github.com/ViVuViet/ViVuViet-backend/blob/b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad/src/main/java/com/example/vivuviet/event/TripHistoryEventListener.java#L22), commit `b9b793c`.
 - **Căn cứ:** [`ARCHITECTURE.md` L48](https://github.com/ViVuViet/ViVuViet-backend/blob/b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad/docs/ARCHITECTURE.md#L48) (21/12/2026 23:47) mô tả ghi lịch sử "bất đồng bộ/tách rời". Code dùng `@EventListener`, cả dự án không có `@Async` hay `@EnableAsync`.
 - **Kiểm chứng:** Tìm `@Async` trong `src/main` → 0 kết quả.
@@ -161,11 +162,13 @@ Log: [UR-test-cases.txt](ur/log/UR-test-cases.txt), [UR-e2e.txt](ur/log/UR-e2e.t
 - **Phản hồi của nhóm:** Đồng ý. Nhóm 9 đã xác nhận lỗi.
 
 #### F-DR04 – Sprint Backlog trỏ tới mã nguồn không tồn tại
+- **Đã sửa tài liệu:** [xem bản sửa](dr/before-after.md#lỗi-tài-liệu).
 - **Vị trí và căn cứ:** Tài liệu `sprint-backlog.md`, `c3b7c08`, 21/12/2026 23:48: [L153–157](https://github.com/ViVuViet/ViVuViet-frontend-user/blob/f556f7e0b8a003c30d3afb0a25b1a2d92fbb8ef1/docs/sprint-backlog.md#L153-L157), [L203](https://github.com/ViVuViet/ViVuViet-frontend-user/blob/f556f7e0b8a003c30d3afb0a25b1a2d92fbb8ef1/docs/sprint-backlog.md#L203), [L246–248](https://github.com/ViVuViet/ViVuViet-frontend-user/blob/f556f7e0b8a003c30d3afb0a25b1a2d92fbb8ef1/docs/sprint-backlog.md#L246-L248).
 - **Kiểm chứng:** `git ls-files` ở backend `b9b793c`: không có `DATABASE_DESIGN.md`, `TripManagementController`, `RevenueAnalyticsService`, `DashboardApiTests`.
 - **Ảnh hưởng:** Không truy vết được từ task đã "Hoàn thành" sang mã nguồn. **Phản hồi của nhóm:** Đồng ý. Nhóm 9 đã xác nhận lỗi.
 
 #### F-DR05 – Sequence SD-03 thiếu bước mở bán và khóa
+- **Đã sửa tài liệu:** [xem bản sửa](dr/before-after.md#lỗi-tài-liệu).
 - **Vị trí và căn cứ:** [`sequence-diagram.md` L78–104](https://github.com/ViVuViet/ViVuViet-backend/blob/b9b793c7d2e9fd8cfcda410bc192518dcf8cb3ad/docs/diagrams/sequence-diagram.md#L78-L104), sửa 14/12/2026 17:06, trong khi kiểm tra trùng ở `publish` được thêm ngày 20/12 ([`2b847d8`](https://github.com/ViVuViet/ViVuViet-backend/commit/2b847d8bad29b2176dd22c33fdeb3cf6daef9d24)).
 - **Ảnh hưởng:** Sơ đồ không cho thấy điểm cần khóa, đúng nơi xảy ra F-DR01. **Phản hồi của nhóm:** Đồng ý. Nhóm 9 đã xác nhận lỗi.
 
